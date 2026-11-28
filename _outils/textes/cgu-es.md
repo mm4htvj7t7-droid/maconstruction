@@ -1,6 +1,6 @@
 # Condiciones generales de uso de CuentaObra
 
-En vigor desde el 18 de noviembre de 2026.
+En vigor desde el 28 de noviembre de 2026.
 
 Estas condiciones se aplican a la aplicación CuentaObra en iPhone, iPad y Android, y a su oferta de pago CuentaObra Plus. Según el idioma, la aplicación puede llevar otro nombre: MaConstruction (francés), Costitecture (inglés), CuentaObra (español), Obraçamento (portugués), Ziegeld (alemán), ContoCantiere (italiano), Stenen & Centen (neerlandés). Estas condiciones son válidas para todas sus versiones.
 
@@ -8,7 +8,7 @@ En este texto, «nosotros» designa al editor de la aplicación, y «tú», a la
 
 ## En resumen
 
-- La aplicación es gratuita. CuentaObra Plus añade funciones, mediante una suscripción anual o una compra única «de por vida».
+- La aplicación es gratuita. CuentaObra Plus añade funciones, mediante una suscripción mensual o anual, o una compra única «de por vida».
 - Los pagos, las renovaciones, las cancelaciones y los reembolsos se gestionan a través de Apple o Google.
 - Tus obras se quedan en tu teléfono y en tu propia copia de seguridad. No tenemos acceso a ellas.
 - Las cifras que se muestran (previsiones, coste final, ahorros) son estimaciones. No sustituyen a un profesional.
@@ -64,11 +64,12 @@ Nunca te cobraremos por acceder a tus propios datos. Si dejas Plus, conservas to
 
 La lista exacta se muestra en la aplicación, en la pantalla de la oferta.
 
-### Las dos ofertas
+### Las tres ofertas
 
 | Oferta | Lo que pagas | Duración |
 |---|---|---|
 | Plus por un año | el precio anual indicado | 1 año, renovado automáticamente |
+| Plus mensual | el precio mensual indicado | 1 mes, renovado automáticamente |
 | Plus de por vida | el precio indicado, una sola vez | sin límite de tiempo |
 
 - No hay prueba gratuita.
@@ -77,9 +78,9 @@ La lista exacta se muestra en la aplicación, en la pantalla de la oferta.
 - La compra está vinculada a tu cuenta de Apple o de Google. «Restaurar mis compras» la recupera en un dispositivo nuevo de la misma tienda.
 - Una compra hecha en el App Store no es válida en Android, y viceversa. Es una norma de las tiendas.
 
-### Renovación automática de la suscripción anual
+### Renovación automática de las suscripciones
 
-- La suscripción se renueva automáticamente cada año, al precio vigente en ese momento, salvo que la canceles.
+- La suscripción se renueva automáticamente cada mes o cada año, según la modalidad elegida, al precio vigente en ese momento, salvo que la canceles.
 - **En iPhone y iPad**, hay que cancelarla al menos 24 horas antes de la fecha de renovación.
 - **En Android**, puedes cancelarla en cualquier momento antes de la fecha de renovación.
 - Si el precio cambia, la tienda te avisa antes de la renovación. Cuando la ley o la tienda lo exigen, te pide tu consentimiento.
@@ -90,14 +91,14 @@ La lista exacta se muestra en la aplicación, en la pantalla de la oferta.
 - En iPhone y iPad: Ajustes › tu nombre › Suscripciones.
 - En Android: Google Play › Pagos y suscripciones › Suscripciones.
 
-Tras la cancelación, Plus sigue activo hasta el final del año ya pagado. No hay gastos de cancelación.
+Tras la cancelación, Plus sigue activo hasta el final del periodo ya pagado (mes o año). No hay gastos de cancelación.
 
 ### Reembolsos
 
 - Los reembolsos los deciden y los abonan Apple o Google, según sus normas. No podemos reembolsar nosotros mismos una compra hecha en una tienda.
 - Para solicitarlo: en iPhone, desde la página «Notificar un problema» de Apple; en Android, desde tu historial de pedidos de Google Play.
 - También puedes escribirnos. Te ayudaremos a hacer la solicitud.
-- Salvo que la ley o la tienda lo prevean, un año ya empezado no se reembolsa de forma proporcional.
+- Salvo que la ley o la tienda lo prevean, un periodo ya empezado (mes o año) no se reembolsa de forma proporcional.
 
 ### Qué significa «de por vida»
 
@@ -144,7 +145,7 @@ Tras la cancelación, Plus sigue activo hasta el final del año ya pagado. No ha
 - En Francia, está prevista en los artículos L224-25-12 y siguientes del Código de Consumo francés (Code de la consommation). Los demás países tienen normas equivalentes.
 - Su duración es de:
   - 2 años para una compra única («Plus de por vida»);
-  - toda la duración de la suscripción para «Plus por un año».
+  - toda la duración de la suscripción para «Plus por un año» y «Plus mensual».
 - En caso de defecto, puedes pedir que se ponga en conformidad. Si no es posible o no se hace en un plazo razonable, puedes obtener una reducción del precio o la resolución del contrato con reembolso.
 - Para notificarlo, escribe a discount421@outlook.fr.
 - Esta garantía se aplica además de las normas de la tienda. Nada de lo dispuesto en estas condiciones la limita.
@@ -179,7 +180,7 @@ Tras la cancelación, Plus sigue activo hasta el final del año ya pagado. No ha
 - Puedes dejarlo en cualquier momento: cancela la suscripción si la tienes y después elimina la aplicación.
 - Podemos suspender tu acceso a compartir en pareja en caso de abuso grave del servidor (punto 2).
 - Si dejamos de ofrecer la aplicación, te avisaremos al menos 3 meses antes, cuando sea posible.
-  - La suscripción anual dejará de renovarse.
+  - Las suscripciones dejarán de renovarse.
   - Tus datos se quedan en tu teléfono. Siempre podrás exportarlos y hacer una copia de seguridad.
   - Compartir en pareja podrá dejar de funcionar, porque depende de un servidor.
   - Plus de por vida: las funciones que se ejecutan en el teléfono siguen pudiendo usarse en la aplicación ya instalada, mientras tu teléfono y su sistema puedan hacerla funcionar. Compartir en pareja, que depende de nuestro servidor, puede dejar de funcionar. Tus derechos legales no se ven afectados.

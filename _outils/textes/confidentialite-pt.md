@@ -1,6 +1,6 @@
 # Política de privacidade do Obraçamento
 
-Em vigor a partir de 18 de novembro de 2026. Versão anterior: 21 de outubro de 2026.
+Em vigor a partir de 28 de novembro de 2026. Versão anterior: 18 de novembro de 2026.
 
 Esta política explica o que a aplicação Obraçamento faz com os seus dados, no iPhone, iPad e Android. Consoante o idioma, a aplicação pode ter outro nome: MaConstruction (francês), Costitecture (inglês), CuentaObra (espanhol), Obraçamento (português), Ziegeld (alemão), ContoCantiere (italiano), Stenen & Centen (neerlandês). Esta política vale para todas as suas versões.
 
@@ -114,7 +114,7 @@ Não vê nenhum nome, nenhum montante, nenhum fornecedor, nenhuma fatura legíve
 - o dia; se se trata da primeira abertura ou da primeira utilização do dia;
 - o número de dias desde a utilização anterior e desde a instalação (contado até 13 meses, no máximo);
 - o tempo passado na aplicação;
-- a modalidade utilizada: gratuita, Plus anual ou Plus vitalício;
+- a modalidade utilizada: gratuita, Plus mensal, Plus anual ou Plus vitalício;
 - contadores de uma lista fechada, por exemplo «obra criada», «despesa adicionada», «nota de crédito adicionada», «artigo da lista de compras adicionado», «preço registado adicionado», «orçamento de comparação escolhido», «relatório PDF», «partilha ativada», «oferta Plus consultada», «compra Plus».
 
 **O que nunca é enviado.** Nenhum montante nem orçamento. Nenhuma fatura, nenhum orçamento de profissional, nenhuma foto. Nenhum nome de obra, de fase, de profissional, de artigo ou de fornecedor. Nenhuma referência, nenhuma ligação, nenhuma morada, nenhum contacto. Nenhum texto escrito. Nenhum identificador de telemóvel ou de utilizador.

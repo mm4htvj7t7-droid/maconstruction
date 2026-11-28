@@ -1,6 +1,6 @@
 # Condizioni generali d'uso di ContoCantiere
 
-In vigore dal 18 novembre 2026.
+In vigore dal 28 novembre 2026.
 
 Queste condizioni si applicano all'app ContoCantiere su iPhone, iPad e Android e alla sua offerta a pagamento ContoCantiere Plus. A seconda della lingua, l'app può avere un altro nome: MaConstruction (francese), Costitecture (inglese), CuentaObra (spagnolo), Obraçamento (portoghese), Ziegeld (tedesco), ContoCantiere (italiano), Stenen & Centen (olandese). Queste condizioni valgono per tutte le sue versioni.
 
@@ -8,7 +8,7 @@ In questo testo, «noi» indica l'editore dell'app e «tu» la persona che la ut
 
 ## In sintesi
 
-- L'app è gratuita. ContoCantiere Plus aggiunge funzioni, con abbonamento annuale o con acquisto unico «a vita».
+- L'app è gratuita. ContoCantiere Plus aggiunge funzioni, con abbonamento mensile o annuale, o con acquisto unico «a vita».
 - Pagamenti, rinnovi, disdette e rimborsi passano da Apple o da Google.
 - I tuoi cantieri restano sul tuo telefono e nel tuo backup personale. Noi non vi abbiamo accesso.
 - Le cifre mostrate (previsioni, costo finale, risparmi) sono stime. Non sostituiscono un professionista.
@@ -64,11 +64,12 @@ Non ti faremo mai pagare l'accesso ai tuoi dati. Se interrompi Plus, conservi tu
 
 L'elenco esatto è indicato nell'app, nella schermata dell'offerta.
 
-### Le due offerte
+### Le tre offerte
 
 | Offerta | Cosa paghi | Durata |
 |---|---|---|
 | Plus per un anno | il prezzo annuale indicato | 1 anno, rinnovato automaticamente |
+| Plus mensile | il prezzo mensile indicato | 1 mese, rinnovato automaticamente |
 | Plus a vita | il prezzo indicato, una sola volta | senza limiti di tempo |
 
 - Non è prevista alcuna prova gratuita.
@@ -77,9 +78,9 @@ L'elenco esatto è indicato nell'app, nella schermata dell'offerta.
 - L'acquisto è legato al tuo account Apple o Google. «Ripristina i miei acquisti» lo recupera su un nuovo dispositivo dello stesso store.
 - Un acquisto fatto sull'App Store non vale su Android, e viceversa. È una regola degli store.
 
-### Rinnovo automatico dell'abbonamento annuale
+### Rinnovo automatico degli abbonamenti
 
-- L'abbonamento si rinnova automaticamente ogni anno, al prezzo in vigore in quel momento, salvo disdetta.
+- L'abbonamento si rinnova automaticamente ogni mese o ogni anno, secondo la formula scelta, al prezzo in vigore in quel momento, salvo disdetta.
 - **Su iPhone e iPad**, devi disdire almeno 24 ore prima della data di rinnovo.
 - **Su Android**, puoi disdire in qualsiasi momento prima della data di rinnovo.
 - Se il prezzo cambia, lo store ti avvisa prima del rinnovo. Quando la legge o lo store lo richiede, ti chiede il tuo consenso.
@@ -90,14 +91,14 @@ L'elenco esatto è indicato nell'app, nella schermata dell'offerta.
 - Su iPhone e iPad: Impostazioni › il tuo nome › Abbonamenti.
 - Su Android: Google Play › Pagamenti e abbonamenti › Abbonamenti.
 
-Dopo la disdetta, Plus resta attivo fino alla fine dell'anno già pagato. Non ci sono costi di disdetta.
+Dopo la disdetta, Plus resta attivo fino alla fine del periodo già pagato (mese o anno). Non ci sono costi di disdetta.
 
 ### Rimborsi
 
 - I rimborsi sono decisi ed erogati da Apple o da Google, secondo le loro regole. Non possiamo rimborsare direttamente un acquisto fatto in uno store.
 - Per una richiesta: su iPhone, dalla pagina «Segnala un problema» di Apple; su Android, dalla cronologia degli ordini di Google Play.
 - Puoi anche scriverci. Ti aiuteremo a fare la richiesta.
-- Salvo quanto previsto dalla legge o dallo store, un anno iniziato non viene rimborsato pro rata.
+- Salvo quanto previsto dalla legge o dallo store, un periodo iniziato (mese o anno) non viene rimborsato pro rata.
 
 ### Cosa significa «a vita»
 
@@ -144,7 +145,7 @@ Dopo la disdetta, Plus resta attivo fino alla fine dell'anno già pagato. Non ci
 - In Francia, è prevista dagli articoli L224-25-12 e seguenti del Code de la consommation (codice del consumo francese). Gli altri paesi hanno regole equivalenti.
 - Dura:
   - 2 anni per un acquisto unico («Plus a vita»);
-  - per tutta la durata dell'abbonamento per «Plus per un anno».
+  - per tutta la durata dell'abbonamento per «Plus per un anno» e «Plus mensile».
 - In caso di difetto, puoi chiedere il ripristino della conformità. Se è impossibile o non avviene entro un termine ragionevole, puoi ottenere una riduzione del prezzo o la risoluzione del contratto con rimborso.
 - Per segnalarlo, scrivi a discount421@outlook.fr.
 - Questa garanzia si applica in aggiunta alle regole dello store. Nulla in queste condizioni la limita.
@@ -179,7 +180,7 @@ Dopo la disdetta, Plus resta attivo fino alla fine dell'anno già pagato. Non ci
 - Puoi smettere in qualsiasi momento: disdici l'abbonamento se ne hai uno, poi elimina l'app.
 - Possiamo sospendere il tuo accesso alla condivisione in coppia in caso di abuso grave del server (punto 2).
 - Se interrompiamo l'app, ti avvisiamo almeno 3 mesi prima, quando è possibile.
-  - L'abbonamento annuale non sarà più rinnovato.
+  - Gli abbonamenti non saranno più rinnovati.
   - I tuoi dati restano sul tuo telefono. Potrai sempre esportarli e farne un backup.
   - La condivisione in coppia potrà interrompersi, perché dipende da un server.
   - Plus a vita: le funzioni che girano sul telefono restano utilizzabili nell'app già installata, finché il tuo telefono e il suo sistema possono farla funzionare. La condivisione in coppia, che dipende dal nostro server, può interrompersi. I tuoi diritti di legge restano invariati.

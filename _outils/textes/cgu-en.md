@@ -1,6 +1,6 @@
 # Costitecture Terms of Use
 
-Effective from 18 November 2026.
+Effective from 28 November 2026.
 
 These terms apply to the Costitecture app on iPhone, iPad and Android, and to its paid offer, Costitecture Plus. Depending on the language, the app may have a different name: MaConstruction (French), Costitecture (English), CuentaObra (Spanish), Obraçamento (Portuguese), Ziegeld (German), ContoCantiere (Italian), Stenen & Centen (Dutch). These terms apply to all its versions.
 
@@ -8,7 +8,7 @@ In this document, “we” means the publisher of the app, and “you” means t
 
 ## Summary
 
-- The app is free. Costitecture Plus adds features, through an annual subscription or a one-time “lifetime” purchase.
+- The app is free. Costitecture Plus adds features, through a monthly or annual subscription, or a one-time “lifetime” purchase.
 - Payments, renewals, cancellations and refunds go through Apple or Google.
 - Your projects stay on your phone and in your own backup. We have no access to them.
 - The figures shown (forecasts, final cost, savings) are estimates. They are not a substitute for a professional.
@@ -64,11 +64,12 @@ We will never charge you for access to your own data. If you stop Plus, you keep
 
 The exact list is shown in the app, on the offer screen.
 
-### The two offers
+### The three offers
 
 | Offer | What you pay | Duration |
 |---|---|---|
 | Plus for one year | the annual price shown | 1 year, renewed automatically |
+| Plus monthly | the monthly price shown | 1 month, renewed automatically |
 | Plus for life | the price shown, once only | no time limit |
 
 - There is no free trial.
@@ -77,9 +78,9 @@ The exact list is shown in the app, on the offer screen.
 - The purchase is linked to your Apple or Google account. “Restore purchases” recovers it on a new device using the same store.
 - A purchase made on the App Store is not valid on Android, and vice versa. This is a store rule.
 
-### Automatic renewal of the annual subscription
+### Automatic renewal of subscriptions
 
-- The subscription renews automatically every year, at the price then in force, unless you cancel it.
+- The subscription renews automatically every month or every year, depending on the plan chosen, at the price then in force, unless you cancel it.
 - **On iPhone and iPad**, you must cancel at least 24 hours before the renewal date.
 - **On Android**, you can cancel at any time before the renewal date.
 - If the price changes, the store notifies you before the renewal. Where the law or the store requires it, the store asks for your consent.
@@ -90,14 +91,14 @@ The exact list is shown in the app, on the offer screen.
 - On iPhone and iPad: Settings › your name › Subscriptions.
 - On Android: Google Play › Payments & subscriptions › Subscriptions.
 
-After cancellation, Plus remains active until the end of the year already paid for. There is no cancellation fee.
+After cancellation, Plus remains active until the end of the period already paid for (month or year). There is no cancellation fee.
 
 ### Refunds
 
 - Refunds are decided and paid by Apple or by Google, according to their rules. We cannot refund a purchase made in a store ourselves.
 - To make a request: on iPhone, from Apple’s “Report a Problem” page; on Android, from your Google Play order history.
 - You can also write to us. We will help you make the request.
-- Unless the law or the store provides otherwise, a year that has started is not refunded pro rata.
+- Unless the law or the store provides otherwise, a period that has started (month or year) is not refunded pro rata.
 
 ### What “lifetime” means
 
@@ -144,7 +145,7 @@ After cancellation, Plus remains active until the end of the year already paid f
 - In France, it is provided for by Articles L224-25-12 et seq. of the French Consumer Code (Code de la consommation). Other countries have equivalent rules.
 - It lasts:
   - 2 years for a one-time purchase (“Plus for life”);
-  - the whole term of the subscription for “Plus for one year”.
+  - the whole term of the subscription for “Plus for one year” and “Plus monthly”.
 - In the event of a defect, you can ask for it to be brought into conformity. If this is impossible or is not done within a reasonable time, you can obtain a price reduction or the termination of the contract with a refund.
 - To report it, write to discount421@outlook.fr.
 - This guarantee applies in addition to the store’s rules. Nothing in these terms limits it.
@@ -179,7 +180,7 @@ After cancellation, Plus remains active until the end of the year already paid f
 - You can stop at any time: cancel the subscription if you have one, then delete the app.
 - We may suspend your access to sharing with your partner in the event of serious abuse of the server (section 2).
 - If we discontinue the app, we will notify you at least 3 months in advance, where possible.
-  - The annual subscription will no longer be renewed.
+  - Subscriptions will no longer be renewed.
   - Your data stays on your phone. You will still be able to export it and back it up.
   - Sharing with your partner may stop, as it depends on a server.
   - Plus for life: the features that run on your phone remain usable in the app already installed, as long as your phone and its operating system can run it. Sharing with your partner, which depends on our server, may stop. Your statutory rights are not affected.
