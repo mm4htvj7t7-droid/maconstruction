@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://maconstruction.app/fr/</loc>
+    <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/"/>
@@ -13,6 +14,7 @@
   </url>
   <url>
     <loc>https://maconstruction.app/en/</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/"/>
@@ -24,6 +26,7 @@
   </url>
   <url>
     <loc>https://maconstruction.app/es/</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/"/>
@@ -35,6 +38,7 @@
   </url>
   <url>
     <loc>https://maconstruction.app/pt/</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/"/>
@@ -46,6 +50,7 @@
   </url>
   <url>
     <loc>https://maconstruction.app/de/</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/"/>
@@ -57,6 +62,7 @@
   </url>
   <url>
     <loc>https://maconstruction.app/it/</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/"/>
@@ -68,6 +74,7 @@
   </url>
   <url>
     <loc>https://maconstruction.app/nl/</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/"/>
@@ -79,6 +86,7 @@
   </url>
   <url>
     <loc>https://maconstruction.app/fr/aide.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/aide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/aide.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/aide.html"/>
@@ -86,10 +94,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/aide.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/aide.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/aide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/aide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/aide.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/en/aide.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/aide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/aide.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/aide.html"/>
@@ -97,10 +106,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/aide.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/aide.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/aide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/aide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/aide.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/es/aide.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/aide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/aide.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/aide.html"/>
@@ -108,10 +118,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/aide.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/aide.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/aide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/aide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/aide.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/pt/aide.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/aide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/aide.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/aide.html"/>
@@ -119,10 +130,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/aide.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/aide.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/aide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/aide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/aide.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/de/aide.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/aide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/aide.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/aide.html"/>
@@ -130,10 +142,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/aide.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/aide.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/aide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/aide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/aide.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/it/aide.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/aide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/aide.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/aide.html"/>
@@ -141,10 +154,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/aide.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/aide.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/aide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/aide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/aide.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/nl/aide.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/aide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/aide.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/aide.html"/>
@@ -152,10 +166,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/aide.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/aide.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/aide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/aide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/aide.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/fr/confidentialite.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/confidentialite.html"/>
@@ -163,10 +178,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/confidentialite.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/en/confidentialite.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/confidentialite.html"/>
@@ -174,10 +190,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/confidentialite.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/es/confidentialite.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/confidentialite.html"/>
@@ -185,10 +202,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/confidentialite.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/pt/confidentialite.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/confidentialite.html"/>
@@ -196,10 +214,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/confidentialite.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/de/confidentialite.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/confidentialite.html"/>
@@ -207,10 +226,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/confidentialite.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/it/confidentialite.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/confidentialite.html"/>
@@ -218,10 +238,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/confidentialite.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/nl/confidentialite.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/confidentialite.html"/>
@@ -229,10 +250,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/confidentialite.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/fr/cgu.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/cgu.html"/>
@@ -240,10 +262,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/cgu.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/cgu.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/en/cgu.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/cgu.html"/>
@@ -251,10 +274,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/cgu.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/cgu.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/es/cgu.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/cgu.html"/>
@@ -262,10 +286,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/cgu.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/cgu.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/pt/cgu.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/cgu.html"/>
@@ -273,10 +298,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/cgu.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/cgu.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/de/cgu.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/cgu.html"/>
@@ -284,10 +310,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/cgu.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/cgu.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/it/cgu.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/cgu.html"/>
@@ -295,10 +322,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/cgu.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/cgu.html"/>
   </url>
   <url>
     <loc>https://maconstruction.app/nl/cgu.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maconstruction.app/fr/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maconstruction.app/en/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maconstruction.app/es/cgu.html"/>
@@ -306,6 +334,6 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://maconstruction.app/de/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://maconstruction.app/it/cgu.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://maconstruction.app/nl/cgu.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/fr/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maconstruction.app/en/cgu.html"/>
   </url>
 </urlset>
