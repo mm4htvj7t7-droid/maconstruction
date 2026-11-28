@@ -594,12 +594,13 @@ def ccmi_faq():
          "demandez par écrit au constructeur de justifier l’étape et le montant avant de payer, et conservez ses réponses. "
          "En cas de blocage, l’ADIL de votre département donne un conseil juridique gratuit."),
         ("Les 95 % sont-ils dus avant la réception ?",
-         "Le plafond de 95 % correspond à l’achèvement des travaux d’équipement, de plomberie, de menuiserie et de chauffage. "
-         "Les 5 % restants (le solde) ne sont dus qu’à la réception si vous n’avez émis aucune réserve, "
-         "ou à la levée des réserves dans le cas contraire."),
+         "Le plafond de 95 % correspond à l’achèvement des travaux d’équipement, de plomberie, de menuiserie, de chauffage et de revêtements extérieurs. "
+         "Non : les 5 % restants (le solde) se paient après la réception. Si un professionnel vous assiste à la réception, "
+         "le solde est dû à l’issue de la réception sans réserve, ou à la levée des réserves. Sans professionnel, il est dû "
+         "dans les huit jours suivant la remise des clés si vous n’avez fait aucune réserve, ou à la levée des réserves."),
         ("Que se passe-t-il si je fais des réserves à la réception ?",
-         "Vous pouvez consigner, auprès d’un séquestre, jusqu’à 5 % du prix tant que les réserves ne sont pas levées. "
-         "Le reste du solde est payé à la réception."),
+         "Une somme au plus égale à 5 % du prix est consignée jusqu’à la levée des réserves, auprès d’un consignataire "
+         "accepté par vous et le constructeur (ou, à défaut, désigné par le président du tribunal judiciaire)."),
         ("Ces pourcentages valent-ils pour une VEFA ou un contrat de rénovation ?",
          "Non. Ce sont les plafonds du contrat de construction de maison individuelle (CCMI) avec fourniture du plan. "
          "La vente en l’état futur d’achèvement (VEFA) a ses propres plafonds (35 %, 70 %, 95 %), et un contrat de travaux "
@@ -619,9 +620,9 @@ def page_ccmi():
     store = m["app_store"] + "?ct=ccmi-appels-de-fonds"
     faq = ccmi_faq()
     legifrance = "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039344324"
-    lignes = [("Ouverture du chantier", "15 %"), ("Achèvement des fondations", "25 %"), ("Achèvement des murs", "40 %"),
+    lignes = [("Ouverture du chantier (dépôt de garantie éventuel compris)", "15 %"), ("Achèvement des fondations", "25 %"), ("Achèvement des murs", "40 %"),
               ("Mise hors d’eau", "60 %"), ("Achèvement des cloisons et mise hors d’air", "75 %"),
-              ("Achèvement des travaux d’équipement, de plomberie, de menuiserie et de chauffage", "95 %"),
+              ("Achèvement des travaux d’équipement, de plomberie, de menuiserie, de chauffage et de revêtements extérieurs", "95 %"),
               ("Réception sans réserve, ou levée des réserves", "100 % (solde)")]
     tableau = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in lignes)
     questions = "\n".join(f"<details><summary>{q}</summary><p>{r}</p></details>" for q, r in faq)
@@ -641,7 +642,7 @@ def page_ccmi():
 <main class="page" id="contenu">
 <div class="encadre"><p><strong>Réponse courte :</strong> dans un contrat de construction de maison individuelle (CCMI) avec fourniture du plan,
 le constructeur ne peut pas appeler plus de 15 % du prix à l’ouverture du chantier, puis au plus 25 %, 40 %, 60 %, 75 % et 95 % au total
-aux étapes suivantes. Le solde est dû à la réception, ou à la levée des réserves. Source : article R231-7 du code de la construction et de l’habitation.</p></div>
+aux étapes suivantes. Le solde se paie après la réception sans réserve (dans les huit jours suivant la remise des clés si aucun professionnel ne vous assiste), ou à la levée des réserves. Source : article R231-7 du code de la construction et de l’habitation.</p></div>
 
 <h2>Vérifier un appel de fonds</h2>
 <form id="ccmi-form" class="outil">
@@ -662,7 +663,7 @@ aux étapes suivantes. Le solde est dû à la réception, ou à la levée des r�
 <h2>Ce qu’il faut savoir</h2>
 <ul>
 <li>Chaque appel de fonds doit correspondre à une étape réellement atteinte, pas à une date.</li>
-<li>À la réception : si vous ne faites aucune réserve, le solde est dû. Si vous en faites, vous pouvez consigner jusqu’à 5 % du prix jusqu’à leur levée.</li>
+<li>À la réception : sans réserve, le solde est dû (dans les huit jours suivant la remise des clés si aucun professionnel ne vous assiste). Avec des réserves, une somme au plus égale à 5 % du prix est consignée jusqu’à leur levée.</li>
 <li>Notez la date de chaque versement et gardez les factures d’appel : elles servent en cas de désaccord.</li>
 </ul>
 

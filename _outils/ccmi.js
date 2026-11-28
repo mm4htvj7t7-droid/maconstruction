@@ -1,12 +1,12 @@
 /* Vérificateur d'appels de fonds CCMI : plafonds cumulés de l'article R231-7 du CCH. Aucun envoi de données : tout reste dans le navigateur. */
 (function () {
   var ETAPES = [
-    { id: "ouverture", nom: "Ouverture du chantier", pct: 15 },
+    { id: "ouverture", nom: "Ouverture du chantier (dépôt de garantie éventuel compris)", pct: 15 },
     { id: "fondations", nom: "Achèvement des fondations", pct: 25 },
     { id: "murs", nom: "Achèvement des murs", pct: 40 },
     { id: "hors-eau", nom: "Mise hors d’eau (toiture posée)", pct: 60 },
     { id: "hors-air", nom: "Achèvement des cloisons et mise hors d’air", pct: 75 },
-    { id: "equipements", nom: "Achèvement des travaux d’équipement, de plomberie, de menuiserie et de chauffage", pct: 95 }
+    { id: "equipements", nom: "Achèvement des travaux d’équipement, de plomberie, de menuiserie, de chauffage et de revêtements extérieurs", pct: 95 }
   ];
   function calculer(prixCents, etapeId, verseCents) {
     var e = ETAPES.filter(function (x) { return x.id === etapeId; })[0];
