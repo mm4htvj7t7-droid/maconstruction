@@ -1,6 +1,6 @@
 # Allgemeine Nutzungsbedingungen von Ziegeld
 
-Gültig ab 18. November 2026.
+Gültig ab 28. November 2026.
 
 Diese Bedingungen gelten für die App Ziegeld auf iPhone, iPad und Android sowie für ihr kostenpflichtiges Angebot Ziegeld Plus. Je nach Sprache kann die App einen anderen Namen tragen: MaConstruction (Französisch), Costitecture (Englisch), CuentaObra (Spanisch), Obraçamento (Portugiesisch), Ziegeld (Deutsch), ContoCantiere (Italienisch), Stenen & Centen (Niederländisch). Diese Bedingungen gelten für alle ihre Versionen.
 
@@ -8,7 +8,7 @@ In diesem Text bezeichnet „wir“ den Anbieter der App und „du“ die Person
 
 ## Kurz gesagt
 
-- Die App ist kostenlos. Ziegeld Plus fügt Funktionen hinzu, als Jahresabo oder als einmaliger Kauf „auf Lebenszeit“.
+- Die App ist kostenlos. Ziegeld Plus fügt Funktionen hinzu, als Monats- oder Jahresabo oder als einmaliger Kauf „auf Lebenszeit“.
 - Zahlungen, Verlängerungen, Kündigungen und Erstattungen laufen über Apple oder Google.
 - Deine Bauprojekte bleiben auf deinem Smartphone und in deinem eigenen Backup. Wir haben keinen Zugriff darauf.
 - Die angezeigten Zahlen (Prognosen, Gesamtkosten, Ersparnis) sind Schätzungen. Sie ersetzen keine Fachleute.
@@ -64,11 +64,12 @@ Wir werden niemals Geld für den Zugriff auf deine eigenen Daten verlangen. Wenn
 
 Die genaue Liste wird in der App auf dem Bildschirm mit den Kaufoptionen angezeigt.
 
-### Die zwei Kaufoptionen
+### Die drei Kaufoptionen
 
 | Kaufoption | Was du bezahlst | Laufzeit |
 |---|---|---|
 | Plus für ein Jahr | den angezeigten Jahrespreis | 1 Jahr, automatisch verlängert |
+| Plus monatlich | den angezeigten Monatspreis | 1 Monat, automatisch verlängert |
 | Plus auf Lebenszeit | den angezeigten Preis, einmalig | ohne zeitliche Begrenzung |
 
 - Es gibt keinen kostenlosen Testzeitraum.
@@ -77,9 +78,9 @@ Die genaue Liste wird in der App auf dem Bildschirm mit den Kaufoptionen angezei
 - Der Kauf ist an deinen Apple Account oder dein Google-Konto gebunden. „Käufe wiederherstellen“ findet ihn auf einem neuen Gerät desselben Stores wieder.
 - Ein Kauf im App Store gilt nicht auf Android, und umgekehrt. Das ist eine Regel der Stores.
 
-### Automatische Verlängerung des Jahresabos
+### Automatische Verlängerung der Abos
 
-- Das Abo verlängert sich automatisch jedes Jahr zum dann geltenden Preis, sofern du es nicht kündigst.
+- Das Abo verlängert sich automatisch jeden Monat oder jedes Jahr, je nach gewählter Kaufoption, zum dann geltenden Preis, sofern du es nicht kündigst.
 - **Auf iPhone und iPad** musst du mindestens 24 Stunden vor dem Verlängerungsdatum kündigen.
 - **Auf Android** kannst du jederzeit vor dem Verlängerungsdatum kündigen.
 - Ändert sich der Preis, informiert dich der Store vor der Verlängerung. Wenn das Gesetz oder der Store es verlangt, bittet er dich um deine Zustimmung.
@@ -90,14 +91,14 @@ Die genaue Liste wird in der App auf dem Bildschirm mit den Kaufoptionen angezei
 - Auf iPhone und iPad: Einstellungen › dein Name › Abonnements.
 - Auf Android: Google Play › Zahlungen und Abos › Abos.
 
-Nach der Kündigung bleibt Plus bis zum Ende des bereits bezahlten Jahres aktiv. Es fallen keine Kündigungsgebühren an.
+Nach der Kündigung bleibt Plus bis zum Ende des bereits bezahlten Zeitraums (Monat oder Jahr) aktiv. Es fallen keine Kündigungsgebühren an.
 
 ### Erstattungen
 
 - Über Erstattungen entscheiden Apple oder Google nach ihren eigenen Regeln, und sie zahlen sie aus. Wir können einen Kauf aus einem Store nicht selbst erstatten.
 - Für einen Antrag: auf dem iPhone über Apples Seite „Problem melden“; auf Android über deinen Bestellverlauf bei Google Play.
 - Du kannst uns auch schreiben. Wir helfen dir, den Antrag zu stellen.
-- Sofern das Gesetz oder der Store nichts anderes vorsieht, wird ein angefangenes Jahr nicht anteilig erstattet.
+- Sofern das Gesetz oder der Store nichts anderes vorsieht, wird ein angefangener Zeitraum (Monat oder Jahr) nicht anteilig erstattet.
 
 ### Was „auf Lebenszeit“ bedeutet
 
@@ -144,7 +145,7 @@ Nach der Kündigung bleibt Plus bis zum Ende des bereits bezahlten Jahres aktiv.
 - In Frankreich ist sie in den Artikeln L224-25-12 ff. des französischen Verbrauchergesetzbuchs (Code de la consommation) geregelt. Die anderen Länder haben gleichwertige Regeln.
 - Sie gilt:
   - 2 Jahre für einen einmaligen Kauf („Plus auf Lebenszeit“);
-  - während der gesamten Laufzeit des Abos für „Plus für ein Jahr“.
+  - während der gesamten Laufzeit des Abos für „Plus für ein Jahr“ und „Plus monatlich“.
 - Bei einem Mangel kannst du die Herstellung des vertragsgemäßen Zustands verlangen. Ist sie unmöglich oder erfolgt sie nicht innerhalb einer angemessenen Frist, kannst du eine Preisminderung oder die Beendigung des Vertrags mit Erstattung erhalten.
 - Um einen Mangel zu melden, schreib an discount421@outlook.fr.
 - Diese Gewährleistung gilt zusätzlich zu den Regeln des Stores. Nichts in diesen Bedingungen schränkt sie ein.
@@ -179,7 +180,7 @@ Nach der Kündigung bleibt Plus bis zum Ende des bereits bezahlten Jahres aktiv.
 - Du kannst jederzeit aufhören: Kündige das Abo, falls du eines hast, und lösche dann die App.
 - Wir können deinen Zugang zum Teilen mit dem Partner bei schwerem Missbrauch des Servers sperren (Punkt 2).
 - Wenn wir die App einstellen, informieren wir dich mindestens 3 Monate vorher, sofern möglich.
-  - Das Jahresabo wird nicht mehr verlängert.
+  - Die Abos werden nicht mehr verlängert.
   - Deine Daten bleiben auf deinem Smartphone. Du kannst sie weiterhin exportieren und sichern.
   - Das Teilen mit dem Partner kann enden, da es von einem Server abhängt.
   - Plus auf Lebenszeit: Die Funktionen, die auf dem Telefon laufen, bleiben in der bereits installierten App nutzbar, solange dein Telefon und sein Betriebssystem sie ausführen können. Das Teilen mit dem Partner, das von unserem Server abhängt, kann enden. Deine gesetzlichen Rechte bleiben unberührt.

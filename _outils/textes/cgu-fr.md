@@ -1,6 +1,6 @@
 # Conditions générales d'utilisation de MaConstruction
 
-En vigueur le 18 novembre 2026.
+En vigueur le 28 novembre 2026.
 
 Ces conditions s'appliquent à l'application MaConstruction sur iPhone, iPad et Android, et à son offre payante MaConstruction Plus. Selon la langue, l'application peut porter un autre nom : MaConstruction (français), Costitecture (anglais), CuentaObra (espagnol), Obraçamento (portugais), Ziegeld (allemand), ContoCantiere (italien), Stenen & Centen (néerlandais). Ces conditions valent pour toutes ses versions.
 
@@ -8,7 +8,7 @@ Dans ce texte, « nous » désigne l'éditeur de l'application, et « vous » la
 
 ## En résumé
 
-- L'application est gratuite. MaConstruction Plus ajoute des fonctions, par abonnement annuel ou par achat unique « à vie ».
+- L'application est gratuite. MaConstruction Plus ajoute des fonctions, par abonnement mensuel ou annuel, ou par achat unique « à vie ».
 - Les paiements, les renouvellements, les résiliations et les remboursements passent par Apple ou Google.
 - Vos chantiers restent sur votre téléphone et dans votre propre sauvegarde. Nous n'y avons pas accès.
 - Les chiffres affichés (prévisions, coût final, économies) sont des estimations. Ils ne remplacent pas un professionnel.
@@ -64,11 +64,12 @@ Nous ne ferons jamais payer l'accès à vos propres données. Si vous arrêtez P
 
 La liste exacte est affichée dans l'application, sur l'écran de l'offre.
 
-### Les deux offres
+### Les trois offres
 
 | Offre | Ce que vous payez | Durée |
 |---|---|---|
 | Plus pour un an | le prix annuel affiché | 1 an, renouvelé automatiquement |
+| Plus au mois | le prix mensuel affiché | 1 mois, renouvelé automatiquement |
 | Plus à vie | le prix affiché, une seule fois | sans limite de durée |
 
 - Il n'y a pas d'essai gratuit.
@@ -77,9 +78,9 @@ La liste exacte est affichée dans l'application, sur l'écran de l'offre.
 - L'achat est lié à votre compte Apple ou Google. « Restaurer mes achats » le retrouve sur un nouvel appareil du même magasin.
 - Un achat fait sur l'App Store ne vaut pas sur Android, et inversement. C'est une règle des magasins.
 
-### Renouvellement automatique de l'abonnement annuel
+### Renouvellement automatique des abonnements
 
-- L'abonnement se renouvelle automatiquement chaque année, au prix alors en vigueur, sauf si vous le résiliez.
+- L'abonnement se renouvelle automatiquement chaque mois ou chaque année, selon la formule choisie, au prix alors en vigueur, sauf si vous le résiliez.
 - **Sur iPhone et iPad**, il faut résilier au moins 24 heures avant la date de renouvellement.
 - **Sur Android**, vous pouvez résilier à tout moment avant la date de renouvellement.
 - Si le prix change, le magasin vous prévient avant le renouvellement. Quand la loi ou le magasin l'exige, il vous demande votre accord.
@@ -90,14 +91,14 @@ La liste exacte est affichée dans l'application, sur l'écran de l'offre.
 - Sur iPhone et iPad : Réglages › votre nom › Abonnements.
 - Sur Android : Google Play › Paiements et abonnements › Abonnements.
 
-Après la résiliation, Plus reste actif jusqu'à la fin de l'année déjà payée. Il n'y a pas de frais de résiliation.
+Après la résiliation, Plus reste actif jusqu'à la fin de la période déjà payée (mois ou année). Il n'y a pas de frais de résiliation.
 
 ### Remboursements
 
 - Les remboursements sont décidés et versés par Apple ou par Google, selon leurs règles. Nous ne pouvons pas rembourser nous-mêmes un achat fait dans un magasin.
 - Pour une demande : sur iPhone, depuis la page « Signaler un problème » d'Apple ; sur Android, depuis votre historique de commandes Google Play.
 - Vous pouvez aussi nous écrire. Nous vous aiderons à faire la demande.
-- Sauf si la loi ou le magasin le prévoit, une année entamée n'est pas remboursée au prorata.
+- Sauf si la loi ou le magasin le prévoit, une période entamée (mois ou année) n'est pas remboursée au prorata.
 
 ### Ce que veut dire « à vie »
 
@@ -144,7 +145,7 @@ Après la résiliation, Plus reste actif jusqu'à la fin de l'année déjà pay�
 - En France, elle est prévue par les articles L224-25-12 et suivants du Code de la consommation. Les autres pays ont des règles équivalentes.
 - Elle dure :
   - 2 ans pour un achat unique (« Plus à vie ») ;
-  - toute la durée de l'abonnement pour « Plus pour un an ».
+  - toute la durée de l'abonnement pour « Plus pour un an » et « Plus au mois ».
 - En cas de défaut, vous pouvez demander une mise en conformité. Si elle est impossible ou n'est pas faite dans un délai raisonnable, vous pouvez obtenir une réduction du prix ou la fin du contrat avec remboursement.
 - Pour la signaler, écrivez à discount421@outlook.fr.
 - Cette garantie s'applique en plus des règles du magasin. Rien dans ces conditions ne la limite.
@@ -179,7 +180,7 @@ Après la résiliation, Plus reste actif jusqu'à la fin de l'année déjà pay�
 - Vous pouvez arrêter à tout moment : résiliez l'abonnement s'il y en a un, puis supprimez l'application.
 - Nous pouvons suspendre votre accès au partage en couple en cas d'abus grave du serveur (point 2).
 - Si nous arrêtons l'application, nous vous prévenons au moins 3 mois avant, quand c'est possible.
-  - L'abonnement annuel ne sera plus renouvelé.
+  - Les abonnements ne seront plus renouvelés.
   - Vos données restent sur votre téléphone. Vous pourrez toujours les exporter et les sauvegarder.
   - Le partage en couple pourra s'arrêter, car il dépend d'un serveur.
   - Plus à vie : les fonctions qui marchent sur le téléphone restent utilisables dans l'application déjà installée, tant que votre téléphone et son système peuvent la faire fonctionner. Le partage en couple, qui dépend de notre serveur, peut cesser. Vos droits légaux restent inchangés.

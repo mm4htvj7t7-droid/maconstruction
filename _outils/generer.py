@@ -33,7 +33,7 @@ DATES = RACINE / "_outils" / "dates.json"  # date de dernière modification rée
 DATE_INITIALE = "2026-11-27"  # mise en ligne sur maconstruction.app
 DATE_CCMI = "2026-11-28"  # première publication de la page appels de fonds CCMI
 # Prix vérifiés sur la fiche App Store française (28/11/2026). À mettre à jour si Yamin change les prix.
-PRIX_FR = {"annuel": "19.99", "vie": "39.99"}
+PRIX_FR = {"mensuel": "3.99", "annuel": "19.99", "vie": "39.99"}
 ORGANISATION = {"@type": "Organization", "@id": "https://maconstruction.app/#organisation",
                 "name": "MaConstruction", "url": "https://maconstruction.app/",
                 "logo": "https://maconstruction.app/images/logo.png"}
@@ -185,6 +185,8 @@ def donnees_structurees(l):
         offres += [
             {"@type": "Offer", "price": PRIX_FR["annuel"], "priceCurrency": "EUR", "eligibleRegion": "FR",
              "name": f"{m['nom']} Plus — abonnement annuel", "description": "Achat intégré, abonnement d’un an résiliable à tout moment."},
+            {"@type": "Offer", "price": PRIX_FR["mensuel"], "priceCurrency": "EUR", "eligibleRegion": "FR",
+             "name": f"{m['nom']} Plus — abonnement mensuel", "description": "Achat intégré, abonnement d’un mois résiliable à tout moment."},
             {"@type": "Offer", "price": PRIX_FR["vie"], "priceCurrency": "EUR", "eligibleRegion": "FR",
              "name": f"{m['nom']} Plus — achat à vie", "description": "Achat intégré unique, sans abonnement."},
         ]

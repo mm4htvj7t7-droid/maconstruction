@@ -1,6 +1,6 @@
 # Termos e condições de utilização do Obraçamento
 
-Em vigor a partir de 18 de novembro de 2026.
+Em vigor a partir de 28 de novembro de 2026.
 
 Estes termos aplicam-se à aplicação Obraçamento no iPhone, iPad e Android, e à respetiva oferta paga Obraçamento Plus. Consoante o idioma, a aplicação pode ter outro nome: MaConstruction (francês), Costitecture (inglês), CuentaObra (espanhol), Obraçamento (português), Ziegeld (alemão), ContoCantiere (italiano), Stenen & Centen (neerlandês). Estes termos valem para todas as suas versões.
 
@@ -8,7 +8,7 @@ Neste texto, «nós» designa o editor da aplicação e «o utilizador» a pesso
 
 ## Em resumo
 
-- A aplicação é gratuita. O Obraçamento Plus acrescenta funcionalidades, por subscrição anual ou por compra única «vitalícia».
+- A aplicação é gratuita. O Obraçamento Plus acrescenta funcionalidades, por subscrição mensal ou anual, ou por compra única «vitalícia».
 - Os pagamentos, as renovações, os cancelamentos e os reembolsos passam pela Apple ou pela Google.
 - As suas obras ficam no seu telemóvel e na sua própria cópia de segurança. Nós não temos acesso a elas.
 - Os valores apresentados (previsões, custo final, poupanças) são estimativas. Não substituem um profissional.
@@ -64,11 +64,12 @@ Nunca cobraremos pelo acesso aos seus próprios dados. Se deixar o Plus, mantém
 
 A lista exata é apresentada na aplicação, no ecrã da oferta.
 
-### As duas ofertas
+### As três ofertas
 
 | Oferta | O que paga | Duração |
 |---|---|---|
 | Plus durante um ano | o preço anual apresentado | 1 ano, renovado automaticamente |
+| Plus mensal | o preço mensal apresentado | 1 mês, renovado automaticamente |
 | Plus vitalício | o preço apresentado, uma única vez | sem limite de tempo |
 
 - Não há período de avaliação gratuito.
@@ -77,9 +78,9 @@ A lista exata é apresentada na aplicação, no ecrã da oferta.
 - A compra está associada à sua Conta Apple ou Conta Google. «Restaurar compras» recupera-a num novo dispositivo da mesma loja.
 - Uma compra feita na App Store não é válida no Android, e vice-versa. É uma regra das lojas.
 
-### Renovação automática da subscrição anual
+### Renovação automática das subscrições
 
-- A subscrição renova-se automaticamente todos os anos, ao preço então em vigor, exceto se a cancelar.
+- A subscrição renova-se automaticamente todos os meses ou todos os anos, consoante a modalidade escolhida, ao preço então em vigor, exceto se a cancelar.
 - **No iPhone e no iPad**, é necessário cancelar pelo menos 24 horas antes da data de renovação.
 - **No Android**, pode cancelar a qualquer momento antes da data de renovação.
 - Se o preço mudar, a loja envia um aviso antes da renovação. Quando a lei ou a loja o exigem, pede-lhe o seu consentimento.
@@ -90,14 +91,14 @@ A lista exata é apresentada na aplicação, no ecrã da oferta.
 - No iPhone e no iPad: Definições › o seu nome › Subscrições.
 - No Android: Google Play › Pagamentos e subscrições › Subscrições.
 
-Após o cancelamento, o Plus mantém-se ativo até ao fim do ano já pago. Não há encargos de cancelamento.
+Após o cancelamento, o Plus mantém-se ativo até ao fim do período já pago (mês ou ano). Não há encargos de cancelamento.
 
 ### Reembolsos
 
 - Os reembolsos são decididos e pagos pela Apple ou pela Google, segundo as respetivas regras. Não podemos reembolsar nós próprios uma compra feita numa loja.
 - Para fazer um pedido: no iPhone, a partir da página «Comunicar um problema» da Apple; no Android, a partir do seu histórico de encomendas do Google Play.
 - Também nos pode escrever. Daremos ajuda para fazer o pedido.
-- Salvo disposição em contrário da lei ou da loja, um ano iniciado não é reembolsado proporcionalmente.
+- Salvo disposição em contrário da lei ou da loja, um período iniciado (mês ou ano) não é reembolsado proporcionalmente.
 
 ### O que significa «vitalício»
 
@@ -144,7 +145,7 @@ Após o cancelamento, o Plus mantém-se ativo até ao fim do ano já pago. Não 
 - Em França, está prevista nos artigos L224-25-12 e seguintes do Código do Consumo (Code de la consommation). Os outros países têm regras equivalentes.
 - Tem a duração de:
   - 2 anos para uma compra única («Plus vitalício»);
-  - toda a duração da subscrição para «Plus durante um ano».
+  - toda a duração da subscrição para «Plus durante um ano» e «Plus mensal».
 - Em caso de defeito, pode pedir a reposição da conformidade. Se esta for impossível ou não for feita num prazo razoável, pode obter uma redução do preço ou a resolução do contrato com reembolso.
 - Para comunicar um defeito, escreva para discount421@outlook.fr.
 - Esta garantia aplica-se em complemento das regras da loja. Nada nestes termos a limita.
@@ -179,7 +180,7 @@ Após o cancelamento, o Plus mantém-se ativo até ao fim do ano já pago. Não 
 - Pode parar a qualquer momento: cancele a subscrição, se tiver uma, e depois elimine a aplicação.
 - Podemos suspender o seu acesso à partilha a dois em caso de abuso grave do servidor (ponto 2).
 - Se descontinuarmos a aplicação, enviamos um aviso com pelo menos 3 meses de antecedência, sempre que possível.
-  - A subscrição anual deixará de ser renovada.
+  - As subscrições deixarão de ser renovadas.
   - Os seus dados ficam no seu telemóvel. Poderá sempre exportá-los e fazer cópias de segurança.
   - A partilha a dois poderá deixar de funcionar, pois depende de um servidor.
   - Plus vitalício: as funções que funcionam no telefone continuam utilizáveis na aplicação já instalada, enquanto o seu telefone e o respetivo sistema a conseguirem executar. A partilha a dois, que depende do nosso servidor, pode deixar de funcionar. Os seus direitos legais não são afetados.

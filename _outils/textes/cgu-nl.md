@@ -1,6 +1,6 @@
 # Algemene gebruiksvoorwaarden van Stenen & Centen
 
-Van kracht vanaf 18 november 2026.
+Van kracht vanaf 28 november 2026.
 
 Deze voorwaarden gelden voor de app Stenen & Centen op iPhone, iPad en Android, en voor het betaalde aanbod Stenen & Centen Plus. Afhankelijk van de taal kan de app een andere naam hebben: MaConstruction (Frans), Costitecture (Engels), CuentaObra (Spaans), Obraçamento (Portugees), Ziegeld (Duits), ContoCantiere (Italiaans), Stenen & Centen (Nederlands). Deze voorwaarden gelden voor alle versies ervan.
 
@@ -8,7 +8,7 @@ In deze tekst verwijst ‘wij’ naar de uitgever van de app, en ‘je’ naar d
 
 ## Samengevat
 
-- De app is gratis. Stenen & Centen Plus voegt functies toe, via een jaarabonnement of een eenmalige aankoop ‘levenslang’.
+- De app is gratis. Stenen & Centen Plus voegt functies toe, via een maand- of jaarabonnement, of een eenmalige aankoop ‘levenslang’.
 - Betalingen, verlengingen, opzeggingen en terugbetalingen verlopen via Apple of Google.
 - Je bouwprojecten blijven op je telefoon en in je eigen back-up. Wij hebben er geen toegang toe.
 - De getoonde cijfers (prognoses, eindkosten, besparingen) zijn schattingen. Ze vervangen geen professional.
@@ -64,11 +64,12 @@ Wij zullen je nooit laten betalen voor toegang tot je eigen gegevens. Als je sto
 
 De precieze lijst staat in de app, op het scherm met het aanbod.
 
-### De twee aanbiedingen
+### De drie aanbiedingen
 
 | Aanbod | Wat je betaalt | Looptijd |
 |---|---|---|
 | Plus voor een jaar | de getoonde jaarprijs | 1 jaar, automatisch verlengd |
+| Plus per maand | de getoonde maandprijs | 1 maand, automatisch verlengd |
 | Plus levenslang | de getoonde prijs, één keer | zonder tijdslimiet |
 
 - Er is geen gratis proefperiode.
@@ -77,9 +78,9 @@ De precieze lijst staat in de app, op het scherm met het aanbod.
 - De aankoop is gekoppeld aan je Apple- of Google-account. ‘Mijn aankopen herstellen’ vindt de aankoop terug op een nieuw apparaat van dezelfde winkel.
 - Een aankoop in de App Store geldt niet op Android, en omgekeerd. Dat is een regel van de winkels.
 
-### Automatische verlenging van het jaarabonnement
+### Automatische verlenging van de abonnementen
 
-- Het abonnement wordt elk jaar automatisch verlengd, tegen de dan geldende prijs, tenzij je het opzegt.
+- Het abonnement wordt elke maand of elk jaar automatisch verlengd, afhankelijk van de gekozen formule, tegen de dan geldende prijs, tenzij je het opzegt.
 - **Op iPhone en iPad** moet je minstens 24 uur vóór de verlengingsdatum opzeggen.
 - **Op Android** kun je op elk moment vóór de verlengingsdatum opzeggen.
 - Als de prijs verandert, waarschuwt de winkel je vóór de verlenging. Als de wet of de winkel dat vereist, vraagt de winkel je om toestemming.
@@ -90,14 +91,14 @@ De precieze lijst staat in de app, op het scherm met het aanbod.
 - Op iPhone en iPad: Instellingen › je naam › Abonnementen.
 - Op Android: Google Play › Betalingen en abonnementen › Abonnementen.
 
-Na het opzeggen blijft Plus actief tot het einde van het jaar dat al is betaald. Er zijn geen opzegkosten.
+Na het opzeggen blijft Plus actief tot het einde van de periode die al is betaald (maand of jaar). Er zijn geen opzegkosten.
 
 ### Terugbetalingen
 
 - Over terugbetalingen beslissen Apple of Google, die ze ook uitbetalen, volgens hun eigen regels. Wij kunnen een aankoop in een winkel niet zelf terugbetalen.
 - Een verzoek doe je op iPhone via de pagina ‘Meld een probleem’ van Apple, en op Android via je bestelgeschiedenis in Google Play.
 - Je kunt ons ook schrijven. Wij helpen je dan bij het verzoek.
-- Tenzij de wet of de winkel daarin voorziet, wordt een begonnen jaar niet naar rato terugbetaald.
+- Tenzij de wet of de winkel daarin voorziet, wordt een begonnen periode (maand of jaar) niet naar rato terugbetaald.
 
 ### Wat ‘levenslang’ betekent
 
@@ -144,7 +145,7 @@ Na het opzeggen blijft Plus actief tot het einde van het jaar dat al is betaald.
 - In Frankrijk is die geregeld in artikel L224-25-12 en volgende van de Code de la consommation (het Franse consumentenwetboek). Andere landen hebben gelijkwaardige regels.
 - De garantie geldt:
   - 2 jaar voor een eenmalige aankoop (‘Plus levenslang’);
-  - de hele looptijd van het abonnement voor ‘Plus voor een jaar’.
+  - de hele looptijd van het abonnement voor ‘Plus voor een jaar’ en ‘Plus per maand’.
 - Bij een gebrek kun je vragen om de app in overeenstemming te brengen. Als dat onmogelijk is of niet binnen een redelijke termijn gebeurt, kun je een prijsverlaging krijgen of de overeenkomst laten beëindigen met terugbetaling.
 - Om een gebrek te melden, schrijf je naar discount421@outlook.fr.
 - Deze garantie geldt naast de regels van de winkel. Niets in deze voorwaarden beperkt haar.
@@ -179,7 +180,7 @@ Na het opzeggen blijft Plus actief tot het einde van het jaar dat al is betaald.
 - Je kunt op elk moment stoppen: zeg het abonnement op als je er een hebt, en verwijder daarna de app.
 - Wij kunnen je toegang tot het delen met je partner opschorten bij ernstig misbruik van de server (punt 2).
 - Als wij met de app stoppen, waarschuwen wij je minstens 3 maanden van tevoren, als dat mogelijk is.
-  - Het jaarabonnement wordt niet meer verlengd.
+  - De abonnementen worden niet meer verlengd.
   - Je gegevens blijven op je telefoon. Je kunt ze altijd nog exporteren en er een back-up van maken.
   - Het delen met je partner kan stoppen, omdat het van een server afhangt.
   - Plus levenslang: de functies die op je telefoon werken, blijven bruikbaar in de al geïnstalleerde app, zolang je telefoon en het besturingssysteem ervan die kunnen laten werken. Het delen met je partner, dat van onze server afhangt, kan stoppen. Je wettelijke rechten blijven onaangetast.
