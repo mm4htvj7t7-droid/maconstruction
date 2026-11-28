@@ -256,3 +256,10 @@ a:focus-visible, summary:focus-visible, .bouton:focus-visible { outline: 3px sol
   .tableau th { letter-spacing: 0.02em; }
   .page .encadre { padding: 18px 18px; }
 }
+
+/* Outil gratuit (page appels de fonds CCMI) */
+.outil { display: grid; gap: 8px; background: var(--carte); border: 1px solid var(--trait); border-radius: var(--rayon); padding: 22px 26px; margin: 18px 0; }
+.outil label { font-weight: 600; margin-top: 8px; }
+.outil input, .outil select { font: inherit; padding: 12px 14px; border: 1px solid var(--trait); border-radius: 12px; background: var(--fond); color: var(--encre); width: 100%; }
+.outil button { margin-top: 14px; justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.outil input:focus-visible, .outil select:focus-visible, .outil button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }

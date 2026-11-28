@@ -15,6 +15,7 @@ import hashlib
 import html
 import json
 import re
+import shutil
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -25,10 +26,12 @@ LANG_HTML = {"fr": "fr", "en": "en", "es": "es-ES", "pt": "pt-PT", "de": "de", "
 OG_LOCALE = {"fr": "fr_FR", "en": "en_GB", "es": "es_ES", "pt": "pt_PT", "de": "de_DE", "it": "it_IT", "nl": "nl_NL"}
 LANGUE_PAR_DEFAUT = "en"  # langue de la redirection si le navigateur n'a aucune des 7 langues
 PAGES = ["index.html", "aide.html", "confidentialite.html", "cgu.html"]
+PAGE_CCMI = "appels-de-fonds-ccmi.html"  # page française seulement (règle propre à la France)
 EMAIL = "discount421@outlook.fr"
 INDEXNOW_CLE = "cddb2522b34f5882e8b6786088e657b1"  # clé IndexNow publique (fichier <clé>.txt à la racine), sans compte
 DATES = RACINE / "_outils" / "dates.json"  # date de dernière modification réelle de chaque page (lastmod du plan du site)
 DATE_INITIALE = "2026-11-27"  # mise en ligne sur maconstruction.app
+DATE_CCMI = "2026-11-28"  # première publication de la page appels de fonds CCMI
 # Prix vérifiés sur la fiche App Store française (28/11/2026). À mettre à jour si Yamin change les prix.
 PRIX_FR = {"annuel": "19.99", "vie": "39.99"}
 ORGANISATION = {"@type": "Organization", "@id": "https://maconstruction.app/#organisation",
@@ -77,11 +80,13 @@ def texte_simple(texte):
 
 # ---------------------------------------------------------------- morceaux communs
 
-def tete(l, page, titre, description, extra=""):
+def tete(l, page, titre, description, extra="", monolingue=False, csp=CSP):
     m = T[l]["meta"]
     alternatifs = "\n".join(
         f'<link rel="alternate" hreflang="{x}" href="{url_page(x, page)}">' for x in LANGUES)
     alternatifs += f'\n<link rel="alternate" hreflang="x-default" href="{url_x_default(page)}">'
+    if monolingue:  # page propre à la France : pas de versions dans les autres langues
+        alternatifs = ""
     return f"""<!doctype html>
 <html lang="{LANG_HTML[l]}">
 <head>
@@ -89,7 +94,7 @@ def tete(l, page, titre, description, extra=""):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titre}</title>
 <meta name="description" content="{description}">
-<meta http-equiv="Content-Security-Policy" content="{CSP}">
+<meta http-equiv="Content-Security-Policy" content="{csp}">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#07142A">
 <link rel="canonical" href="{url_page(l, page)}">
@@ -123,7 +128,7 @@ def selecteur(l, page):
             f'<span class="globe" aria-hidden="true"></span>{l.upper()}</summary><ul>{liens}</ul></details>')
 
 
-def entete(l, page):
+def entete(l, page, monolingue=False):
     c = T[l]["commun"]
     ancre = "" if page == "index.html" else "./"
     return f"""<header class="entete">
@@ -134,7 +139,7 @@ def entete(l, page):
       <a href="{ancre}#fonctions">{h(l, c["nav_fonctions"])}</a>
       <a href="{ancre}#tarifs">{h(l, c["nav_tarifs"])}</a>
       <a href="aide.html">{h(l, c["nav_aide"])}</a>
-      {selecteur(l, page)}
+      {"" if monolingue else selecteur(l, page)}
       <a class="bouton principal" href="{ancre}#telecharger">{h(l, c["telecharger"])}</a>
     </nav>
   </div>
@@ -142,16 +147,18 @@ def entete(l, page):
 """
 
 
-def pied(l, page):
+def pied(l, page, monolingue=False):
     c = T[l]["commun"]
     langues = " ".join(
         f'<a href="../{x}/{"" if page == "index.html" else page}" hreflang="{x}" lang="{LANG_HTML[x]}">'
         f'{html.escape(T[x]["meta"]["nom_langue"])}</a>' for x in LANGUES)
+    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a>' if l == "fr" else ""
+    langues_pied = "" if monolingue else f'<nav class="langues-pied" aria-label="{brut(l, c["choisir_langue"])}">{langues}</nav>'
     return f"""<footer class="pied">
   <div class="conteneur">
     <span>© 2026 {html.escape(nom(l))}</span>
-    <nav><a href="aide.html">{h(l, c["pied_aide"])}</a><a href="confidentialite.html">{h(l, c["pied_confidentialite"])}</a><a href="cgu.html">{h(l, c["pied_cgu"])}</a><a href="mailto:{EMAIL}">{EMAIL}</a></nav>
-    <nav class="langues-pied" aria-label="{brut(l, c["choisir_langue"])}">{langues}</nav>
+    <nav><a href="aide.html">{h(l, c["pied_aide"])}</a><a href="confidentialite.html">{h(l, c["pied_confidentialite"])}</a><a href="cgu.html">{h(l, c["pied_cgu"])}</a>{guides}<a href="mailto:{EMAIL}">{EMAIL}</a></nav>
+    {langues_pied}
   </div>
 </footer>
 </body>
@@ -578,13 +585,116 @@ def juridique(l, page, fichier, cle):
             + entete(l, page) + corps + pied(l, page))
 
 
+# ---------------------------------------------------------------- page française : appels de fonds CCMI
+
+def ccmi_faq():
+    return [
+        ("Puis-je refuser un appel de fonds supérieur au plafond ?",
+         "Un appel de fonds ne peut pas dépasser le plafond cumulé prévu pour l’étape atteinte. S’il le dépasse, "
+         "demandez par écrit au constructeur de justifier l’étape et le montant avant de payer, et conservez ses réponses. "
+         "En cas de blocage, l’ADIL de votre département donne un conseil juridique gratuit."),
+        ("Les 95 % sont-ils dus avant la réception ?",
+         "Le plafond de 95 % correspond à l’achèvement des travaux d’équipement, de plomberie, de menuiserie et de chauffage. "
+         "Les 5 % restants (le solde) ne sont dus qu’à la réception si vous n’avez émis aucune réserve, "
+         "ou à la levée des réserves dans le cas contraire."),
+        ("Que se passe-t-il si je fais des réserves à la réception ?",
+         "Vous pouvez consigner, auprès d’un séquestre, jusqu’à 5 % du prix tant que les réserves ne sont pas levées. "
+         "Le reste du solde est payé à la réception."),
+        ("Ces pourcentages valent-ils pour une VEFA ou un contrat de rénovation ?",
+         "Non. Ce sont les plafonds du contrat de construction de maison individuelle (CCMI) avec fourniture du plan. "
+         "La vente en l’état futur d’achèvement (VEFA) a ses propres plafonds (35 %, 70 %, 95 %), et un contrat de travaux "
+         "en rénovation suit ce que prévoit le devis signé."),
+        ("Cet outil remplace-t-il un conseil juridique ?",
+         "Non. Il applique un barème fixe de la loi. Seul votre contrat, relu par vous ou un professionnel du droit, fait foi "
+         "sur le calendrier précis de vos paiements."),
+    ]
+
+
+def page_ccmi():
+    l = "fr"
+    m = T[l]["meta"]
+    titre = "Appels de fonds CCMI : calendrier légal et vérificateur gratuit — MaConstruction"
+    description = ("Vérifiez un appel de fonds de votre contrat de construction de maison individuelle : "
+                   "plafonds légaux 15, 25, 40, 60, 75, 95 %, solde et 5 % consignés (article R231-7).")
+    store = m["app_store"] + "?ct=ccmi-appels-de-fonds"
+    faq = ccmi_faq()
+    legifrance = "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039344324"
+    lignes = [("Ouverture du chantier", "15 %"), ("Achèvement des fondations", "25 %"), ("Achèvement des murs", "40 %"),
+              ("Mise hors d’eau", "60 %"), ("Achèvement des cloisons et mise hors d’air", "75 %"),
+              ("Achèvement des travaux d’équipement, de plomberie, de menuiserie et de chauffage", "95 %"),
+              ("Réception sans réserve, ou levée des réserves", "100 % (solde)")]
+    tableau = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in lignes)
+    questions = "\n".join(f"<details><summary>{q}</summary><p>{r}</p></details>" for q, r in faq)
+    donnees = json_ld({
+        "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "url": url_page(l, PAGE_CCMI),
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
+    donnees += json_ld({
+        "@context": "https://schema.org", "@type": "Article", "headline": "Appels de fonds CCMI : calendrier légal et vérificateur",
+        "inLanguage": "fr", "dateModified": DATE_CCMI, "mainEntityOfPage": url_page(l, PAGE_CCMI),
+        "author": {"@id": ORGANISATION["@id"]}, "publisher": ORGANISATION})
+    csp = CSP.replace("script-src 'none'", "script-src 'self'")
+    corps = f"""<div class="bandeau-titre"><div class="conteneur" style="max-width:820px">
+  <h1>Appels de fonds CCMI : le calendrier légal et un vérificateur gratuit</h1>
+  <p>Mis à jour le 28 novembre 2026 · par l’équipe MaConstruction</p>
+</div></div>
+<main class="page" id="contenu">
+<div class="encadre"><p><strong>Réponse courte :</strong> dans un contrat de construction de maison individuelle (CCMI) avec fourniture du plan,
+le constructeur ne peut pas appeler plus de 15 % du prix à l’ouverture du chantier, puis au plus 25 %, 40 %, 60 %, 75 % et 95 % au total
+aux étapes suivantes. Le solde est dû à la réception, ou à la levée des réserves. Source : article R231-7 du code de la construction et de l’habitation.</p></div>
+
+<h2>Vérifier un appel de fonds</h2>
+<form id="ccmi-form" class="outil">
+  <label for="ccmi-prix">Prix du contrat (€ TTC)</label>
+  <input id="ccmi-prix" type="text" inputmode="decimal" value="200000" autocomplete="off">
+  <label for="ccmi-etape">Étape atteinte par le chantier</label>
+  <select id="ccmi-etape"></select>
+  <label for="ccmi-verse">Somme déjà versée au constructeur (€)</label>
+  <input id="ccmi-verse" type="text" inputmode="decimal" value="0" autocomplete="off">
+  <button class="bouton plein" type="submit">Calculer</button>
+</form>
+<div class="encadre" aria-live="polite"><p id="ccmi-resultat">Le calcul s’affiche ici (il demande l’activation de JavaScript). Aucune donnée n’est envoyée : tout reste sur votre appareil.</p></div>
+
+<h2>Le calendrier légal, étape par étape</h2>
+<p>Ce sont des plafonds cumulés, calculés sur le prix convenu. Votre contrat peut prévoir des appels plus faibles, jamais plus forts.</p>
+<div class="tableau" tabindex="0"><table><thead><tr><th scope="col">Étape</th><th scope="col">Total maximum appelé</th></tr></thead><tbody>{tableau}</tbody></table></div>
+
+<h2>Ce qu’il faut savoir</h2>
+<ul>
+<li>Chaque appel de fonds doit correspondre à une étape réellement atteinte, pas à une date.</li>
+<li>À la réception : si vous ne faites aucune réserve, le solde est dû. Si vous en faites, vous pouvez consigner jusqu’à 5 % du prix jusqu’à leur levée.</li>
+<li>Notez la date de chaque versement et gardez les factures d’appel : elles servent en cas de désaccord.</li>
+</ul>
+
+<h2>Questions fréquentes</h2>
+{questions}
+
+<h2>Sources officielles</h2>
+<ul>
+<li><a href="{legifrance}" rel="noopener">Légifrance — article R231-7 du code de la construction et de l’habitation</a> (texte lu le 28 novembre 2026)</li>
+<li><a href="https://www.anil.org/" rel="noopener">ANIL — réseau des ADIL, conseil juridique gratuit sur le logement</a></li>
+</ul>
+<p>Cette page informe, elle ne remplace pas un conseil juridique. Elle ne calcule aucun coût de construction.</p>
+
+<div class="encadre"><p><strong>Suivez vos appels de fonds dans MaConstruction.</strong> L’appli garde les échéances de votre chantier,
+vos factures et vos paiements au même endroit, sans inscription. <a href="{store}">Télécharger sur l’App Store</a> ·
+<a href="{m["google_play"]}">Google Play</a></p></div>
+<p><a href="aide.html">Aide et contact</a></p>
+</main>
+<script src="ccmi.js"></script>
+"""
+    return (tete(l, PAGE_CCMI, html.escape(titre, quote=True), html.escape(description, quote=True), donnees,
+                 monolingue=True, csp=csp)
+            + entete(l, PAGE_CCMI, monolingue=True) + corps + pied(l, PAGE_CCMI, monolingue=True))
+
+
 # ---------------------------------------------------------------- racine, sitemap, robots, rejoindre
 
 def racine():
     """Accueil français servi à la racine (aucune redirection : Google et les visiteurs voient la même page)."""
     page = accueil("fr")
     page = page.replace('"../fr/"', '"./"').replace('"../', '"')
-    for p in ("aide.html", "confidentialite.html", "cgu.html"):
+    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI):
         page = page.replace(f'href="{p}"', f'href="fr/{p}"')
     return page.replace("</head>", donnees_racine() + "</head>", 1)
 
@@ -646,13 +756,13 @@ def dates_modification():
     import datetime
     dates = json.loads(DATES.read_text(encoding="utf-8")) if DATES.exists() else {}
     aujourd_hui = datetime.date.today().isoformat()
-    for page in PAGES:
-        for l in LANGUES:
+    for page, l in [(p, x) for p in PAGES for x in LANGUES] + [(PAGE_CCMI, "fr")]:
+        if True:
             url = url_page(l, page)
             empreinte = hashlib.sha256(contenu_principal(RACINE / l / page).encode()).hexdigest()
             ancien = dates.get(url)
             if ancien is None:
-                dates[url] = {"empreinte": empreinte, "date": DATE_INITIALE}
+                dates[url] = {"empreinte": empreinte, "date": DATE_CCMI if page == PAGE_CCMI else DATE_INITIALE}
             elif ancien["empreinte"] != empreinte:
                 dates[url] = {"empreinte": empreinte, "date": aujourd_hui}
     DATES.write_text(json.dumps(dates, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
@@ -672,6 +782,8 @@ def sitemap():
                 lignes.append(f'    <xhtml:link rel="alternate" hreflang="{x}" href="{url_page(x, page)}"/>')
             lignes.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url_x_default(page)}"/>')
             lignes.append("  </url>")
+    lignes += ["  <url>", f"    <loc>{url_page('fr', PAGE_CCMI)}</loc>",
+               f"    <lastmod>{dates[url_page('fr', PAGE_CCMI)]}</lastmod>", "  </url>"]
     lignes.append("</urlset>")
     return "\n".join(lignes) + "\n"
 
@@ -722,6 +834,8 @@ def main():
         (dossier / "aide.html").write_text(aide(l), encoding="utf-8")
         (dossier / "confidentialite.html").write_text(juridique(l, "confidentialite.html", "confidentialite", "confidentialite"), encoding="utf-8")
         (dossier / "cgu.html").write_text(juridique(l, "cgu.html", "cgu", "cgu"), encoding="utf-8")
+    (RACINE / "fr" / PAGE_CCMI).write_text(page_ccmi(), encoding="utf-8")
+    shutil.copyfile(TEXTES.parent / "ccmi.js", RACINE / "fr" / "ccmi.js")
     (RACINE / "index.html").write_text(racine(), encoding="utf-8")
     (RACINE / "aide.html").write_text(racine_page("aide.html", "pied_aide"), encoding="utf-8")
     (RACINE / "confidentialite.html").write_text(racine_page("confidentialite.html", "pied_confidentialite"), encoding="utf-8")
