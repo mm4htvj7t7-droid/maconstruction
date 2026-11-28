@@ -1,6 +1,6 @@
 # Politique de confidentialité de MaConstruction
 
-En vigueur le 18 novembre 2026. Version précédente : 21 octobre 2026.
+En vigueur le 28 novembre 2026. Version précédente : 18 novembre 2026.
 
 Cette politique explique ce que l'application MaConstruction fait de vos données, sur iPhone, iPad et Android. Selon la langue, l'application peut porter un autre nom : MaConstruction (français), Costitecture (anglais), CuentaObra (espagnol), Obraçamento (portugais), Ziegeld (allemand), ContoCantiere (italien), Stenen & Centen (néerlandais). Cette politique vaut pour toutes ses versions.
 
@@ -114,7 +114,7 @@ Il ne voit aucun nom, aucun montant, aucun fournisseur, aucune facture lisible.
 - le jour ; s'il s'agit de la première ouverture ou de la première utilisation du jour ;
 - le nombre de jours depuis l'utilisation précédente et depuis l'installation (compté sur 13 mois au plus) ;
 - le temps passé dans l'application ;
-- la formule utilisée : gratuite, Plus annuel ou Plus à vie ;
+- la formule utilisée : gratuite, Plus mensuel, Plus annuel ou Plus à vie ;
 - des compteurs d'une liste fermée, par exemple « chantier créé », « dépense ajoutée », « avoir ajouté », « article de liste d'achats ajouté », « prix relevé ajouté », « devis de comparaison choisi », « rapport PDF », « partage activé », « offre Plus consultée », « achat Plus ».
 
 **Ce qui n'est jamais envoyé.** Aucun montant ni budget. Aucune facture, aucun devis, aucune photo. Aucun nom de chantier, de lot, d'artisan, d'article ou de fournisseur. Aucune référence, aucun lien, aucune adresse, aucune coordonnée. Aucun texte saisi. Aucun identifiant de téléphone ou d'utilisateur.

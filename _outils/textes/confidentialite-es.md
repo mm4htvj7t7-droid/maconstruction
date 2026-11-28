@@ -1,6 +1,6 @@
 # Política de privacidad de CuentaObra
 
-En vigor desde el 18 de noviembre de 2026. Versión anterior: 21 de octubre de 2026.
+En vigor desde el 28 de noviembre de 2026. Versión anterior: 18 de noviembre de 2026.
 
 Esta política explica qué hace la aplicación CuentaObra con tus datos, en iPhone, iPad y Android. Según el idioma, la aplicación puede llevar otro nombre: MaConstruction (francés), Costitecture (inglés), CuentaObra (español), Obraçamento (portugués), Ziegeld (alemán), ContoCantiere (italiano), Stenen & Centen (neerlandés). Esta política es válida para todas sus versiones.
 
@@ -114,7 +114,7 @@ No ve ningún nombre, ningún importe, ningún proveedor ni ninguna factura legi
 - el día; si se trata de la primera apertura o del primer uso del día;
 - el número de días desde el uso anterior y desde la instalación (contados sobre 13 meses como máximo);
 - el tiempo pasado en la aplicación;
-- la modalidad utilizada: gratuita, Plus anual o Plus de por vida;
+- la modalidad utilizada: gratuita, Plus mensual, Plus anual o Plus de por vida;
 - contadores de una lista cerrada, por ejemplo «obra creada», «gasto añadido», «abono añadido», «artículo de la lista de compras añadido», «precio anotado añadido», «presupuesto de comparación elegido», «informe PDF», «uso compartido activado», «oferta Plus consultada», «compra Plus».
 
 **Lo que nunca se envía.** Ningún importe ni presupuesto. Ninguna factura, ningún presupuesto de profesional, ninguna foto. Ningún nombre de obra, de partida, de profesional, de artículo ni de proveedor. Ninguna referencia, ningún enlace, ninguna dirección, ningún dato de contacto. Ningún texto introducido. Ningún identificador de teléfono ni de usuario.

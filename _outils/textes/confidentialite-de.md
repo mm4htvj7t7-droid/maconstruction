@@ -1,6 +1,6 @@
 # Datenschutzerklärung von Ziegeld
 
-Gültig ab 18. November 2026. Vorherige Fassung: 21. Oktober 2026.
+Gültig ab 28. November 2026. Vorherige Fassung: 18. November 2026.
 
 Diese Erklärung beschreibt, was die App Ziegeld mit deinen Daten macht, auf iPhone, iPad und Android. Je nach Sprache kann die App einen anderen Namen tragen: MaConstruction (Französisch), Costitecture (Englisch), CuentaObra (Spanisch), Obraçamento (Portugiesisch), Ziegeld (Deutsch), ContoCantiere (Italienisch), Stenen & Centen (Niederländisch). Diese Erklärung gilt für alle ihre Versionen.
 
@@ -114,7 +114,7 @@ Er sieht keinen Namen, keinen Betrag, keinen Lieferanten, keine lesbare Rechnung
 - der Tag; ob es sich um das erste Öffnen oder die erste Nutzung des Tages handelt;
 - die Anzahl der Tage seit der vorherigen Nutzung und seit der Installation (höchstens über 13 Monate gezählt);
 - die in der App verbrachte Zeit;
-- die genutzte Version: kostenlos, Plus jährlich oder Plus auf Lebenszeit;
+- die genutzte Version: kostenlos, Plus monatlich, Plus jährlich oder Plus auf Lebenszeit;
 - Zähler aus einer geschlossenen Liste, zum Beispiel „Projekt erstellt“, „Ausgabe hinzugefügt“, „Gutschrift hinzugefügt“, „Artikel zur Einkaufsliste hinzugefügt“, „erfasster Preis hinzugefügt“, „Vergleichsangebot gewählt“, „PDF-Bericht“, „Teilen aktiviert“, „Plus-Kaufoptionen angesehen“, „Plus-Kauf“.
 
 **Was nie gesendet wird.** Kein Betrag und kein Budget. Keine Rechnung, kein Angebot, kein Foto. Kein Name eines Projekts, Gewerks, Handwerkers, Artikels oder Lieferanten. Keine Artikelnummer, kein Link, keine Adresse, keine Kontaktdaten. Kein eingegebener Text. Keine Geräte- oder Nutzerkennung.

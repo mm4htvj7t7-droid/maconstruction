@@ -1,6 +1,6 @@
 # Privacybeleid van Stenen & Centen
 
-Van kracht vanaf 18 november 2026. Vorige versie: 21 oktober 2026.
+Van kracht vanaf 28 november 2026. Vorige versie: 18 november 2026.
 
 Dit beleid legt uit wat de app Stenen & Centen met je gegevens doet, op iPhone, iPad en Android. Afhankelijk van de taal kan de app een andere naam hebben: MaConstruction (Frans), Costitecture (Engels), CuentaObra (Spaans), Obraçamento (Portugees), Ziegeld (Duits), ContoCantiere (Italiaans), Stenen & Centen (Nederlands). Dit beleid geldt voor alle versies ervan.
 
@@ -114,7 +114,7 @@ De server ziet geen enkele naam, geen enkel bedrag, geen enkele leverancier, gee
 - de dag; of het om de eerste keer openen of het eerste gebruik van de dag gaat;
 - het aantal dagen sinds het vorige gebruik en sinds de installatie (geteld over maximaal 13 maanden);
 - de tijd die in de app is doorgebracht;
-- de gebruikte formule: gratis, Plus per jaar of Plus levenslang;
+- de gebruikte formule: gratis, Plus per maand, Plus per jaar of Plus levenslang;
 - tellers uit een gesloten lijst, bijvoorbeeld ‘bouwproject aangemaakt’, ‘uitgave toegevoegd’, ‘creditnota toegevoegd’, ‘artikel op aankooplijst toegevoegd’, ‘genoteerde prijs toegevoegd’, ‘vergelijkingsofferte gekozen’, ‘PDF-rapport’, ‘delen ingeschakeld’, ‘Plus-aanbod bekeken’, ‘Plus-aankoop’.
 
 **Wat nooit wordt verstuurd.** Geen enkel bedrag of budget. Geen enkele factuur, offerte of foto. Geen enkele naam van een bouwproject, post, vakman, artikel of leverancier. Geen enkel artikelnummer, geen enkele link, geen enkel adres, geen enkel contactgegeven. Geen enkele ingevoerde tekst. Geen enkele telefoon- of gebruikers-ID.

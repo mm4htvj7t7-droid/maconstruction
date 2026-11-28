@@ -1,6 +1,6 @@
 # Costitecture Privacy Policy
 
-Effective from 18 November 2026. Previous version: 21 October 2026.
+Effective from 28 November 2026. Previous version: 18 November 2026.
 
 This policy explains what the Costitecture app does with your data, on iPhone, iPad and Android. Depending on the language, the app may have a different name: MaConstruction (French), Costitecture (English), CuentaObra (Spanish), Obraçamento (Portuguese), Ziegeld (German), ContoCantiere (Italian), Stenen & Centen (Dutch). This policy applies to all its versions.
 
@@ -114,7 +114,7 @@ It sees no names, no amounts, no suppliers and no readable invoices.
 - the day; whether it is the first opening or the first use of the day;
 - the number of days since the previous use and since installation (counted over 13 months at most);
 - the time spent in the app;
-- the plan used: free, annual Plus or lifetime Plus;
+- the plan used: free, monthly Plus, annual Plus or lifetime Plus;
 - counters from a closed list, for example “project created”, “expense added”, “credit note added”, “shopping list item added”, “noted price added”, “comparison quote chosen”, “PDF report”, “sharing turned on”, “Plus offer viewed”, “Plus purchase”.
 
 **What is never sent.** No amounts or budgets. No invoices, quotes or photos. No names of projects, stages, contractors, items or suppliers. No references, links, addresses or contact details. No text you enter. No phone or user identifier.

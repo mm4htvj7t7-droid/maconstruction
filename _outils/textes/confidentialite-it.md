@@ -1,6 +1,6 @@
 # Informativa sulla privacy di ContoCantiere
 
-In vigore dal 18 novembre 2026. Versione precedente: 21 ottobre 2026.
+In vigore dal 28 novembre 2026. Versione precedente: 18 novembre 2026.
 
 Questa informativa spiega cosa fa l'app ContoCantiere con i tuoi dati, su iPhone, iPad e Android. A seconda della lingua, l'app può avere un altro nome: MaConstruction (francese), Costitecture (inglese), CuentaObra (spagnolo), Obraçamento (portoghese), Ziegeld (tedesco), ContoCantiere (italiano), Stenen & Centen (olandese). Questa informativa vale per tutte le sue versioni.
 
@@ -114,7 +114,7 @@ Non vede alcun nome, alcun importo, alcun fornitore, alcuna fattura leggibile.
 - il giorno; se si tratta della prima apertura o del primo utilizzo della giornata;
 - il numero di giorni dall'utilizzo precedente e dall'installazione (contati su 13 mesi al massimo);
 - il tempo trascorso nell'app;
-- la formula utilizzata: gratuita, Plus annuale o Plus a vita;
+- la formula utilizzata: gratuita, Plus mensile, Plus annuale o Plus a vita;
 - contatori di un elenco chiuso, per esempio «cantiere creato», «spesa aggiunta», «nota di credito aggiunta», «articolo della lista acquisti aggiunto», «prezzo annotato aggiunto», «preventivo di confronto scelto», «report PDF», «condivisione attivata», «offerta Plus consultata», «acquisto Plus».
 
 **Cosa non viene mai inviato.** Nessun importo né budget. Nessuna fattura, nessun preventivo, nessuna foto. Nessun nome di cantiere, di voce, di artigiano, di articolo o di fornitore. Nessun codice, nessun link, nessun indirizzo, nessun recapito. Nessun testo inserito. Nessun identificativo del telefono o dell'utente.
