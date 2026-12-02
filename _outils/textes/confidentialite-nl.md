@@ -1,6 +1,6 @@
 # Privacybeleid van Stenen & Centen
 
-Van kracht vanaf 28 november 2026. Vorige versie: 18 november 2026.
+Van kracht vanaf 2 december 2026. Vorige versie: 28 november 2026.
 
 Dit beleid legt uit wat de app Stenen & Centen met je gegevens doet, op iPhone, iPad en Android. Afhankelijk van de taal kan de app een andere naam hebben: MaConstruction (Frans), Costitecture (Engels), CuentaObra (Spaans), Obraçamento (Portugees), Ziegeld (Duits), ContoCantiere (Italiaans), Stenen & Centen (Nederlands). Dit beleid geldt voor alle versies ervan.
 
@@ -29,6 +29,7 @@ Dit beleid legt uit wat de app Stenen & Centen met je gegevens doet, op iPhone, 
 - Europese Unie: de uitgever is gevestigd in Frankrijk. Er is geen vertegenwoordiger nodig.
 - Zwitserland: er is geen vertegenwoordiger aangewezen. De Zwitserse wet vereist dat in ons geval niet.
 - Verenigd Koninkrijk: versie 2.0 wordt daar voorlopig niet aangeboden. De kwestie van een vertegenwoordiger wordt geregeld vóór een eventuele lancering in het Verenigd Koninkrijk.
+- Australië en Nieuw-Zeeland: er is geen vertegenwoordiger vereist.
 
 ## 2. Onze principes
 
@@ -217,6 +218,7 @@ De app kan je vragen haar te beoordelen, via het officiële systeem van de App S
 - Voor het Verenigd Koninkrijk en Zwitserland gelden deze bepalingen met de aanvullingen die hun wetgeving voorschrijft.
 - De website wordt door GitHub in de Verenigde Staten gehost (§ 3.9). E-mails aan de hulpdienst worden door Microsoft ontvangen (§ 3.10).
 - **Canada en Quebec**: je persoonlijke informatie kan buiten Canada en buiten Quebec worden verwerkt, met name in de Europese Unie en de Verenigde Staten. Ze blijft beschermd door de maatregelen die hier worden beschreven.
+- **Australië en Nieuw-Zeeland**: je persoonlijke informatie kan buiten je land worden verwerkt, met name in de Europese Unie en de Verenigde Staten. Ze blijft beschermd door de maatregelen die hier worden beschreven.
 
 ## 7. Beveiliging
 
@@ -243,7 +245,7 @@ Je kunt op elk moment:
 **Hoe je je rechten uitoefent.**
 - Schrijf naar discount421@outlook.fr of naar 9B rue Antoine Durafour, 42420 Lorette, France.
 - Dat is kosteloos.
-- Wij antwoorden binnen een maand, of binnen 30 dagen in Quebec en Canada. Deze termijn kan worden verlengd in de gevallen waarin de wet daarin voorziet; dat laten wij je dan weten.
+- Wij antwoorden binnen een maand, binnen 30 dagen in Quebec, Canada en Australië, of binnen 20 werkdagen in Nieuw-Zeeland. Deze termijn kan worden verlengd in de gevallen waarin de wet daarin voorziet; dat laten wij je dan weten.
 - Wij kunnen je om informatie vragen om je identiteit te controleren, alleen als dat nodig is.
 
 ### Europese Unie en Europese Economische Ruimte (AVG)
@@ -263,6 +265,7 @@ Je kunt een klacht indienen bij de gegevensbeschermingsautoriteit van je land:
 | Oostenrijk | Datenschutzbehörde | dsb.gv.at |
 | Italië | Garante per la protezione dei dati personali | garanteprivacy.it |
 | Nederland | Autoriteit Persoonsgegevens | autoriteitpersoonsgegevens.nl |
+| Ierland | Data Protection Commission | dataprotection.ie |
 
 Omdat de uitgever in Frankrijk is gevestigd, is de CNIL zijn leidende toezichthoudende autoriteit.
 
@@ -284,6 +287,14 @@ Je hebt dezelfde rechten als in de Europese Unie. Autoriteit: Information Commis
 ### Rest van Canada (PIPEDA)
 
 Je hebt recht op inzage en rectificatie, en je kunt je toestemming intrekken. Autoriteit: Commissariat à la protection de la vie privée du Canada, priv.gc.ca.
+
+### Australië (Privacy Act 1988)
+
+Je kunt vragen om inzage in en correctie van je persoonlijke informatie, en je toestemming intrekken. Autoriteit: Office of the Australian Information Commissioner (OAIC), oaic.gov.au.
+
+### Nieuw-Zeeland (Privacy Act 2020)
+
+Je kunt vragen om inzage in en correctie van je persoonlijke informatie, en je toestemming intrekken. Autoriteit: Office of the Privacy Commissioner, privacy.org.nz.
 
 ### Californië en andere staten van de Verenigde Staten
 

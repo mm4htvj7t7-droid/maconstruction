@@ -1,6 +1,6 @@
 # Allgemeine Nutzungsbedingungen von Ziegeld
 
-Gültig ab 28. November 2026.
+Gültig ab 2. Dezember 2026.
 
 Diese Bedingungen gelten für die App Ziegeld auf iPhone, iPad und Android sowie für ihr kostenpflichtiges Angebot Ziegeld Plus. Je nach Sprache kann die App einen anderen Namen tragen: MaConstruction (Französisch), Costitecture (Englisch), CuentaObra (Spanisch), Obraçamento (Portugiesisch), Ziegeld (Deutsch), ContoCantiere (Italienisch), Stenen & Centen (Niederländisch). Diese Bedingungen gelten für alle ihre Versionen.
 
@@ -142,7 +142,7 @@ Nach der Kündigung bleibt Plus bis zum Ende des bereits bezahlten Zeitraums (Mo
 ## 7. Gesetzliche Gewährleistung
 
 - Die App und Ziegeld Plus müssen wie angekündigt funktionieren. Das ist die gesetzliche Gewährleistung für die Vertragsmäßigkeit digitaler Inhalte und Dienstleistungen.
-- In Frankreich ist sie in den Artikeln L224-25-12 ff. des französischen Verbrauchergesetzbuchs (Code de la consommation) geregelt. Die anderen Länder haben gleichwertige Regeln.
+- In Frankreich ist sie in den Artikeln L224-25-12 ff. des französischen Verbrauchergesetzbuchs (Code de la consommation) geregelt. Die anderen Länder haben gleichwertige Regeln. In Australien gelten die Verbrauchergarantien des Australian Consumer Law, in Neuseeland die des Consumer Guarantees Act 1993.
 - Sie gilt:
   - 2 Jahre für einen einmaligen Kauf („Plus auf Lebenszeit“);
   - während der gesamten Laufzeit des Abos für „Plus für ein Jahr“ und „Plus monatlich“.
@@ -188,7 +188,7 @@ Nach der Kündigung bleibt Plus bis zum Ende des bereits bezahlten Zeitraums (Mo
 ## 11. Anwendbares Recht und Streitigkeiten
 
 - Diese Bedingungen unterliegen französischem Recht.
-- Wenn du Verbraucher bist, behältst du den Schutz der zwingenden Vorschriften des Landes, in dem du lebst. Das gilt in der Europäischen Union, in der Schweiz, im Vereinigten Königreich, in Kanada (einschließlich Québec) und in den Vereinigten Staaten.
+- Wenn du Verbraucher bist, behältst du den Schutz der zwingenden Vorschriften des Landes, in dem du lebst. Das gilt in der Europäischen Union, in der Schweiz, im Vereinigten Königreich, in Kanada (einschließlich Québec), in den Vereinigten Staaten, in Australien und in Neuseeland.
 - Du kannst das Gericht deines Wohnorts anrufen, wenn das Recht deines Landes es erlaubt.
 - Die französische Fassung dieser Bedingungen ist zuerst verfügbar. Sie sind auch in die anderen Sprachen der App übersetzt. Weicht eine Übersetzung ab, gilt die für dich günstigste Fassung.
 

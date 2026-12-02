@@ -1,6 +1,6 @@
 # Datenschutzerklärung von Ziegeld
 
-Gültig ab 28. November 2026. Vorherige Fassung: 18. November 2026.
+Gültig ab 2. Dezember 2026. Vorherige Fassung: 28. November 2026.
 
 Diese Erklärung beschreibt, was die App Ziegeld mit deinen Daten macht, auf iPhone, iPad und Android. Je nach Sprache kann die App einen anderen Namen tragen: MaConstruction (Französisch), Costitecture (Englisch), CuentaObra (Spanisch), Obraçamento (Portugiesisch), Ziegeld (Deutsch), ContoCantiere (Italienisch), Stenen & Centen (Niederländisch). Diese Erklärung gilt für alle ihre Versionen.
 
@@ -29,6 +29,7 @@ Diese Erklärung beschreibt, was die App Ziegeld mit deinen Daten macht, auf iPh
 - Europäische Union: Der Anbieter ist in Frankreich niedergelassen. Ein Vertreter ist nicht erforderlich.
 - Schweiz: Es ist kein Vertreter benannt. Das Schweizer Recht verlangt dies in unserem Fall nicht.
 - Vereinigtes Königreich: Version 2.0 wird dort vorerst nicht angeboten. Die Frage eines Vertreters wird vor jeder Markteinführung im Vereinigten Königreich geklärt.
+- Australien und Neuseeland: Ein Vertreter ist nicht vorgeschrieben.
 
 ## 2. Unsere Grundsätze
 
@@ -217,6 +218,7 @@ Die App kann dich bitten, sie zu bewerten, über das offizielle System des App S
 - Für das Vereinigte Königreich und die Schweiz gelten diese Klauseln mit den Ergänzungen, die ihr Recht vorsieht.
 - Die Website wird von GitHub in den Vereinigten Staaten gehostet (§ 3.9). Support-E-Mails werden von Microsoft empfangen (§ 3.10).
 - **Kanada und Québec**: Deine Informationen können außerhalb Kanadas und außerhalb Québecs verarbeitet werden, insbesondere in der Europäischen Union und in den Vereinigten Staaten. Sie bleiben durch die hier beschriebenen Maßnahmen geschützt.
+- **Australien und Neuseeland**: Deine Informationen können außerhalb deines Landes verarbeitet werden, insbesondere in der Europäischen Union und in den Vereinigten Staaten. Sie bleiben durch die hier beschriebenen Maßnahmen geschützt.
 
 ## 7. Sicherheit
 
@@ -243,7 +245,7 @@ Du kannst jederzeit:
 **So übst du deine Rechte aus.**
 - Schreib an discount421@outlook.fr oder an 9B rue Antoine Durafour, 42420 Lorette, France.
 - Das ist kostenlos.
-- Wir antworten innerhalb eines Monats, in Québec und Kanada innerhalb von 30 Tagen. Diese Frist kann in den gesetzlich vorgesehenen Fällen verlängert werden; wir teilen dir das mit.
+- Wir antworten innerhalb eines Monats, in Québec, Kanada und Australien innerhalb von 30 Tagen, in Neuseeland innerhalb von 20 Arbeitstagen. Diese Frist kann in den gesetzlich vorgesehenen Fällen verlängert werden; wir teilen dir das mit.
 - Wir können dich um eine Angabe bitten, um deine Identität zu prüfen, aber nur, wenn das nötig ist.
 
 ### Europäische Union und Europäischer Wirtschaftsraum (DSGVO)
@@ -263,6 +265,7 @@ Du kannst bei der Datenschutzbehörde deines Landes Beschwerde einlegen:
 | Österreich | Datenschutzbehörde | dsb.gv.at |
 | Italien | Garante per la protezione dei dati personali | garanteprivacy.it |
 | Niederlande | Autoriteit Persoonsgegevens | autoriteitpersoonsgegevens.nl |
+| Irland | Data Protection Commission | dataprotection.ie |
 
 Da der Anbieter in Frankreich niedergelassen ist, ist die CNIL seine federführende Aufsichtsbehörde.
 
@@ -284,6 +287,14 @@ Du hast dieselben Rechte wie in der Europäischen Union. Behörde: Information C
 ### Übriges Kanada (PIPEDA)
 
 Du hast das Recht auf Auskunft und Berichtigung und kannst deine Einwilligung widerrufen. Behörde: Office of the Privacy Commissioner of Canada (Commissariat à la protection de la vie privée du Canada), priv.gc.ca.
+
+### Australien (Privacy Act 1988)
+
+Du kannst Auskunft über deine personenbezogenen Informationen und ihre Berichtigung verlangen und deine Einwilligung widerrufen. Behörde: Office of the Australian Information Commissioner (OAIC), oaic.gov.au.
+
+### Neuseeland (Privacy Act 2020)
+
+Du kannst Auskunft über deine personenbezogenen Informationen und ihre Berichtigung verlangen und deine Einwilligung widerrufen. Behörde: Office of the Privacy Commissioner, privacy.org.nz.
 
 ### Kalifornien und andere US-Bundesstaaten
 

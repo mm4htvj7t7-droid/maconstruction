@@ -1,6 +1,6 @@
 # Política de privacidad de CuentaObra
 
-En vigor desde el 28 de noviembre de 2026. Versión anterior: 18 de noviembre de 2026.
+En vigor desde el 2 de diciembre de 2026. Versión anterior: 28 de noviembre de 2026.
 
 Esta política explica qué hace la aplicación CuentaObra con tus datos, en iPhone, iPad y Android. Según el idioma, la aplicación puede llevar otro nombre: MaConstruction (francés), Costitecture (inglés), CuentaObra (español), Obraçamento (portugués), Ziegeld (alemán), ContoCantiere (italiano), Stenen & Centen (neerlandés). Esta política es válida para todas sus versiones.
 
@@ -29,6 +29,7 @@ Esta política explica qué hace la aplicación CuentaObra con tus datos, en iPh
 - Unión Europea: el editor está establecido en Francia. No se necesita ningún representante.
 - Suiza: no se ha designado ningún representante. La ley suiza no lo exige en nuestro caso.
 - Reino Unido: la versión 2.0 no se ofrece allí por el momento. La cuestión del representante se resolverá antes de cualquier lanzamiento en el Reino Unido.
+- Australia y Nueva Zelanda: no se exige ningún representante.
 
 ## 2. Nuestros principios
 
@@ -217,6 +218,7 @@ La aplicación puede proponerte que la valores, mediante el sistema oficial de l
 - Para el Reino Unido y Suiza, estas cláusulas se aplican con los complementos previstos por su legislación.
 - El sitio web está alojado en Estados Unidos por GitHub (§ 3.9). Los correos de asistencia los recibe Microsoft (§ 3.10).
 - **Canadá y Quebec**: tu información puede tratarse fuera de Canadá y fuera de Quebec, en particular en la Unión Europea y en los Estados Unidos. Sigue protegida por las medidas descritas aquí.
+- **Australia y Nueva Zelanda**: tu información puede tratarse fuera de tu país, en particular en la Unión Europea y en los Estados Unidos. Sigue protegida por las medidas descritas aquí.
 
 ## 7. Seguridad
 
@@ -243,7 +245,7 @@ Puedes en cualquier momento:
 **Cómo ejercer tus derechos.**
 - Escribe a discount421@outlook.fr o a 9B rue Antoine Durafour, 42420 Lorette, France.
 - Es gratuito.
-- Respondemos en el plazo de un mes, o de 30 días en Quebec y en Canadá. Este plazo puede ampliarse en los casos previstos por la ley; te lo diremos.
+- Respondemos en el plazo de un mes, de 30 días en Quebec, en Canadá y en Australia, o de 20 días hábiles en Nueva Zelanda. Este plazo puede ampliarse en los casos previstos por la ley; te lo diremos.
 - Podemos pedirte información para verificar tu identidad, solo si es necesario.
 
 ### Unión Europea y Espacio Económico Europeo (RGPD)
@@ -263,6 +265,7 @@ Puedes presentar una reclamación ante la autoridad de protección de datos de t
 | Austria | Datenschutzbehörde | dsb.gv.at |
 | Italia | Garante per la protezione dei dati personali | garanteprivacy.it |
 | Países Bajos | Autoriteit Persoonsgegevens | autoriteitpersoonsgegevens.nl |
+| Irlanda | Data Protection Commission | dataprotection.ie |
 
 Como el editor está establecido en Francia, la CNIL es su autoridad principal.
 
@@ -284,6 +287,14 @@ Tienes los mismos derechos que en la Unión Europea. Autoridad: Information Comm
 ### Resto de Canadá (LPRPDE)
 
 Tienes derecho de acceso y rectificación, y puedes retirar tu consentimiento. Autoridad: Commissariat à la protection de la vie privée du Canada, priv.gc.ca.
+
+### Australia (Privacy Act 1988)
+
+Puedes pedir el acceso a tu información personal y su corrección, y retirar tu consentimiento. Autoridad: Office of the Australian Information Commissioner (OAIC), oaic.gov.au.
+
+### Nueva Zelanda (Privacy Act 2020)
+
+Puedes pedir el acceso a tu información personal y su corrección, y retirar tu consentimiento. Autoridad: Office of the Privacy Commissioner, privacy.org.nz.
 
 ### California y otros estados de los Estados Unidos
 

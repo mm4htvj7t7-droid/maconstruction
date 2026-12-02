@@ -1,6 +1,6 @@
 # Algemene gebruiksvoorwaarden van Stenen & Centen
 
-Van kracht vanaf 28 november 2026.
+Van kracht vanaf 2 december 2026.
 
 Deze voorwaarden gelden voor de app Stenen & Centen op iPhone, iPad en Android, en voor het betaalde aanbod Stenen & Centen Plus. Afhankelijk van de taal kan de app een andere naam hebben: MaConstruction (Frans), Costitecture (Engels), CuentaObra (Spaans), Obraçamento (Portugees), Ziegeld (Duits), ContoCantiere (Italiaans), Stenen & Centen (Nederlands). Deze voorwaarden gelden voor alle versies ervan.
 
@@ -142,7 +142,7 @@ Na het opzeggen blijft Plus actief tot het einde van de periode die al is betaal
 ## 7. Wettelijke conformiteitsgarantie
 
 - De app en Stenen & Centen Plus moeten werken zoals aangekondigd. Dat is de wettelijke conformiteitsgarantie voor digitale inhoud en digitale diensten.
-- In Frankrijk is die geregeld in artikel L224-25-12 en volgende van de Code de la consommation (het Franse consumentenwetboek). Andere landen hebben gelijkwaardige regels.
+- In Frankrijk is die geregeld in artikel L224-25-12 en volgende van de Code de la consommation (het Franse consumentenwetboek). Andere landen hebben gelijkwaardige regels. In Australië gelden de consumentengaranties van de Australian Consumer Law; in Nieuw-Zeeland die van de Consumer Guarantees Act 1993.
 - De garantie geldt:
   - 2 jaar voor een eenmalige aankoop (‘Plus levenslang’);
   - de hele looptijd van het abonnement voor ‘Plus voor een jaar’ en ‘Plus per maand’.
@@ -188,7 +188,7 @@ Na het opzeggen blijft Plus actief tot het einde van de periode die al is betaal
 ## 11. Toepasselijk recht en geschillen
 
 - Op deze voorwaarden is het Franse recht van toepassing.
-- Als je consument bent, behoud je de bescherming van de dwingende regels van het land waar je woont. Dat is het geval in de Europese Unie, Zwitserland, het Verenigd Koninkrijk, Canada (inclusief Quebec) en de Verenigde Staten.
+- Als je consument bent, behoud je de bescherming van de dwingende regels van het land waar je woont. Dat is het geval in de Europese Unie, Zwitserland, het Verenigd Koninkrijk, Canada (inclusief Quebec), de Verenigde Staten, Australië en Nieuw-Zeeland.
 - Je kunt je wenden tot de rechter van de plaats waar je woont, als de wet van je land dat toestaat.
 - De Franse versie van deze voorwaarden is als eerste beschikbaar. De voorwaarden zijn ook vertaald in de andere talen van de app. Als een vertaling afwijkt, geldt de versie die voor jou het gunstigst is.
 

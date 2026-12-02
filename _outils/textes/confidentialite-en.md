@@ -1,6 +1,6 @@
 # Costitecture Privacy Policy
 
-Effective from 28 November 2026. Previous version: 18 November 2026.
+Effective from 2 December 2026. Previous version: 28 November 2026.
 
 This policy explains what the Costitecture app does with your data, on iPhone, iPad and Android. Depending on the language, the app may have a different name: MaConstruction (French), Costitecture (English), CuentaObra (Spanish), Obraçamento (Portuguese), Ziegeld (German), ContoCantiere (Italian), Stenen & Centen (Dutch). This policy applies to all its versions.
 
@@ -29,6 +29,7 @@ This policy explains what the Costitecture app does with your data, on iPhone, i
 - European Union: the publisher is established in France. No representative is required.
 - Switzerland: no representative has been appointed. Swiss law does not require one in our case.
 - United Kingdom: version 2.0 is not offered there for the time being. The question of a UK representative will be settled before any launch in the United Kingdom.
+- Australia and New Zealand: no representative is required.
 
 ## 2. Our principles
 
@@ -217,6 +218,7 @@ The app may invite you to rate it, through the official system of the App Store 
 - For the United Kingdom and Switzerland, these clauses apply with the additions required by their law.
 - The website is hosted in the United States by GitHub (§ 3.9). Support emails are received by Microsoft (§ 3.10).
 - **Canada and Quebec**: your personal information may be processed outside Canada and outside Quebec, in particular in the European Union and the United States. It remains protected by the measures described here.
+- **Australia and New Zealand**: your personal information may be processed outside your country, in particular in the European Union and the United States. It remains protected by the measures described here.
 
 ## 7. Security
 
@@ -243,7 +245,7 @@ At any time, you can:
 **How to exercise your rights.**
 - Write to discount421@outlook.fr or to 9B rue Antoine Durafour, 42420 Lorette, France.
 - It is free of charge.
-- We reply within one month, or within 30 days in Quebec and Canada. This period may be extended in the cases provided for by law; we will let you know.
+- We reply within one month, within 30 days in Quebec, Canada and Australia, or within 20 working days in New Zealand. This period may be extended in the cases provided for by law; we will let you know.
 - We may ask you for information to verify your identity, only if necessary.
 
 ### European Union and European Economic Area (GDPR)
@@ -263,6 +265,7 @@ You can lodge a complaint with the data protection authority of your country:
 | Austria | Datenschutzbehörde | dsb.gv.at |
 | Italy | Garante per la protezione dei dati personali | garanteprivacy.it |
 | Netherlands | Autoriteit Persoonsgegevens | autoriteitpersoonsgegevens.nl |
+| Ireland | Data Protection Commission | dataprotection.ie |
 
 As the publisher is established in France, the CNIL is its lead authority.
 
@@ -284,6 +287,14 @@ You have the same rights as in the European Union. Authority: Information Commis
 ### Rest of Canada (PIPEDA)
 
 You have the right of access and rectification, and can withdraw your consent. Authority: Office of the Privacy Commissioner of Canada, priv.gc.ca.
+
+### Australia (Privacy Act 1988)
+
+You can ask to access and correct your personal information, and withdraw your consent. Authority: Office of the Australian Information Commissioner (OAIC), oaic.gov.au.
+
+### New Zealand (Privacy Act 2020)
+
+You can ask to access and correct your personal information, and withdraw your consent. Authority: Office of the Privacy Commissioner, privacy.org.nz.
 
 ### California and other US states
 

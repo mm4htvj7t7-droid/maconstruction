@@ -1,6 +1,6 @@
 # Politique de confidentialité de MaConstruction
 
-En vigueur le 28 novembre 2026. Version précédente : 18 novembre 2026.
+En vigueur le 2 décembre 2026. Version précédente : 28 novembre 2026.
 
 Cette politique explique ce que l'application MaConstruction fait de vos données, sur iPhone, iPad et Android. Selon la langue, l'application peut porter un autre nom : MaConstruction (français), Costitecture (anglais), CuentaObra (espagnol), Obraçamento (portugais), Ziegeld (allemand), ContoCantiere (italien), Stenen & Centen (néerlandais). Cette politique vaut pour toutes ses versions.
 
@@ -29,6 +29,7 @@ Cette politique explique ce que l'application MaConstruction fait de vos donnée
 - Union européenne : l'éditeur est établi en France. Aucun représentant n'est nécessaire.
 - Suisse : aucun représentant n'est désigné. La loi suisse ne l'exige pas dans notre cas.
 - Royaume-Uni : la version 2.0 n'y est pas proposée pour le moment. La question du représentant sera réglée avant tout lancement au Royaume-Uni.
+- Australie et Nouvelle-Zélande : aucun représentant n'est exigé.
 
 ## 2. Nos principes
 
@@ -217,6 +218,7 @@ L'application peut vous proposer de la noter, par le système officiel de l'App 
 - Pour le Royaume-Uni et la Suisse, ces clauses s'appliquent avec les compléments prévus par leur loi.
 - Le site est hébergé aux États-Unis par GitHub (§ 3.9). Les e-mails d'assistance sont reçus par Microsoft (§ 3.10).
 - **Canada et Québec** : vos renseignements peuvent être traités hors du Canada et hors du Québec, notamment dans l'Union européenne et aux États-Unis. Ils restent protégés par les mesures décrites ici.
+- **Australie et Nouvelle-Zélande** : vos informations peuvent être traitées hors de votre pays, notamment dans l'Union européenne et aux États-Unis. Elles restent protégées par les mesures décrites ici.
 
 ## 7. Sécurité
 
@@ -243,7 +245,7 @@ Vous pouvez à tout moment :
 **Comment exercer vos droits.**
 - Écrivez à discount421@outlook.fr ou à 9B rue Antoine Durafour, 42420 Lorette, France.
 - C'est gratuit.
-- Nous répondons dans un délai d'un mois, ou de 30 jours au Québec et au Canada. Ce délai peut être prolongé dans les cas prévus par la loi ; nous vous le dirons.
+- Nous répondons dans un délai d'un mois, de 30 jours au Québec, au Canada et en Australie, ou de 20 jours ouvrés en Nouvelle-Zélande. Ce délai peut être prolongé dans les cas prévus par la loi ; nous vous le dirons.
 - Nous pouvons vous demander une information pour vérifier votre identité, seulement si c'est nécessaire.
 
 ### Union européenne et Espace économique européen (RGPD)
@@ -263,6 +265,7 @@ Vous pouvez porter plainte auprès de l'autorité de protection des données de 
 | Autriche | Datenschutzbehörde | dsb.gv.at |
 | Italie | Garante per la protezione dei dati personali | garanteprivacy.it |
 | Pays-Bas | Autoriteit Persoonsgegevens | autoriteitpersoonsgegevens.nl |
+| Irlande | Data Protection Commission | dataprotection.ie |
 
 L'éditeur étant établi en France, la CNIL est son autorité principale.
 
@@ -284,6 +287,14 @@ Vous avez les mêmes droits que dans l'Union européenne. Autorité : Informatio
 ### Reste du Canada (LPRPDE)
 
 Vous avez le droit d'accès et de rectification, et pouvez retirer votre consentement. Autorité : Commissariat à la protection de la vie privée du Canada, priv.gc.ca.
+
+### Australie (Privacy Act 1988)
+
+Vous pouvez demander l'accès à vos informations personnelles et leur correction, et retirer votre consentement. Autorité : Office of the Australian Information Commissioner (OAIC), oaic.gov.au.
+
+### Nouvelle-Zélande (Privacy Act 2020)
+
+Vous pouvez demander l'accès à vos informations personnelles et leur correction, et retirer votre consentement. Autorité : Office of the Privacy Commissioner, privacy.org.nz.
 
 ### Californie et autres États des États-Unis
 

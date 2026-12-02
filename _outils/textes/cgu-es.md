@@ -1,6 +1,6 @@
 # Condiciones generales de uso de CuentaObra
 
-En vigor desde el 28 de noviembre de 2026.
+En vigor desde el 2 de diciembre de 2026.
 
 Estas condiciones se aplican a la aplicación CuentaObra en iPhone, iPad y Android, y a su oferta de pago CuentaObra Plus. Según el idioma, la aplicación puede llevar otro nombre: MaConstruction (francés), Costitecture (inglés), CuentaObra (español), Obraçamento (portugués), Ziegeld (alemán), ContoCantiere (italiano), Stenen & Centen (neerlandés). Estas condiciones son válidas para todas sus versiones.
 
@@ -142,7 +142,7 @@ Tras la cancelación, Plus sigue activo hasta el final del periodo ya pagado (me
 ## 7. Garantía legal de conformidad
 
 - La aplicación y CuentaObra Plus deben funcionar tal y como se anuncian. Es la garantía legal de conformidad de los contenidos y servicios digitales.
-- En Francia, está prevista en los artículos L224-25-12 y siguientes del Código de Consumo francés (Code de la consommation). Los demás países tienen normas equivalentes.
+- En Francia, está prevista en los artículos L224-25-12 y siguientes del Código de Consumo francés (Code de la consommation). Los demás países tienen normas equivalentes. En Australia se aplican las garantías de la Australian Consumer Law; en Nueva Zelanda, las de la Consumer Guarantees Act 1993.
 - Su duración es de:
   - 2 años para una compra única («Plus de por vida»);
   - toda la duración de la suscripción para «Plus por un año» y «Plus mensual».
@@ -188,7 +188,7 @@ Tras la cancelación, Plus sigue activo hasta el final del periodo ya pagado (me
 ## 11. Ley aplicable y litigios
 
 - Estas condiciones se rigen por el derecho francés.
-- Si eres consumidor, conservas la protección de las normas imperativas del país en el que vives. Es el caso en la Unión Europea, Suiza, el Reino Unido, Canadá (incluido Quebec) y los Estados Unidos.
+- Si eres consumidor, conservas la protección de las normas imperativas del país en el que vives. Es el caso en la Unión Europea, Suiza, el Reino Unido, Canadá (incluido Quebec), los Estados Unidos, Australia y Nueva Zelanda.
 - Puedes acudir al tribunal del lugar en el que vives, si la ley de tu país lo permite.
 - La versión francesa de estas condiciones es la primera disponible. También están traducidas a los demás idiomas de la aplicación. Si una traducción difiere, se aplica la versión más favorable para ti.
 

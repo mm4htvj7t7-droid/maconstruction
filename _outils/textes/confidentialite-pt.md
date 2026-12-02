@@ -1,6 +1,6 @@
 # Política de privacidade do Obraçamento
 
-Em vigor a partir de 28 de novembro de 2026. Versão anterior: 18 de novembro de 2026.
+Em vigor a partir de 2 de dezembro de 2026. Versão anterior: 28 de novembro de 2026.
 
 Esta política explica o que a aplicação Obraçamento faz com os seus dados, no iPhone, iPad e Android. Consoante o idioma, a aplicação pode ter outro nome: MaConstruction (francês), Costitecture (inglês), CuentaObra (espanhol), Obraçamento (português), Ziegeld (alemão), ContoCantiere (italiano), Stenen & Centen (neerlandês). Esta política vale para todas as suas versões.
 
@@ -29,6 +29,7 @@ Esta política explica o que a aplicação Obraçamento faz com os seus dados, n
 - União Europeia: o editor está estabelecido em França. Não é necessário nenhum representante.
 - Suíça: não foi designado nenhum representante. A lei suíça não o exige no nosso caso.
 - Reino Unido: a versão 2.0 não é aí proposta de momento. A questão do representante será resolvida antes de qualquer lançamento no Reino Unido.
+- Austrália e Nova Zelândia: não é exigido nenhum representante.
 
 ## 2. Os nossos princípios
 
@@ -217,6 +218,7 @@ A aplicação pode propor-lhe que a avalie, através do sistema oficial da App S
 - Para o Reino Unido e a Suíça, estas cláusulas aplicam-se com os complementos previstos na respetiva lei.
 - O site está alojado nos Estados Unidos pela GitHub (§ 3.9). Os e-mails de assistência são recebidos pela Microsoft (§ 3.10).
 - **Canadá e Quebeque**: as suas informações podem ser tratadas fora do Canadá e fora do Quebeque, nomeadamente na União Europeia e nos Estados Unidos. Continuam protegidas pelas medidas aqui descritas.
+- **Austrália e Nova Zelândia**: as suas informações podem ser tratadas fora do seu país, nomeadamente na União Europeia e nos Estados Unidos. Continuam protegidas pelas medidas aqui descritas.
 
 ## 7. Segurança
 
@@ -243,7 +245,7 @@ Pode, a qualquer momento:
 **Como exercer os seus direitos.**
 - Escreva para discount421@outlook.fr ou para 9B rue Antoine Durafour, 42420 Lorette, France.
 - É gratuito.
-- Respondemos no prazo de um mês, ou de 30 dias no Quebeque e no Canadá. Este prazo pode ser prorrogado nos casos previstos na lei; nesse caso, informamos.
+- Respondemos no prazo de um mês, de 30 dias no Quebeque, no Canadá e na Austrália, ou de 20 dias úteis na Nova Zelândia. Este prazo pode ser prorrogado nos casos previstos na lei; nesse caso, informamos.
 - Podemos pedir-lhe uma informação para verificar a sua identidade, apenas se for necessário.
 
 ### União Europeia e Espaço Económico Europeu (RGPD)
@@ -263,6 +265,7 @@ Pode apresentar reclamação junto da autoridade de proteção de dados do seu p
 | Áustria | Datenschutzbehörde | dsb.gv.at |
 | Itália | Garante per la protezione dei dati personali | garanteprivacy.it |
 | Países Baixos | Autoriteit Persoonsgegevens | autoriteitpersoonsgegevens.nl |
+| Irlanda | Data Protection Commission | dataprotection.ie |
 
 Uma vez que o editor está estabelecido em França, a CNIL é a sua autoridade principal.
 
@@ -284,6 +287,14 @@ Tem os mesmos direitos que na União Europeia. Autoridade: Information Commissio
 ### Resto do Canadá (LPRPDE)
 
 Tem direito de acesso e de retificação, e pode retirar o seu consentimento. Autoridade: Commissariat à la protection de la vie privée du Canada, priv.gc.ca.
+
+### Austrália (Privacy Act 1988)
+
+Pode pedir o acesso às suas informações pessoais e a sua correção, e retirar o seu consentimento. Autoridade: Office of the Australian Information Commissioner (OAIC), oaic.gov.au.
+
+### Nova Zelândia (Privacy Act 2020)
+
+Pode pedir o acesso às suas informações pessoais e a sua correção, e retirar o seu consentimento. Autoridade: Office of the Privacy Commissioner, privacy.org.nz.
 
 ### Califórnia e outros estados dos Estados Unidos
 

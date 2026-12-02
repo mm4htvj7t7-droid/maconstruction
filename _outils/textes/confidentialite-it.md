@@ -1,6 +1,6 @@
 # Informativa sulla privacy di ContoCantiere
 
-In vigore dal 28 novembre 2026. Versione precedente: 18 novembre 2026.
+In vigore dal 2 dicembre 2026. Versione precedente: 28 novembre 2026.
 
 Questa informativa spiega cosa fa l'app ContoCantiere con i tuoi dati, su iPhone, iPad e Android. A seconda della lingua, l'app può avere un altro nome: MaConstruction (francese), Costitecture (inglese), CuentaObra (spagnolo), Obraçamento (portoghese), Ziegeld (tedesco), ContoCantiere (italiano), Stenen & Centen (olandese). Questa informativa vale per tutte le sue versioni.
 
@@ -29,6 +29,7 @@ Questa informativa spiega cosa fa l'app ContoCantiere con i tuoi dati, su iPhone
 - Unione europea: l'editore è stabilito in Francia. Non è necessario alcun rappresentante.
 - Svizzera: non è designato alcun rappresentante. La legge svizzera non lo richiede nel nostro caso.
 - Regno Unito: la versione 2.0 non vi è proposta per il momento. La questione del rappresentante sarà risolta prima di qualsiasi lancio nel Regno Unito.
+- Australia e Nuova Zelanda: non è richiesto alcun rappresentante.
 
 ## 2. I nostri principi
 
@@ -217,6 +218,7 @@ L'app può proporti di valutarla, tramite il sistema ufficiale dell'App Store (A
 - Per il Regno Unito e la Svizzera, queste clausole si applicano con le integrazioni previste dalla loro legge.
 - Il sito è ospitato negli Stati Uniti da GitHub (§ 3.9). Le e-mail di assistenza sono ricevute da Microsoft (§ 3.10).
 - **Canada e Québec**: le tue informazioni possono essere trattate fuori dal Canada e fuori dal Québec, in particolare nell'Unione europea e negli Stati Uniti. Restano protette dalle misure descritte qui.
+- **Australia e Nuova Zelanda**: le tue informazioni possono essere trattate fuori dal tuo paese, in particolare nell'Unione europea e negli Stati Uniti. Restano protette dalle misure descritte qui.
 
 ## 7. Sicurezza
 
@@ -243,7 +245,7 @@ Puoi in qualsiasi momento:
 **Come esercitare i tuoi diritti.**
 - Scrivi a discount421@outlook.fr o a 9B rue Antoine Durafour, 42420 Lorette, France.
 - È gratuito.
-- Rispondiamo entro un mese, oppure entro 30 giorni in Québec e in Canada. Questo termine può essere prorogato nei casi previsti dalla legge; in tal caso te lo comunicheremo.
+- Rispondiamo entro un mese, entro 30 giorni in Québec, in Canada e in Australia, oppure entro 20 giorni lavorativi in Nuova Zelanda. Questo termine può essere prorogato nei casi previsti dalla legge; in tal caso te lo comunicheremo.
 - Possiamo chiederti un'informazione per verificare la tua identità, solo se necessario.
 
 ### Unione europea e Spazio economico europeo (GDPR)
@@ -263,6 +265,7 @@ Puoi proporre reclamo all'autorità di protezione dei dati del tuo paese:
 | Austria | Datenschutzbehörde | dsb.gv.at |
 | Italia | Garante per la protezione dei dati personali | garanteprivacy.it |
 | Paesi Bassi | Autoriteit Persoonsgegevens | autoriteitpersoonsgegevens.nl |
+| Irlanda | Data Protection Commission | dataprotection.ie |
 
 Poiché l'editore è stabilito in Francia, la CNIL è la sua autorità capofila.
 
@@ -284,6 +287,14 @@ Hai gli stessi diritti che nell'Unione europea. Autorità: Information Commissio
 ### Resto del Canada (PIPEDA)
 
 Hai il diritto di accesso e di rettifica e puoi revocare il tuo consenso. Autorità: Commissariat à la protection de la vie privée du Canada (Office of the Privacy Commissioner of Canada), priv.gc.ca.
+
+### Australia (Privacy Act 1988)
+
+Puoi chiedere l'accesso alle tue informazioni personali e la loro correzione, e revocare il tuo consenso. Autorità: Office of the Australian Information Commissioner (OAIC), oaic.gov.au.
+
+### Nuova Zelanda (Privacy Act 2020)
+
+Puoi chiedere l'accesso alle tue informazioni personali e la loro correzione, e revocare il tuo consenso. Autorità: Office of the Privacy Commissioner, privacy.org.nz.
 
 ### California e altri Stati degli Stati Uniti
 

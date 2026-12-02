@@ -1,6 +1,6 @@
 # Conditions générales d'utilisation de MaConstruction
 
-En vigueur le 28 novembre 2026.
+En vigueur le 2 décembre 2026.
 
 Ces conditions s'appliquent à l'application MaConstruction sur iPhone, iPad et Android, et à son offre payante MaConstruction Plus. Selon la langue, l'application peut porter un autre nom : MaConstruction (français), Costitecture (anglais), CuentaObra (espagnol), Obraçamento (portugais), Ziegeld (allemand), ContoCantiere (italien), Stenen & Centen (néerlandais). Ces conditions valent pour toutes ses versions.
 
@@ -142,7 +142,7 @@ Après la résiliation, Plus reste actif jusqu'à la fin de la période déjà p
 ## 7. Garantie légale de conformité
 
 - L'application et MaConstruction Plus doivent fonctionner comme annoncé. C'est la garantie légale de conformité des contenus et services numériques.
-- En France, elle est prévue par les articles L224-25-12 et suivants du Code de la consommation. Les autres pays ont des règles équivalentes.
+- En France, elle est prévue par les articles L224-25-12 et suivants du Code de la consommation. Les autres pays ont des règles équivalentes. En Australie, les garanties de l'Australian Consumer Law s'appliquent ; en Nouvelle-Zélande, celles du Consumer Guarantees Act 1993.
 - Elle dure :
   - 2 ans pour un achat unique (« Plus à vie ») ;
   - toute la durée de l'abonnement pour « Plus pour un an » et « Plus au mois ».
@@ -188,7 +188,7 @@ Après la résiliation, Plus reste actif jusqu'à la fin de la période déjà p
 ## 11. Droit applicable et litiges
 
 - Ces conditions sont soumises au droit français.
-- Si vous êtes un consommateur, vous gardez la protection des règles obligatoires du pays où vous vivez. C'est le cas dans l'Union européenne, en Suisse, au Royaume-Uni, au Canada (dont le Québec) et aux États-Unis.
+- Si vous êtes un consommateur, vous gardez la protection des règles obligatoires du pays où vous vivez. C'est le cas dans l'Union européenne, en Suisse, au Royaume-Uni, au Canada (dont le Québec), aux États-Unis, en Australie et en Nouvelle-Zélande.
 - Vous pouvez saisir le tribunal du lieu où vous vivez, si la loi de votre pays le permet.
 - La version française de ces conditions est disponible en premier. Elles sont aussi traduites dans les autres langues de l'application. Si une traduction diffère, la version la plus favorable pour vous s'applique.
 
