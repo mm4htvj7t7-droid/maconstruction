@@ -27,11 +27,14 @@ OG_LOCALE = {"fr": "fr_FR", "en": "en_GB", "es": "es_ES", "pt": "pt_PT", "de": "
 LANGUE_PAR_DEFAUT = "en"  # langue de la redirection si le navigateur n'a aucune des 7 langues
 PAGES = ["index.html", "aide.html", "confidentialite.html", "cgu.html"]
 PAGE_CCMI = "appels-de-fonds-ccmi.html"  # page française seulement (règle propre à la France)
+PAGE_BUDGET = "tableau-suivi-budget-travaux.html"  # outil gratuit, page française
+DATE_BUDGET = "2026-12-03"  # première publication du tableau de suivi du budget
 EMAIL = "discount421@outlook.fr"
 INDEXNOW_CLE = "cddb2522b34f5882e8b6786088e657b1"  # clé IndexNow publique (fichier <clé>.txt à la racine), sans compte
 DATES = RACINE / "_outils" / "dates.json"  # date de dernière modification réelle de chaque page (lastmod du plan du site)
 DATE_INITIALE = "2026-11-27"  # mise en ligne sur maconstruction.app
 DATE_CCMI = "2026-11-28"  # première publication de la page appels de fonds CCMI
+PAGES_FR = [(PAGE_CCMI, DATE_CCMI), (PAGE_BUDGET, DATE_BUDGET)]
 # Prix vérifiés sur la fiche App Store française (28/11/2026). À mettre à jour si Yamin change les prix.
 PRIX_FR = {"mensuel": "3.99", "annuel": "19.99", "vie": "39.99"}
 ORGANISATION = {"@type": "Organization", "@id": "https://maconstruction.app/#organisation",
@@ -152,7 +155,7 @@ def pied(l, page, monolingue=False):
     langues = " ".join(
         f'<a href="../{x}/{"" if page == "index.html" else page}" hreflang="{x}" lang="{LANG_HTML[x]}">'
         f'{html.escape(T[x]["meta"]["nom_langue"])}</a>' for x in LANGUES)
-    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a>' if l == "fr" else ""
+    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a><a href="{PAGE_BUDGET}">Suivi du budget travaux</a>' if l == "fr" else ""
     langues_pied = "" if monolingue else f'<nav class="langues-pied" aria-label="{brut(l, c["choisir_langue"])}">{langues}</nav>'
     return f"""<footer class="pied">
   <div class="conteneur">
@@ -682,7 +685,7 @@ aux étapes suivantes. Le solde se paie après la réception sans réserve (dans
 <div class="encadre"><p><strong>Suivez vos appels de fonds dans MaConstruction.</strong> L’appli garde les échéances de votre chantier,
 vos factures et vos paiements au même endroit, sans inscription. <a href="{store}">Télécharger sur l’App Store</a> ·
 <a href="{m["google_play"]}">Google Play</a></p></div>
-<p><a href="aide.html">Aide et contact</a></p>
+<p>À lire aussi : <a href="tableau-suivi-budget-travaux.html">tableau gratuit de suivi du budget travaux par lot</a> · <a href="aide.html">Aide et contact</a></p>
 </main>
 <script src="ccmi.js"></script>
 """
@@ -691,13 +694,103 @@ vos factures et vos paiements au même endroit, sans inscription. <a href="{stor
             + entete(l, PAGE_CCMI, monolingue=True) + corps + pied(l, PAGE_CCMI, monolingue=True))
 
 
+# ---------------------------------------------------------------- page française : tableau de suivi du budget travaux
+
+def budget_faq():
+    return [
+        ("Comment suivre le budget d’un chantier lot par lot ?",
+         "Découpez le chantier en lots (gros œuvre, plomberie, électricité…). Pour chaque lot, notez trois montants : "
+         "le budget que vous aviez prévu, le devis signé, et ce que vous avez déjà payé. Le reste à payer est le devis moins le payé, "
+         "l’écart est le devis moins le budget prévu."),
+        ("Que veut dire un écart positif ?",
+         "Le devis signé du lot dépasse le budget que vous aviez prévu. Cela se voit dès la signature, avant tout paiement : "
+         "c’est le bon moment pour ajuster un autre lot ou garder une réserve."),
+        ("Pourquoi prévoir un lot « Imprévus » ?",
+         "Un chantier réserve presque toujours des surprises (terrain, demande de modification, matériau indisponible). "
+         "Une ligne d’imprévus que vous remplissez vous-même évite de dépasser l’enveloppe sans le voir. "
+         "Le montant est à votre choix : cet outil n’en propose aucun."),
+        ("Mes données sont-elles envoyées quelque part ?",
+         "Non. Le tableau fonctionne dans votre navigateur et rien n’est envoyé ni enregistré par le site. "
+         "Téléchargez le fichier CSV pour garder vos chiffres : il s’ouvre dans Excel, LibreOffice ou Numbers."),
+        ("Cet outil estime-t-il le coût de ma construction ?",
+         "Non. Il n’affiche aucun prix : il additionne uniquement les montants que vous saisissez, "
+         "tirés de vos devis et de vos factures."),
+    ]
+
+
+def page_budget():
+    l = "fr"
+    m = T[l]["meta"]
+    titre = "Tableau de suivi du budget travaux par lot (gratuit, CSV) — MaConstruction"
+    description = ("Tableau gratuit pour suivre le budget de vos travaux lot par lot : budget prévu, devis signé, déjà payé, "
+                   "reste à payer et écart. Export CSV, sans inscription.")
+    store = m["app_store"] + "?ct=tableau-budget-travaux"
+    faq = budget_faq()
+    questions = "\n".join(f"<details><summary>{q}</summary><p>{r}</p></details>" for q, r in faq)
+    donnees = json_ld({
+        "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "url": url_page(l, PAGE_BUDGET),
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
+    donnees += json_ld({
+        "@context": "https://schema.org", "@type": "Article", "headline": "Tableau de suivi du budget travaux par lot",
+        "inLanguage": "fr", "dateModified": DATE_BUDGET, "mainEntityOfPage": url_page(l, PAGE_BUDGET),
+        "author": {"@id": ORGANISATION["@id"]}, "publisher": ORGANISATION})
+    csp = CSP.replace("script-src 'none'", "script-src 'self'")
+    corps = f"""<div class="bandeau-titre"><div class="conteneur" style="max-width:820px">
+  <h1>Tableau gratuit de suivi du budget travaux par lot</h1>
+  <p>Mis à jour le 3 décembre 2026 · par l’équipe MaConstruction</p>
+</div></div>
+<main class="page" id="contenu">
+<div class="encadre"><p><strong>Réponse courte :</strong> pour suivre un budget de chantier, notez pour chaque lot le budget prévu, le devis signé
+et la somme déjà payée. Le reste à payer est le devis moins le payé ; l’écart est le devis moins le budget. Le tableau ci-dessous
+fait ces calculs pour vous, sans inscription, et se télécharge en CSV.</p></div>
+
+<h2>Votre tableau de suivi</h2>
+<p>Saisissez vos propres montants en euros (devis, factures). L’outil ne propose aucun prix et n’estime aucun coût.</p>
+<form id="budget-form" class="outil budget">
+  <div class="tableau" tabindex="0"><table>
+    <thead><tr><th scope="col">Lot</th><th scope="col">Budget prévu (€)</th><th scope="col">Devis signé (€)</th><th scope="col">Déjà payé (€)</th><th scope="col">Reste à payer</th><th scope="col">Écart devis – budget</th></tr></thead>
+    <tbody id="budget-lignes"></tbody>
+    <tfoot><tr><th scope="row">Total</th><td id="t-budget"></td><td id="t-devis"></td><td id="t-paye"></td><td id="t-reste"></td><td id="t-ecart"></td></tr></tfoot>
+  </table></div>
+  <div class="actions-budget"><button class="bouton" type="button" id="budget-ajout">Ajouter un lot</button>
+  <button class="bouton plein" type="button" id="budget-csv">Télécharger en CSV</button></div>
+</form>
+<div class="encadre" aria-live="polite"><p id="budget-message">Le calcul s’affiche ici (il demande l’activation de JavaScript). Aucune donnée n’est envoyée : tout reste sur votre appareil.</p></div>
+
+<h2>Comment l’utiliser</h2>
+<ol>
+<li><strong>Avant de signer :</strong> remplissez la colonne « Budget prévu » avec ce que vous voulez dépenser par lot.</li>
+<li><strong>À chaque devis signé :</strong> renseignez « Devis signé ». Si l’écart passe en positif, la ligne est surlignée.</li>
+<li><strong>À chaque paiement :</strong> additionnez dans « Déjà payé » ce que vous avez réglé, factures à l’appui. Un lot payé au-delà de son devis est signalé.</li>
+<li><strong>Régulièrement :</strong> téléchargez le CSV pour garder une trace datée de vos chiffres.</li>
+</ol>
+
+<h2>Questions fréquentes</h2>
+{questions}
+
+<p>Cette page informe, elle ne remplace pas un conseil de professionnel. Si vous construisez avec un constructeur en contrat CCMI,
+vérifiez aussi <a href="appels-de-fonds-ccmi.html">le calendrier légal des appels de fonds</a>.</p>
+
+<div class="encadre"><p><strong>Gardez ce suivi toujours avec vous.</strong> MaConstruction garde vos lots, vos devis,
+vos factures et vos paiements au même endroit sur votre téléphone, sans inscription. <a href="{store}">Télécharger sur l’App Store</a> ·
+<a href="{m["google_play"]}">Google Play</a></p></div>
+<p><a href="aide.html">Aide et contact</a></p>
+</main>
+<script src="budget.js"></script>
+"""
+    return (tete(l, PAGE_BUDGET, html.escape(titre, quote=True), html.escape(description, quote=True), donnees,
+                 monolingue=True, csp=csp)
+            + entete(l, PAGE_BUDGET, monolingue=True) + corps + pied(l, PAGE_BUDGET, monolingue=True))
+
+
 # ---------------------------------------------------------------- racine, sitemap, robots, rejoindre
 
 def racine():
     """Accueil français servi à la racine (aucune redirection : Google et les visiteurs voient la même page)."""
     page = accueil("fr")
     page = page.replace('"../fr/"', '"./"').replace('"../', '"')
-    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI):
+    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI, PAGE_BUDGET):
         page = page.replace(f'href="{p}"', f'href="fr/{p}"')
     return page.replace("</head>", donnees_racine() + "</head>", 1)
 
@@ -759,13 +852,13 @@ def dates_modification():
     import datetime
     dates = json.loads(DATES.read_text(encoding="utf-8")) if DATES.exists() else {}
     aujourd_hui = datetime.date.today().isoformat()
-    for page, l in [(p, x) for p in PAGES for x in LANGUES] + [(PAGE_CCMI, "fr")]:
+    for page, l in [(p, x) for p in PAGES for x in LANGUES] + [(p, "fr") for p, _ in PAGES_FR]:
         if True:
             url = url_page(l, page)
             empreinte = hashlib.sha256(contenu_principal(RACINE / l / page).encode()).hexdigest()
             ancien = dates.get(url)
             if ancien is None:
-                dates[url] = {"empreinte": empreinte, "date": DATE_CCMI if page == PAGE_CCMI else DATE_INITIALE}
+                dates[url] = {"empreinte": empreinte, "date": dict(PAGES_FR).get(page, DATE_INITIALE)}
             elif ancien["empreinte"] != empreinte:
                 dates[url] = {"empreinte": empreinte, "date": aujourd_hui}
     DATES.write_text(json.dumps(dates, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
@@ -785,8 +878,9 @@ def sitemap():
                 lignes.append(f'    <xhtml:link rel="alternate" hreflang="{x}" href="{url_page(x, page)}"/>')
             lignes.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url_x_default(page)}"/>')
             lignes.append("  </url>")
-    lignes += ["  <url>", f"    <loc>{url_page('fr', PAGE_CCMI)}</loc>",
-               f"    <lastmod>{dates[url_page('fr', PAGE_CCMI)]}</lastmod>", "  </url>"]
+    for p, _ in PAGES_FR:
+        lignes += ["  <url>", f"    <loc>{url_page('fr', p)}</loc>",
+                   f"    <lastmod>{dates[url_page('fr', p)]}</lastmod>", "  </url>"]
     lignes.append("</urlset>")
     return "\n".join(lignes) + "\n"
 
@@ -839,6 +933,8 @@ def main():
         (dossier / "cgu.html").write_text(juridique(l, "cgu.html", "cgu", "cgu"), encoding="utf-8")
     (RACINE / "fr" / PAGE_CCMI).write_text(page_ccmi(), encoding="utf-8")
     shutil.copyfile(TEXTES.parent / "ccmi.js", RACINE / "fr" / "ccmi.js")
+    (RACINE / "fr" / PAGE_BUDGET).write_text(page_budget(), encoding="utf-8")
+    shutil.copyfile(TEXTES.parent / "budget.js", RACINE / "fr" / "budget.js")
     (RACINE / "index.html").write_text(racine(), encoding="utf-8")
     (RACINE / "aide.html").write_text(racine_page("aide.html", "pied_aide"), encoding="utf-8")
     (RACINE / "confidentialite.html").write_text(racine_page("confidentialite.html", "pied_confidentialite"), encoding="utf-8")

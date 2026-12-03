@@ -263,3 +263,12 @@ a:focus-visible, summary:focus-visible, .bouton:focus-visible { outline: 3px sol
 .outil input, .outil select { font: inherit; padding: 12px 14px; border: 1px solid var(--trait); border-radius: 12px; background: var(--fond); color: var(--encre); width: 100%; }
 .outil button { margin-top: 14px; justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
 .outil input:focus-visible, .outil select:focus-visible, .outil button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Tableau de suivi du budget travaux */
+.outil.budget { padding: 14px; }
+.outil.budget table { min-width: 720px; }
+.outil.budget td input { padding: 8px 10px; min-width: 96px; }
+.outil.budget td.b-reste, .outil.budget td.b-ecart, .outil.budget tfoot td { white-space: nowrap; font-weight: 600; }
+.outil.budget tr.alerte td.b-ecart { color: #b3261e; }
+.actions-budget { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions-budget .bouton { margin-top: 10px; }

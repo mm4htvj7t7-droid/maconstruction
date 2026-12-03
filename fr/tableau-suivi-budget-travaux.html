@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tableau de suivi du budget travaux par lot (gratuit, CSV) — MaConstruction</title>
+<meta name="description" content="Tableau gratuit pour suivre le budget de vos travaux lot par lot : budget prévu, devis signé, déjà payé, reste à payer et écart. Export CSV, sans inscription.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#07142A">
+<link rel="canonical" href="https://maconstruction.app/fr/tableau-suivi-budget-travaux.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MaConstruction">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Tableau de suivi du budget travaux par lot (gratuit, CSV) — MaConstruction">
+<meta property="og:description" content="Tableau gratuit pour suivre le budget de vos travaux lot par lot : budget prévu, devis signé, déjà payé, reste à payer et écart. Export CSV, sans inscription.">
+<meta property="og:url" content="https://maconstruction.app/fr/tableau-suivi-budget-travaux.html">
+<meta property="og:image" content="https://maconstruction.app/images/apercu-reseaux.png">
+<meta name="apple-itunes-app" content="app-id=6825257791">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../images/logo.png">
+<link rel="apple-touch-icon" href="../images/logo.png">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "fr",
+ "url": "https://maconstruction.app/fr/tableau-suivi-budget-travaux.html",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Comment suivre le budget d’un chantier lot par lot ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Découpez le chantier en lots (gros œuvre, plomberie, électricité…). Pour chaque lot, notez trois montants : le budget que vous aviez prévu, le devis signé, et ce que vous avez déjà payé. Le reste à payer est le devis moins le payé, l’écart est le devis moins le budget prévu."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Que veut dire un écart positif ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Le devis signé du lot dépasse le budget que vous aviez prévu. Cela se voit dès la signature, avant tout paiement : c’est le bon moment pour ajuster un autre lot ou garder une réserve."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Pourquoi prévoir un lot « Imprévus » ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Un chantier réserve presque toujours des surprises (terrain, demande de modification, matériau indisponible). Une ligne d’imprévus que vous remplissez vous-même évite de dépasser l’enveloppe sans le voir. Le montant est à votre choix : cet outil n’en propose aucun."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Mes données sont-elles envoyées quelque part ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non. Le tableau fonctionne dans votre navigateur et rien n’est envoyé ni enregistré par le site. Téléchargez le fichier CSV pour garder vos chiffres : il s’ouvre dans Excel, LibreOffice ou Numbers."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Cet outil estime-t-il le coût de ma construction ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non. Il n’affiche aucun prix : il additionne uniquement les montants que vous saisissez, tirés de vos devis et de vos factures."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Tableau de suivi du budget travaux par lot",
+ "inLanguage": "fr",
+ "dateModified": "2026-12-03",
+ "mainEntityOfPage": "https://maconstruction.app/fr/tableau-suivi-budget-travaux.html",
+ "author": {
+  "@id": "https://maconstruction.app/#organisation"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "@id": "https://maconstruction.app/#organisation",
+  "name": "MaConstruction",
+  "url": "https://maconstruction.app/",
+  "logo": "https://maconstruction.app/images/logo.png"
+ }
+}
+</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur">
+    <a class="marque" href="./"><img src="../images/logo.png" alt="" width="34" height="34">MaConstruction</a>
+    <nav class="navigation">
+      <a href="./#autoconstruction">Autoconstruction</a>
+      <a href="./#fonctions">Fonctions</a>
+      <a href="./#tarifs">Tarifs</a>
+      <a href="aide.html">Aide</a>
+      
+      <a class="bouton principal" href="./#telecharger">Télécharger</a>
+    </nav>
+  </div>
+</header>
+<div class="bandeau-titre"><div class="conteneur" style="max-width:820px">
+  <h1>Tableau gratuit de suivi du budget travaux par lot</h1>
+  <p>Mis à jour le 3 décembre 2026 · par l’équipe MaConstruction</p>
+</div></div>
+<main class="page" id="contenu">
+<div class="encadre"><p><strong>Réponse courte :</strong> pour suivre un budget de chantier, notez pour chaque lot le budget prévu, le devis signé
+et la somme déjà payée. Le reste à payer est le devis moins le payé ; l’écart est le devis moins le budget. Le tableau ci-dessous
+fait ces calculs pour vous, sans inscription, et se télécharge en CSV.</p></div>
+
+<h2>Votre tableau de suivi</h2>
+<p>Saisissez vos propres montants en euros (devis, factures). L’outil ne propose aucun prix et n’estime aucun coût.</p>
+<form id="budget-form" class="outil budget">
+  <div class="tableau" tabindex="0"><table>
+    <thead><tr><th scope="col">Lot</th><th scope="col">Budget prévu (€)</th><th scope="col">Devis signé (€)</th><th scope="col">Déjà payé (€)</th><th scope="col">Reste à payer</th><th scope="col">Écart devis – budget</th></tr></thead>
+    <tbody id="budget-lignes"></tbody>
+    <tfoot><tr><th scope="row">Total</th><td id="t-budget"></td><td id="t-devis"></td><td id="t-paye"></td><td id="t-reste"></td><td id="t-ecart"></td></tr></tfoot>
+  </table></div>
+  <div class="actions-budget"><button class="bouton" type="button" id="budget-ajout">Ajouter un lot</button>
+  <button class="bouton plein" type="button" id="budget-csv">Télécharger en CSV</button></div>
+</form>
+<div class="encadre" aria-live="polite"><p id="budget-message">Le calcul s’affiche ici (il demande l’activation de JavaScript). Aucune donnée n’est envoyée : tout reste sur votre appareil.</p></div>
+
+<h2>Comment l’utiliser</h2>
+<ol>
+<li><strong>Avant de signer :</strong> remplissez la colonne « Budget prévu » avec ce que vous voulez dépenser par lot.</li>
+<li><strong>À chaque devis signé :</strong> renseignez « Devis signé ». Si l’écart passe en positif, la ligne est surlignée.</li>
+<li><strong>À chaque paiement :</strong> additionnez dans « Déjà payé » ce que vous avez réglé, factures à l’appui. Un lot payé au-delà de son devis est signalé.</li>
+<li><strong>Régulièrement :</strong> téléchargez le CSV pour garder une trace datée de vos chiffres.</li>
+</ol>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Comment suivre le budget d’un chantier lot par lot ?</summary><p>Découpez le chantier en lots (gros œuvre, plomberie, électricité…). Pour chaque lot, notez trois montants : le budget que vous aviez prévu, le devis signé, et ce que vous avez déjà payé. Le reste à payer est le devis moins le payé, l’écart est le devis moins le budget prévu.</p></details>
+<details><summary>Que veut dire un écart positif ?</summary><p>Le devis signé du lot dépasse le budget que vous aviez prévu. Cela se voit dès la signature, avant tout paiement : c’est le bon moment pour ajuster un autre lot ou garder une réserve.</p></details>
+<details><summary>Pourquoi prévoir un lot « Imprévus » ?</summary><p>Un chantier réserve presque toujours des surprises (terrain, demande de modification, matériau indisponible). Une ligne d’imprévus que vous remplissez vous-même évite de dépasser l’enveloppe sans le voir. Le montant est à votre choix : cet outil n’en propose aucun.</p></details>
+<details><summary>Mes données sont-elles envoyées quelque part ?</summary><p>Non. Le tableau fonctionne dans votre navigateur et rien n’est envoyé ni enregistré par le site. Téléchargez le fichier CSV pour garder vos chiffres : il s’ouvre dans Excel, LibreOffice ou Numbers.</p></details>
+<details><summary>Cet outil estime-t-il le coût de ma construction ?</summary><p>Non. Il n’affiche aucun prix : il additionne uniquement les montants que vous saisissez, tirés de vos devis et de vos factures.</p></details>
+
+<p>Cette page informe, elle ne remplace pas un conseil de professionnel. Si vous construisez avec un constructeur en contrat CCMI,
+vérifiez aussi <a href="appels-de-fonds-ccmi.html">le calendrier légal des appels de fonds</a>.</p>
+
+<div class="encadre"><p><strong>Gardez ce suivi toujours avec vous.</strong> MaConstruction garde vos lots, vos devis,
+vos factures et vos paiements au même endroit sur votre téléphone, sans inscription. <a href="https://apps.apple.com/fr/app/id6825257791?ct=tableau-budget-travaux">Télécharger sur l’App Store</a> ·
+<a href="https://play.google.com/store/apps/details?id=fr.maconstruction.app&hl=fr">Google Play</a></p></div>
+<p><a href="aide.html">Aide et contact</a></p>
+</main>
+<script src="budget.js"></script>
+<footer class="pied">
+  <div class="conteneur">
+    <span>© 2026 MaConstruction</span>
+    <nav><a href="aide.html">Aide et contact</a><a href="confidentialite.html">Confidentialité</a><a href="cgu.html">Conditions d’utilisation</a><a href="appels-de-fonds-ccmi.html">Appels de fonds CCMI</a><a href="tableau-suivi-budget-travaux.html">Suivi du budget travaux</a><a href="mailto:discount421@outlook.fr">discount421@outlook.fr</a></nav>
+    
+  </div>
+</footer>
+</body>
+</html>

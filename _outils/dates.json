@@ -60,8 +60,8 @@
   "empreinte": "0a158a5f46aea3ffcf3785c629a1e5ada0b0754a9f485eb1394b197993c5b8a3"
  },
  "https://maconstruction.app/fr/appels-de-fonds-ccmi.html": {
-  "date": "2026-11-28",
-  "empreinte": "5463fc9494d2335df9b66df12ae97096675a6346b74a2de24187a6fa5e264a0d"
+  "date": "2026-12-03",
+  "empreinte": "a41187acb63103c366d10783034ff2972fb66cacb55e36120890b2d7dcd8b29d"
  },
  "https://maconstruction.app/fr/cgu.html": {
   "date": "2026-12-02",
@@ -70,6 +70,10 @@
  "https://maconstruction.app/fr/confidentialite.html": {
   "date": "2026-12-02",
   "empreinte": "4231f429580e2ab92522329b48db8db20d587233f7fedcc98a06f067b12fbd77"
+ },
+ "https://maconstruction.app/fr/tableau-suivi-budget-travaux.html": {
+  "date": "2026-12-03",
+  "empreinte": "19d738820d8d496d4f863d64e50e029ce7007e748c0a5aa0fa95ece80b0134d7"
  },
  "https://maconstruction.app/it/": {
   "date": "2026-11-28",
