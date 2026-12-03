@@ -1,6 +1,6 @@
 # Privacybeleid van Stenen & Centen
 
-Van kracht vanaf 2 december 2026. Vorige versie: 28 november 2026.
+Van kracht vanaf 3 december 2026. Vorige versie: 2 december 2026.
 
 Dit beleid legt uit wat de app Stenen & Centen met je gegevens doet, op iPhone, iPad en Android. Afhankelijk van de taal kan de app een andere naam hebben: MaConstruction (Frans), Costitecture (Engels), CuentaObra (Spaans), Obraçamento (Portugees), Ziegeld (Duits), ContoCantiere (Italiaans), Stenen & Centen (Nederlands). Dit beleid geldt voor alle versies ervan.
 
@@ -30,6 +30,7 @@ Dit beleid legt uit wat de app Stenen & Centen met je gegevens doet, op iPhone, 
 - Zwitserland: er is geen vertegenwoordiger aangewezen. De Zwitserse wet vereist dat in ons geval niet.
 - Verenigd Koninkrijk: versie 2.0 wordt daar voorlopig niet aangeboden. De kwestie van een vertegenwoordiger wordt geregeld vóór een eventuele lancering in het Verenigd Koninkrijk.
 - Australië en Nieuw-Zeeland: er is geen vertegenwoordiger vereist.
+- Verenigde Arabische Emiraten en Qatar: er is geen vertegenwoordiger aangewezen.
 
 ## 2. Onze principes
 
@@ -219,6 +220,7 @@ De app kan je vragen haar te beoordelen, via het officiële systeem van de App S
 - De website wordt door GitHub in de Verenigde Staten gehost (§ 3.9). E-mails aan de hulpdienst worden door Microsoft ontvangen (§ 3.10).
 - **Canada en Quebec**: je persoonlijke informatie kan buiten Canada en buiten Quebec worden verwerkt, met name in de Europese Unie en de Verenigde Staten. Ze blijft beschermd door de maatregelen die hier worden beschreven.
 - **Australië en Nieuw-Zeeland**: je persoonlijke informatie kan buiten je land worden verwerkt, met name in de Europese Unie en de Verenigde Staten. Ze blijft beschermd door de maatregelen die hier worden beschreven.
+- **Verenigde Arabische Emiraten en Qatar**: je persoonsgegevens kunnen buiten je land worden verwerkt, met name in de Europese Unie en de Verenigde Staten. Ze blijven beschermd door de maatregelen die hier worden beschreven.
 
 ## 7. Beveiliging
 
@@ -295,6 +297,14 @@ Je kunt vragen om inzage in en correctie van je persoonlijke informatie, en je t
 ### Nieuw-Zeeland (Privacy Act 2020)
 
 Je kunt vragen om inzage in en correctie van je persoonlijke informatie, en je toestemming intrekken. Autoriteit: Office of the Privacy Commissioner, privacy.org.nz.
+
+### Verenigde Arabische Emiraten (federaal wetsdecreet nr. 45 van 2021)
+
+Je kunt vragen om inzage in, correctie of verwijdering van je persoonsgegevens, en je toestemming intrekken. Autoriteit: UAE Data Office.
+
+### Qatar (wet nr. 13 van 2016)
+
+Je kunt vragen om inzage in, correctie of verwijdering van je persoonsgegevens, en je toestemming intrekken. Autoriteit: National Cyber Security Agency (NCSA), ncsa.gov.qa.
 
 ### Californië en andere staten van de Verenigde Staten
 

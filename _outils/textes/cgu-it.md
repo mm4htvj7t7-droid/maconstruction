@@ -1,6 +1,6 @@
 # Condizioni generali d'uso di ContoCantiere
 
-In vigore dal 2 dicembre 2026.
+In vigore dal 3 dicembre 2026.
 
 Queste condizioni si applicano all'app ContoCantiere su iPhone, iPad e Android e alla sua offerta a pagamento ContoCantiere Plus. A seconda della lingua, l'app può avere un altro nome: MaConstruction (francese), Costitecture (inglese), CuentaObra (spagnolo), Obraçamento (portoghese), Ziegeld (tedesco), ContoCantiere (italiano), Stenen & Centen (olandese). Queste condizioni valgono per tutte le sue versioni.
 
@@ -142,7 +142,7 @@ Dopo la disdetta, Plus resta attivo fino alla fine del periodo già pagato (mese
 ## 7. Garanzia legale di conformità
 
 - L'app e ContoCantiere Plus devono funzionare come annunciato. È la garanzia legale di conformità dei contenuti e dei servizi digitali.
-- In Francia, è prevista dagli articoli L224-25-12 e seguenti del Code de la consommation (codice del consumo francese). Gli altri paesi hanno regole equivalenti. In Australia si applicano le garanzie dell'Australian Consumer Law; in Nuova Zelanda, quelle del Consumer Guarantees Act 1993.
+- In Francia, è prevista dagli articoli L224-25-12 e seguenti del Code de la consommation (codice del consumo francese). Gli altri paesi hanno regole equivalenti. In Australia si applicano le garanzie dell'Australian Consumer Law; in Nuova Zelanda, quelle del Consumer Guarantees Act 1993. Negli Emirati Arabi Uniti si applica la legge federale n. 15 del 2020 sulla tutela dei consumatori; in Qatar, la legge n. 8 del 2008 sulla tutela dei consumatori.
 - Dura:
   - 2 anni per un acquisto unico («Plus a vita»);
   - per tutta la durata dell'abbonamento per «Plus per un anno» e «Plus mensile».
@@ -188,7 +188,7 @@ Dopo la disdetta, Plus resta attivo fino alla fine del periodo già pagato (mese
 ## 11. Legge applicabile e controversie
 
 - Queste condizioni sono soggette alla legge francese.
-- Se sei un consumatore, conservi la tutela delle norme imperative del paese in cui vivi. È il caso nell'Unione europea, in Svizzera, nel Regno Unito, in Canada (compreso il Québec), negli Stati Uniti, in Australia e in Nuova Zelanda.
+- Se sei un consumatore, conservi la tutela delle norme imperative del paese in cui vivi. È il caso nell'Unione europea, in Svizzera, nel Regno Unito, in Canada (compreso il Québec), negli Stati Uniti, in Australia, in Nuova Zelanda, negli Emirati Arabi Uniti e in Qatar.
 - Puoi rivolgerti al tribunale del luogo in cui vivi, se la legge del tuo paese lo consente.
 - La versione francese di queste condizioni è disponibile per prima. Le condizioni sono tradotte anche nelle altre lingue dell'app. Se una traduzione è diversa, si applica la versione più favorevole per te.
 

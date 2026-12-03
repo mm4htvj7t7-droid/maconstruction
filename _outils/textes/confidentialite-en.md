@@ -1,6 +1,6 @@
 # Costitecture Privacy Policy
 
-Effective from 2 December 2026. Previous version: 28 November 2026.
+Effective from 3 December 2026. Previous version: 2 December 2026.
 
 This policy explains what the Costitecture app does with your data, on iPhone, iPad and Android. Depending on the language, the app may have a different name: MaConstruction (French), Costitecture (English), CuentaObra (Spanish), Obraçamento (Portuguese), Ziegeld (German), ContoCantiere (Italian), Stenen & Centen (Dutch). This policy applies to all its versions.
 
@@ -30,6 +30,7 @@ This policy explains what the Costitecture app does with your data, on iPhone, i
 - Switzerland: no representative has been appointed. Swiss law does not require one in our case.
 - United Kingdom: version 2.0 is not offered there for the time being. The question of a UK representative will be settled before any launch in the United Kingdom.
 - Australia and New Zealand: no representative is required.
+- United Arab Emirates and Qatar: no representative has been appointed.
 
 ## 2. Our principles
 
@@ -219,6 +220,7 @@ The app may invite you to rate it, through the official system of the App Store 
 - The website is hosted in the United States by GitHub (§ 3.9). Support emails are received by Microsoft (§ 3.10).
 - **Canada and Quebec**: your personal information may be processed outside Canada and outside Quebec, in particular in the European Union and the United States. It remains protected by the measures described here.
 - **Australia and New Zealand**: your personal information may be processed outside your country, in particular in the European Union and the United States. It remains protected by the measures described here.
+- **United Arab Emirates and Qatar**: your personal data may be processed outside your country, in particular in the European Union and the United States. It remains protected by the measures described here.
 
 ## 7. Security
 
@@ -295,6 +297,14 @@ You can ask to access and correct your personal information, and withdraw your c
 ### New Zealand (Privacy Act 2020)
 
 You can ask to access and correct your personal information, and withdraw your consent. Authority: Office of the Privacy Commissioner, privacy.org.nz.
+
+### United Arab Emirates (Federal Decree-Law No. 45 of 2021)
+
+You can ask to access, correct or erase your personal data, and withdraw your consent. Authority: UAE Data Office.
+
+### Qatar (Law No. 13 of 2016)
+
+You can ask to access, correct or erase your personal data, and withdraw your consent. Authority: National Cyber Security Agency (NCSA), ncsa.gov.qa.
 
 ### California and other US states
 

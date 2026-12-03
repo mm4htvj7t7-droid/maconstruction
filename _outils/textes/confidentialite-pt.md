@@ -1,6 +1,6 @@
 # Política de privacidade do Obraçamento
 
-Em vigor a partir de 2 de dezembro de 2026. Versão anterior: 28 de novembro de 2026.
+Em vigor a partir de 3 de dezembro de 2026. Versão anterior: 2 de dezembro de 2026.
 
 Esta política explica o que a aplicação Obraçamento faz com os seus dados, no iPhone, iPad e Android. Consoante o idioma, a aplicação pode ter outro nome: MaConstruction (francês), Costitecture (inglês), CuentaObra (espanhol), Obraçamento (português), Ziegeld (alemão), ContoCantiere (italiano), Stenen & Centen (neerlandês). Esta política vale para todas as suas versões.
 
@@ -30,6 +30,7 @@ Esta política explica o que a aplicação Obraçamento faz com os seus dados, n
 - Suíça: não foi designado nenhum representante. A lei suíça não o exige no nosso caso.
 - Reino Unido: a versão 2.0 não é aí proposta de momento. A questão do representante será resolvida antes de qualquer lançamento no Reino Unido.
 - Austrália e Nova Zelândia: não é exigido nenhum representante.
+- Emirados Árabes Unidos e Catar: não foi designado nenhum representante.
 
 ## 2. Os nossos princípios
 
@@ -219,6 +220,7 @@ A aplicação pode propor-lhe que a avalie, através do sistema oficial da App S
 - O site está alojado nos Estados Unidos pela GitHub (§ 3.9). Os e-mails de assistência são recebidos pela Microsoft (§ 3.10).
 - **Canadá e Quebeque**: as suas informações podem ser tratadas fora do Canadá e fora do Quebeque, nomeadamente na União Europeia e nos Estados Unidos. Continuam protegidas pelas medidas aqui descritas.
 - **Austrália e Nova Zelândia**: as suas informações podem ser tratadas fora do seu país, nomeadamente na União Europeia e nos Estados Unidos. Continuam protegidas pelas medidas aqui descritas.
+- **Emirados Árabes Unidos e Catar**: os seus dados pessoais podem ser tratados fora do seu país, nomeadamente na União Europeia e nos Estados Unidos. Continuam protegidos pelas medidas aqui descritas.
 
 ## 7. Segurança
 
@@ -295,6 +297,14 @@ Pode pedir o acesso às suas informações pessoais e a sua correção, e retira
 ### Nova Zelândia (Privacy Act 2020)
 
 Pode pedir o acesso às suas informações pessoais e a sua correção, e retirar o seu consentimento. Autoridade: Office of the Privacy Commissioner, privacy.org.nz.
+
+### Emirados Árabes Unidos (Decreto-Lei Federal n.º 45 de 2021)
+
+Pode pedir o acesso aos seus dados pessoais, a sua correção ou o seu apagamento, e retirar o seu consentimento. Autoridade: UAE Data Office.
+
+### Catar (Lei n.º 13 de 2016)
+
+Pode pedir o acesso aos seus dados pessoais, a sua correção ou o seu apagamento, e retirar o seu consentimento. Autoridade: National Cyber Security Agency (NCSA), ncsa.gov.qa.
 
 ### Califórnia e outros estados dos Estados Unidos
 

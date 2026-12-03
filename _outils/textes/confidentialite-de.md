@@ -1,6 +1,6 @@
 # Datenschutzerklärung von Ziegeld
 
-Gültig ab 2. Dezember 2026. Vorherige Fassung: 28. November 2026.
+Gültig ab 3. Dezember 2026. Vorherige Fassung: 2. Dezember 2026.
 
 Diese Erklärung beschreibt, was die App Ziegeld mit deinen Daten macht, auf iPhone, iPad und Android. Je nach Sprache kann die App einen anderen Namen tragen: MaConstruction (Französisch), Costitecture (Englisch), CuentaObra (Spanisch), Obraçamento (Portugiesisch), Ziegeld (Deutsch), ContoCantiere (Italienisch), Stenen & Centen (Niederländisch). Diese Erklärung gilt für alle ihre Versionen.
 
@@ -30,6 +30,7 @@ Diese Erklärung beschreibt, was die App Ziegeld mit deinen Daten macht, auf iPh
 - Schweiz: Es ist kein Vertreter benannt. Das Schweizer Recht verlangt dies in unserem Fall nicht.
 - Vereinigtes Königreich: Version 2.0 wird dort vorerst nicht angeboten. Die Frage eines Vertreters wird vor jeder Markteinführung im Vereinigten Königreich geklärt.
 - Australien und Neuseeland: Ein Vertreter ist nicht vorgeschrieben.
+- Vereinigte Arabische Emirate und Katar: Ein Vertreter ist nicht benannt.
 
 ## 2. Unsere Grundsätze
 
@@ -219,6 +220,7 @@ Die App kann dich bitten, sie zu bewerten, über das offizielle System des App S
 - Die Website wird von GitHub in den Vereinigten Staaten gehostet (§ 3.9). Support-E-Mails werden von Microsoft empfangen (§ 3.10).
 - **Kanada und Québec**: Deine Informationen können außerhalb Kanadas und außerhalb Québecs verarbeitet werden, insbesondere in der Europäischen Union und in den Vereinigten Staaten. Sie bleiben durch die hier beschriebenen Maßnahmen geschützt.
 - **Australien und Neuseeland**: Deine Informationen können außerhalb deines Landes verarbeitet werden, insbesondere in der Europäischen Union und in den Vereinigten Staaten. Sie bleiben durch die hier beschriebenen Maßnahmen geschützt.
+- **Vereinigte Arabische Emirate und Katar**: Deine personenbezogenen Daten können außerhalb deines Landes verarbeitet werden, insbesondere in der Europäischen Union und in den Vereinigten Staaten. Sie bleiben durch die hier beschriebenen Maßnahmen geschützt.
 
 ## 7. Sicherheit
 
@@ -295,6 +297,14 @@ Du kannst Auskunft über deine personenbezogenen Informationen und ihre Berichti
 ### Neuseeland (Privacy Act 2020)
 
 Du kannst Auskunft über deine personenbezogenen Informationen und ihre Berichtigung verlangen und deine Einwilligung widerrufen. Behörde: Office of the Privacy Commissioner, privacy.org.nz.
+
+### Vereinigte Arabische Emirate (Bundesgesetzesdekret Nr. 45 von 2021)
+
+Du kannst Auskunft über deine personenbezogenen Daten, ihre Berichtigung oder Löschung verlangen und deine Einwilligung widerrufen. Behörde: UAE Data Office.
+
+### Katar (Gesetz Nr. 13 von 2016)
+
+Du kannst Auskunft über deine personenbezogenen Daten, ihre Berichtigung oder Löschung verlangen und deine Einwilligung widerrufen. Behörde: National Cyber Security Agency (NCSA), ncsa.gov.qa.
 
 ### Kalifornien und andere US-Bundesstaaten
 

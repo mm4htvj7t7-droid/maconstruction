@@ -1,6 +1,6 @@
 # Costitecture Terms of Use
 
-Effective from 2 December 2026.
+Effective from 3 December 2026.
 
 These terms apply to the Costitecture app on iPhone, iPad and Android, and to its paid offer, Costitecture Plus. Depending on the language, the app may have a different name: MaConstruction (French), Costitecture (English), CuentaObra (Spanish), Obraçamento (Portuguese), Ziegeld (German), ContoCantiere (Italian), Stenen & Centen (Dutch). These terms apply to all its versions.
 
@@ -142,7 +142,7 @@ After cancellation, Plus remains active until the end of the period already paid
 ## 7. Legal guarantee of conformity
 
 - The app and Costitecture Plus must work as described. This is the legal guarantee of conformity for digital content and services.
-- In France, it is provided for by Articles L224-25-12 et seq. of the French Consumer Code (Code de la consommation). Other countries have equivalent rules. In Australia, the consumer guarantees of the Australian Consumer Law apply; in New Zealand, those of the Consumer Guarantees Act 1993.
+- In France, it is provided for by Articles L224-25-12 et seq. of the French Consumer Code (Code de la consommation). Other countries have equivalent rules. In Australia, the consumer guarantees of the Australian Consumer Law apply; in New Zealand, those of the Consumer Guarantees Act 1993. In the United Arab Emirates, Federal Law No. 15 of 2020 on Consumer Protection applies; in Qatar, Law No. 8 of 2008 on Consumer Protection.
 - It lasts:
   - 2 years for a one-time purchase (“Plus for life”);
   - the whole term of the subscription for “Plus for one year” and “Plus monthly”.
@@ -188,7 +188,7 @@ After cancellation, Plus remains active until the end of the period already paid
 ## 11. Governing law and disputes
 
 - These terms are governed by French law.
-- If you are a consumer, you keep the protection of the mandatory rules of the country where you live. This is the case in the European Union, Switzerland, the United Kingdom, Canada (including Quebec), the United States, Australia and New Zealand.
+- If you are a consumer, you keep the protection of the mandatory rules of the country where you live. This is the case in the European Union, Switzerland, the United Kingdom, Canada (including Quebec), the United States, Australia, New Zealand, the United Arab Emirates and Qatar.
 - You can bring a claim before the court of the place where you live, if the law of your country allows it.
 - The French version of these terms is the original. They are also translated into the app’s other languages. If a translation differs, the version most favourable to you applies.
 

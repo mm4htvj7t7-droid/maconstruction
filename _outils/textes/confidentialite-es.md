@@ -1,6 +1,6 @@
 # Política de privacidad de CuentaObra
 
-En vigor desde el 2 de diciembre de 2026. Versión anterior: 28 de noviembre de 2026.
+En vigor desde el 3 de diciembre de 2026. Versión anterior: 2 de diciembre de 2026.
 
 Esta política explica qué hace la aplicación CuentaObra con tus datos, en iPhone, iPad y Android. Según el idioma, la aplicación puede llevar otro nombre: MaConstruction (francés), Costitecture (inglés), CuentaObra (español), Obraçamento (portugués), Ziegeld (alemán), ContoCantiere (italiano), Stenen & Centen (neerlandés). Esta política es válida para todas sus versiones.
 
@@ -30,6 +30,7 @@ Esta política explica qué hace la aplicación CuentaObra con tus datos, en iPh
 - Suiza: no se ha designado ningún representante. La ley suiza no lo exige en nuestro caso.
 - Reino Unido: la versión 2.0 no se ofrece allí por el momento. La cuestión del representante se resolverá antes de cualquier lanzamiento en el Reino Unido.
 - Australia y Nueva Zelanda: no se exige ningún representante.
+- Emiratos Árabes Unidos y Catar: no se ha designado ningún representante.
 
 ## 2. Nuestros principios
 
@@ -219,6 +220,7 @@ La aplicación puede proponerte que la valores, mediante el sistema oficial de l
 - El sitio web está alojado en Estados Unidos por GitHub (§ 3.9). Los correos de asistencia los recibe Microsoft (§ 3.10).
 - **Canadá y Quebec**: tu información puede tratarse fuera de Canadá y fuera de Quebec, en particular en la Unión Europea y en los Estados Unidos. Sigue protegida por las medidas descritas aquí.
 - **Australia y Nueva Zelanda**: tu información puede tratarse fuera de tu país, en particular en la Unión Europea y en los Estados Unidos. Sigue protegida por las medidas descritas aquí.
+- **Emiratos Árabes Unidos y Catar**: tus datos personales pueden tratarse fuera de tu país, en particular en la Unión Europea y en los Estados Unidos. Siguen protegidos por las medidas descritas aquí.
 
 ## 7. Seguridad
 
@@ -295,6 +297,14 @@ Puedes pedir el acceso a tu información personal y su corrección, y retirar tu
 ### Nueva Zelanda (Privacy Act 2020)
 
 Puedes pedir el acceso a tu información personal y su corrección, y retirar tu consentimiento. Autoridad: Office of the Privacy Commissioner, privacy.org.nz.
+
+### Emiratos Árabes Unidos (Decreto-ley federal n.º 45 de 2021)
+
+Puedes pedir el acceso a tus datos personales, su corrección o su supresión, y retirar tu consentimiento. Autoridad: UAE Data Office.
+
+### Catar (Ley n.º 13 de 2016)
+
+Puedes pedir el acceso a tus datos personales, su corrección o su supresión, y retirar tu consentimiento. Autoridad: National Cyber Security Agency (NCSA), ncsa.gov.qa.
 
 ### California y otros estados de los Estados Unidos
 

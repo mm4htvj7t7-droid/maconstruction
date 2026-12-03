@@ -1,6 +1,6 @@
 # Informativa sulla privacy di ContoCantiere
 
-In vigore dal 2 dicembre 2026. Versione precedente: 28 novembre 2026.
+In vigore dal 3 dicembre 2026. Versione precedente: 2 dicembre 2026.
 
 Questa informativa spiega cosa fa l'app ContoCantiere con i tuoi dati, su iPhone, iPad e Android. A seconda della lingua, l'app può avere un altro nome: MaConstruction (francese), Costitecture (inglese), CuentaObra (spagnolo), Obraçamento (portoghese), Ziegeld (tedesco), ContoCantiere (italiano), Stenen & Centen (olandese). Questa informativa vale per tutte le sue versioni.
 
@@ -30,6 +30,7 @@ Questa informativa spiega cosa fa l'app ContoCantiere con i tuoi dati, su iPhone
 - Svizzera: non è designato alcun rappresentante. La legge svizzera non lo richiede nel nostro caso.
 - Regno Unito: la versione 2.0 non vi è proposta per il momento. La questione del rappresentante sarà risolta prima di qualsiasi lancio nel Regno Unito.
 - Australia e Nuova Zelanda: non è richiesto alcun rappresentante.
+- Emirati Arabi Uniti e Qatar: non è stato designato alcun rappresentante.
 
 ## 2. I nostri principi
 
@@ -219,6 +220,7 @@ L'app può proporti di valutarla, tramite il sistema ufficiale dell'App Store (A
 - Il sito è ospitato negli Stati Uniti da GitHub (§ 3.9). Le e-mail di assistenza sono ricevute da Microsoft (§ 3.10).
 - **Canada e Québec**: le tue informazioni possono essere trattate fuori dal Canada e fuori dal Québec, in particolare nell'Unione europea e negli Stati Uniti. Restano protette dalle misure descritte qui.
 - **Australia e Nuova Zelanda**: le tue informazioni possono essere trattate fuori dal tuo paese, in particolare nell'Unione europea e negli Stati Uniti. Restano protette dalle misure descritte qui.
+- **Emirati Arabi Uniti e Qatar**: i tuoi dati personali possono essere trattati fuori dal tuo paese, in particolare nell'Unione europea e negli Stati Uniti. Restano protetti dalle misure descritte qui.
 
 ## 7. Sicurezza
 
@@ -295,6 +297,14 @@ Puoi chiedere l'accesso alle tue informazioni personali e la loro correzione, e 
 ### Nuova Zelanda (Privacy Act 2020)
 
 Puoi chiedere l'accesso alle tue informazioni personali e la loro correzione, e revocare il tuo consenso. Autorità: Office of the Privacy Commissioner, privacy.org.nz.
+
+### Emirati Arabi Uniti (decreto-legge federale n. 45 del 2021)
+
+Puoi chiedere l'accesso ai tuoi dati personali, la loro correzione o cancellazione, e revocare il tuo consenso. Autorità: UAE Data Office.
+
+### Qatar (legge n. 13 del 2016)
+
+Puoi chiedere l'accesso ai tuoi dati personali, la loro correzione o cancellazione, e revocare il tuo consenso. Autorità: National Cyber Security Agency (NCSA), ncsa.gov.qa.
 
 ### California e altri Stati degli Stati Uniti
 

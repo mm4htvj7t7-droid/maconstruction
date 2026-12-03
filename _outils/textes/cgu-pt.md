@@ -1,6 +1,6 @@
 # Termos e condições de utilização do Obraçamento
 
-Em vigor a partir de 2 de dezembro de 2026.
+Em vigor a partir de 3 de dezembro de 2026.
 
 Estes termos aplicam-se à aplicação Obraçamento no iPhone, iPad e Android, e à respetiva oferta paga Obraçamento Plus. Consoante o idioma, a aplicação pode ter outro nome: MaConstruction (francês), Costitecture (inglês), CuentaObra (espanhol), Obraçamento (português), Ziegeld (alemão), ContoCantiere (italiano), Stenen & Centen (neerlandês). Estes termos valem para todas as suas versões.
 
@@ -142,7 +142,7 @@ Após o cancelamento, o Plus mantém-se ativo até ao fim do período já pago (
 ## 7. Garantia legal de conformidade
 
 - A aplicação e o Obraçamento Plus têm de funcionar conforme anunciado. É a garantia legal de conformidade dos conteúdos e serviços digitais.
-- Em França, está prevista nos artigos L224-25-12 e seguintes do Código do Consumo (Code de la consommation). Os outros países têm regras equivalentes. Na Austrália, aplicam-se as garantias da Australian Consumer Law; na Nova Zelândia, as do Consumer Guarantees Act 1993.
+- Em França, está prevista nos artigos L224-25-12 e seguintes do Código do Consumo (Code de la consommation). Os outros países têm regras equivalentes. Na Austrália, aplicam-se as garantias da Australian Consumer Law; na Nova Zelândia, as do Consumer Guarantees Act 1993. Nos Emirados Árabes Unidos, aplica-se a Lei Federal n.º 15 de 2020 sobre a proteção do consumidor; no Catar, a Lei n.º 8 de 2008 sobre a proteção do consumidor.
 - Tem a duração de:
   - 2 anos para uma compra única («Plus vitalício»);
   - toda a duração da subscrição para «Plus durante um ano» e «Plus mensal».
@@ -188,7 +188,7 @@ Após o cancelamento, o Plus mantém-se ativo até ao fim do período já pago (
 ## 11. Lei aplicável e litígios
 
 - Estes termos estão sujeitos à lei francesa.
-- Se for consumidor, mantém a proteção das regras obrigatórias do país onde vive. É o caso na União Europeia, na Suíça, no Reino Unido, no Canadá (incluindo o Quebeque), nos Estados Unidos, na Austrália e na Nova Zelândia.
+- Se for consumidor, mantém a proteção das regras obrigatórias do país onde vive. É o caso na União Europeia, na Suíça, no Reino Unido, no Canadá (incluindo o Quebeque), nos Estados Unidos, na Austrália, na Nova Zelândia, nos Emirados Árabes Unidos e no Catar.
 - Pode recorrer ao tribunal do local onde vive, se a lei do seu país o permitir.
 - A versão francesa destes termos é a primeira a ser disponibilizada. Os termos estão também traduzidos para os outros idiomas da aplicação. Se uma tradução divergir, aplica-se a versão mais favorável para si.
 
