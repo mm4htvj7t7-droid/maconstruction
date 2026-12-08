@@ -34,7 +34,9 @@ INDEXNOW_CLE = "cddb2522b34f5882e8b6786088e657b1"  # clé IndexNow publique (fic
 DATES = RACINE / "_outils" / "dates.json"  # date de dernière modification réelle de chaque page (lastmod du plan du site)
 DATE_INITIALE = "2026-11-27"  # mise en ligne sur maconstruction.app
 DATE_CCMI = "2026-11-28"  # première publication de la page appels de fonds CCMI
-PAGES_FR = [(PAGE_CCMI, DATE_CCMI), (PAGE_BUDGET, DATE_BUDGET)]
+PAGE_DEPENSES = "suivre-depenses-chantier.html"  # guide pratique, page française
+DATE_DEPENSES = "2026-12-09"
+PAGES_FR = [(PAGE_CCMI, DATE_CCMI), (PAGE_BUDGET, DATE_BUDGET), (PAGE_DEPENSES, DATE_DEPENSES)]
 # Prix vérifiés sur la fiche App Store française (28/11/2026). À mettre à jour si Yamin change les prix.
 PRIX_FR = {"mensuel": "3.99", "annuel": "19.99", "vie": "39.99"}
 ORGANISATION = {"@type": "Organization", "@id": "https://maconstruction.app/#organisation",
@@ -155,7 +157,7 @@ def pied(l, page, monolingue=False):
     langues = " ".join(
         f'<a href="../{x}/{"" if page == "index.html" else page}" hreflang="{x}" lang="{LANG_HTML[x]}">'
         f'{html.escape(T[x]["meta"]["nom_langue"])}</a>' for x in LANGUES)
-    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a><a href="{PAGE_BUDGET}">Suivi du budget travaux</a>' if l == "fr" else ""
+    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a><a href="{PAGE_BUDGET}">Suivi du budget travaux</a><a href="{PAGE_DEPENSES}">Suivre les dépenses du chantier</a>' if l == "fr" else ""
     langues_pied = "" if monolingue else f'<nav class="langues-pied" aria-label="{brut(l, c["choisir_langue"])}">{langues}</nav>'
     return f"""<footer class="pied">
   <div class="conteneur">
@@ -685,7 +687,7 @@ aux étapes suivantes. Le solde se paie après la réception sans réserve (dans
 <div class="encadre"><p><strong>Suivez vos appels de fonds dans MaConstruction.</strong> L’appli garde les échéances de votre chantier,
 vos factures et vos paiements au même endroit, sans inscription. <a href="{store}">Télécharger sur l’App Store</a> ·
 <a href="{m["google_play"]}">Google Play</a></p></div>
-<p>À lire aussi : <a href="tableau-suivi-budget-travaux.html">tableau gratuit de suivi du budget travaux par lot</a> · <a href="aide.html">Aide et contact</a></p>
+<p>À lire aussi : <a href="tableau-suivi-budget-travaux.html">tableau gratuit de suivi du budget travaux par lot</a> · <a href="suivre-depenses-chantier.html">suivre les dépenses de son chantier</a> · <a href="aide.html">Aide et contact</a></p>
 </main>
 <script src="ccmi.js"></script>
 """
@@ -775,7 +777,7 @@ vérifiez aussi <a href="appels-de-fonds-ccmi.html">le calendrier légal des app
 <div class="encadre"><p><strong>Gardez ce suivi toujours avec vous.</strong> MaConstruction garde vos lots, vos devis,
 vos factures et vos paiements au même endroit sur votre téléphone, sans inscription. <a href="{store}">Télécharger sur l’App Store</a> ·
 <a href="{m["google_play"]}">Google Play</a></p></div>
-<p><a href="aide.html">Aide et contact</a></p>
+<p>À lire aussi : <a href="suivre-depenses-chantier.html">suivre les dépenses de son chantier, pas à pas</a> · <a href="aide.html">Aide et contact</a></p>
 </main>
 <script src="budget.js"></script>
 """
@@ -784,13 +786,103 @@ vos factures et vos paiements au même endroit sur votre téléphone, sans inscr
             + entete(l, PAGE_BUDGET, monolingue=True) + corps + pied(l, PAGE_BUDGET, monolingue=True))
 
 
+# ---------------------------------------------------------------- page française : suivre les dépenses de son chantier
+
+def depenses_faq():
+    return [
+        ("Comment suivre les dépenses de son chantier quand on construit ou rénove soi-même ?",
+         "Gardez un seul endroit pour tout : une ligne par dépense avec la date, le fournisseur, le montant, le lot concerné "
+         "(gros œuvre, électricité, peinture…) et la photo de la facture ou du ticket. Comparez chaque semaine le total dépensé "
+         "au budget prévu de chaque lot."),
+        ("Faut-il suivre les devis en plus des factures ?",
+         "Oui. Le devis signé est le montant que vous vous êtes engagé à payer ; la facture dit ce qui a été réellement payé. "
+         "Suivre les deux montre le reste à payer, et révèle tout de suite un dépassement avant le paiement."),
+        ("Comment enregistrer un retour de matériaux ou un remboursement ?",
+         "Notez-le comme une dépense négative (un avoir) sur le même lot, avec la date et un lien vers l’achat d’origine. "
+         "Sinon le total dépensé est faussé et vous croyez avoir dépensé plus que la réalité."),
+        ("Un tableur suffit-il ?",
+         "Pour démarrer, oui : notre tableau gratuit par lot calcule le reste à payer et l’écart. Il montre ses limites quand les factures "
+         "s’accumulent (photos, fournisseurs, partage avec son conjoint), d’où l’intérêt d’une application sur le téléphone."),
+        ("Cette page estime-t-elle le coût de ma construction ?",
+         "Non. Elle n’indique aucun prix : les montants viennent de vos devis et de vos factures. Les prix varient trop selon la région, "
+         "le moment et les artisans pour être annoncés honnêtement."),
+    ]
+
+
+def page_depenses():
+    l = "fr"
+    m = T[l]["meta"]
+    titre = "Suivre les dépenses de son chantier : méthode simple, lot par lot — MaConstruction"
+    description = ("Comment suivre les dépenses d’un chantier de construction ou de rénovation quand on est particulier : "
+                   "une ligne par dépense, un lot, une facture photographiée, devis et payé comparés. Méthode et outil gratuit.")
+    store = m["app_store"] + "?ct=suivre-depenses-chantier"
+    faq = depenses_faq()
+    questions = "\n".join(f"<details><summary>{q}</summary><p>{r}</p></details>" for q, r in faq)
+    donnees = json_ld({
+        "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "url": url_page(l, PAGE_DEPENSES),
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
+    donnees += json_ld({
+        "@context": "https://schema.org", "@type": "Article", "headline": "Suivre les dépenses de son chantier : méthode simple, lot par lot",
+        "inLanguage": "fr", "dateModified": DATE_DEPENSES, "mainEntityOfPage": url_page(l, PAGE_DEPENSES),
+        "author": {"@id": ORGANISATION["@id"]}, "publisher": ORGANISATION})
+    corps = f"""<div class="bandeau-titre"><div class="conteneur" style="max-width:820px">
+  <h1>Suivre les dépenses de son chantier : une méthode simple</h1>
+  <p>Mis à jour le 9 décembre 2026 · par l’équipe MaConstruction</p>
+</div></div>
+<main class="page" id="contenu">
+<div class="encadre"><p><strong>Réponse courte :</strong> découpez le chantier en lots, fixez un budget par lot, puis enregistrez chaque dépense
+le jour même (date, fournisseur, montant, lot, photo de la facture). Chaque semaine, comparez pour chaque lot le budget prévu, le devis signé et ce que vous avez déjà payé.
+Un lot qui dépasse se voit alors tout de suite, avant que l’enveloppe entière ne soit touchée.</p></div>
+
+<h2>Les 5 gestes qui évitent les mauvaises surprises</h2>
+<ol>
+<li><strong>Découper en lots.</strong> Terrassement, gros œuvre, charpente et couverture, menuiseries, plomberie, électricité, isolation, finitions… Les lots dépendent de votre projet : gardez ceux qui correspondent à vos devis.</li>
+<li><strong>Fixer un budget par lot avant de signer.</strong> C’est votre décision, pas un prix donné par un site : l’écart se mesure ensuite contre ce chiffre.</li>
+<li><strong>Enregistrer chaque dépense tout de suite.</strong> Date, fournisseur, montant, lot, et la photo de la facture ou du ticket. Une dépense notée trois semaines plus tard est une dépense oubliée.</li>
+<li><strong>Suivre le devis signé et le payé séparément.</strong> Le reste à payer est le devis moins le payé ; l’écart est le devis moins le budget prévu.</li>
+<li><strong>Prévoir une ligne « Imprévus ».</strong> Vous choisissez le montant ; cette ligne absorbe les surprises sans faire exploser un autre lot.</li>
+</ol>
+
+<h2>Ce qu’il faut noter pour chaque dépense</h2>
+<div class="tableau" tabindex="0"><table><thead><tr><th scope="col">Information</th><th scope="col">Pourquoi</th></tr></thead><tbody>
+<tr><td>Date</td><td>Retrouver un paiement, ordonner les échéances.</td></tr>
+<tr><td>Fournisseur ou artisan</td><td>Voir combien chaque entreprise a déjà reçu.</td></tr>
+<tr><td>Montant TTC</td><td>C’est ce qui sort de votre compte.</td></tr>
+<tr><td>Lot</td><td>Comparer au budget prévu du lot.</td></tr>
+<tr><td>Photo de la facture</td><td>Preuve en cas de désaccord, utile aussi pour vos démarches.</td></tr>
+<tr><td>Avoir ou remboursement</td><td>Un retour de matériaux se déduit du lot, sinon le total est faux.</td></tr>
+</tbody></table></div>
+
+<h2>Autoconstruction : ce qui change</h2>
+<p>Quand vous réalisez une partie des travaux vous-même, vous achetez les matériaux au lieu de signer un devis. Les retours en magasin, les achats répartis entre plusieurs fournisseurs et les frais de livraison deviennent la règle. Suivez alors chaque achat dans son lot, y compris la livraison, et gardez les avoirs : c’est la seule façon de savoir ce que le lot coûte réellement.</p>
+
+<h2>Un outil gratuit pour commencer</h2>
+<p>Notre <a href="tableau-suivi-budget-travaux.html">tableau gratuit de suivi du budget travaux par lot</a> calcule le reste à payer et l’écart, et s’exporte en CSV. Si vous construisez avec un constructeur en contrat CCMI, vérifiez aussi <a href="appels-de-fonds-ccmi.html">le calendrier légal des appels de fonds</a>.</p>
+
+<h2>Questions fréquentes</h2>
+{questions}
+
+<p>Cette page informe, elle ne remplace pas un conseil de professionnel. Elle n’estime aucun coût de construction.</p>
+
+<div class="encadre"><p><strong>Tout au même endroit, sur votre téléphone.</strong> MaConstruction garde vos lots, vos dépenses, vos factures,
+vos devis et vos échéances, seul ou à deux, sans inscription. Version gratuite. <a href="{store}">Télécharger sur l’App Store</a> ·
+<a href="{m["google_play"]}">Google Play</a></p></div>
+<p><a href="aide.html">Aide et contact</a></p>
+</main>
+"""
+    return (tete(l, PAGE_DEPENSES, html.escape(titre, quote=True), html.escape(description, quote=True), donnees,
+                 monolingue=True)
+            + entete(l, PAGE_DEPENSES, monolingue=True) + corps + pied(l, PAGE_DEPENSES, monolingue=True))
+
+
 # ---------------------------------------------------------------- racine, sitemap, robots, rejoindre
 
 def racine():
     """Accueil français servi à la racine (aucune redirection : Google et les visiteurs voient la même page)."""
     page = accueil("fr")
     page = page.replace('"../fr/"', '"./"').replace('"../', '"')
-    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI, PAGE_BUDGET):
+    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI, PAGE_BUDGET, PAGE_DEPENSES):
         page = page.replace(f'href="{p}"', f'href="fr/{p}"')
     return page.replace("</head>", donnees_racine() + "</head>", 1)
 
@@ -935,6 +1027,7 @@ def main():
     shutil.copyfile(TEXTES.parent / "ccmi.js", RACINE / "fr" / "ccmi.js")
     (RACINE / "fr" / PAGE_BUDGET).write_text(page_budget(), encoding="utf-8")
     shutil.copyfile(TEXTES.parent / "budget.js", RACINE / "fr" / "budget.js")
+    (RACINE / "fr" / PAGE_DEPENSES).write_text(page_depenses(), encoding="utf-8")
     (RACINE / "index.html").write_text(racine(), encoding="utf-8")
     (RACINE / "aide.html").write_text(racine_page("aide.html", "pied_aide"), encoding="utf-8")
     (RACINE / "confidentialite.html").write_text(racine_page("confidentialite.html", "pied_confidentialite"), encoding="utf-8")
