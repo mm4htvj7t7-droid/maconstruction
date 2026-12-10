@@ -36,7 +36,10 @@ DATE_INITIALE = "2026-11-27"  # mise en ligne sur maconstruction.app
 DATE_CCMI = "2026-11-28"  # première publication de la page appels de fonds CCMI
 PAGE_DEPENSES = "suivre-depenses-chantier.html"  # guide pratique, page française
 DATE_DEPENSES = "2026-12-09"
-PAGES_FR = [(PAGE_CCMI, DATE_CCMI), (PAGE_BUDGET, DATE_BUDGET), (PAGE_DEPENSES, DATE_DEPENSES)]
+PAGE_RECEPTION = "reception-travaux-reserves.html"  # guide : réception des travaux et réserves, page française
+DATE_RECEPTION = "2026-12-10"
+PAGES_FR = [(PAGE_CCMI, DATE_CCMI), (PAGE_BUDGET, DATE_BUDGET), (PAGE_DEPENSES, DATE_DEPENSES),
+            (PAGE_RECEPTION, DATE_RECEPTION)]
 # Prix vérifiés sur la fiche App Store française (28/11/2026). À mettre à jour si Yamin change les prix.
 PRIX_FR = {"mensuel": "3.99", "annuel": "19.99", "vie": "39.99"}
 ORGANISATION = {"@type": "Organization", "@id": "https://maconstruction.app/#organisation",
@@ -157,7 +160,7 @@ def pied(l, page, monolingue=False):
     langues = " ".join(
         f'<a href="../{x}/{"" if page == "index.html" else page}" hreflang="{x}" lang="{LANG_HTML[x]}">'
         f'{html.escape(T[x]["meta"]["nom_langue"])}</a>' for x in LANGUES)
-    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a><a href="{PAGE_BUDGET}">Suivi du budget travaux</a><a href="{PAGE_DEPENSES}">Suivre les dépenses du chantier</a>' if l == "fr" else ""
+    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a><a href="{PAGE_BUDGET}">Suivi du budget travaux</a><a href="{PAGE_DEPENSES}">Suivre les dépenses du chantier</a><a href="{PAGE_RECEPTION}">Réception des travaux et réserves</a>' if l == "fr" else ""
     langues_pied = "" if monolingue else f'<nav class="langues-pied" aria-label="{brut(l, c["choisir_langue"])}">{langues}</nav>'
     return f"""<footer class="pied">
   <div class="conteneur">
@@ -868,12 +871,108 @@ Un lot qui dépasse se voit alors tout de suite, avant que l’enveloppe entièr
 <div class="encadre"><p><strong>Tout au même endroit, sur votre téléphone.</strong> MaConstruction garde vos lots, vos dépenses, vos factures,
 vos devis et vos échéances, seul ou à deux, sans inscription. Version gratuite. <a href="{store}">Télécharger sur l’App Store</a> ·
 <a href="{m["google_play"]}">Google Play</a></p></div>
-<p><a href="aide.html">Aide et contact</a></p>
+<p><a href="{PAGE_RECEPTION}">réception des travaux et réserves</a> · <a href="aide.html">Aide et contact</a></p>
 </main>
 """
     return (tete(l, PAGE_DEPENSES, html.escape(titre, quote=True), html.escape(description, quote=True), donnees,
                  monolingue=True)
             + entete(l, PAGE_DEPENSES, monolingue=True) + corps + pied(l, PAGE_DEPENSES, monolingue=True))
+
+
+def reception_faq():
+    return [
+        ("Peut-on refuser de signer le procès-verbal de réception ?",
+         "La fiche officielle indique que la réception peut se faire avec ou sans réserves. Vous n’êtes pas obligé de passer sous silence un défaut : "
+         "notez-le dans le procès-verbal. Un désordre non signalé est considéré comme accepté."),
+        ("Que se passe-t-il si je découvre un défaut après la réception ?",
+         "Un défaut qui n’était pas visible lors de la réception peut être couvert par une garantie, selon sa nature. "
+         "Dans l’année suivant la réception, la garantie de parfait achèvement couvre tous les désordres qui apparaissent. "
+         "Écrivez au constructeur en recommandé avec avis de réception."),
+        ("Quelle garantie pour un équipement qui tombe en panne ?",
+         "La garantie de bon fonctionnement dure 2 ans et ne concerne que les éléments d’équipement dissociables (par exemple un ballon d’eau chaude). "
+         "Son délai peut être allongé par le contrat."),
+        ("Quand la garantie décennale s’applique-t-elle ?",
+         "Pendant 10 ans, pour le gros œuvre et les dommages non décelables à la réception qui compromettent la solidité du bâtiment "
+         "ou le rendent inhabitable ou impropre à son usage."),
+        ("Cette page donne-t-elle un modèle de lettre ou un avis juridique ?",
+         "Non. Elle rappelle ce que dit la fiche officielle et propose une liste pour ne rien oublier. Pour un litige, voyez un professionnel du droit "
+         "ou une association de consommateurs."),
+    ]
+
+
+def page_reception():
+    l = "fr"
+    m = T[l]["meta"]
+    titre = "Réception des travaux : liste des réserves à vérifier, garanties et délais — MaConstruction"
+    description = ("Réception des travaux d’une maison : avec ou sans réserves, procès-verbal, garantie de parfait achèvement (1 an), "
+                   "bon fonctionnement (2 ans), décennale (10 ans). Liste de contrôle gratuite, source service-public.gouv.fr.")
+    store = m["app_store"] + "?ct=reception-travaux-reserves"
+    faq = reception_faq()
+    questions = "\n".join(f"<details><summary>{q}</summary><p>{r}</p></details>" for q, r in faq)
+    donnees = json_ld({
+        "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "url": url_page(l, PAGE_RECEPTION),
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
+    donnees += json_ld({
+        "@context": "https://schema.org", "@type": "Article", "headline": "Réception des travaux : liste des réserves, garanties et délais",
+        "inLanguage": "fr", "dateModified": DATE_RECEPTION, "mainEntityOfPage": url_page(l, PAGE_RECEPTION),
+        "author": {"@id": ORGANISATION["@id"]}, "publisher": ORGANISATION})
+    corps = f"""<div class="bandeau-titre"><div class="conteneur" style="max-width:820px">
+  <h1>Réception des travaux : la liste des réserves à vérifier</h1>
+  <p>Mis à jour le 10 décembre 2026 · par l’équipe MaConstruction</p>
+</div></div>
+<main class="page" id="contenu">
+<div class="encadre"><p><strong>Réponse courte :</strong> la réception peut se faire avec ou sans réserves, et les réserves s’écrivent dans le procès-verbal.
+Un désordre signalé dans le procès-verbal est couvert par la garantie de parfait achèvement ; un désordre non signalé est considéré comme accepté.
+Visitez donc le chantier en détail avant de signer, et notez tout défaut visible.</p></div>
+
+<h2>Les trois garanties après la réception</h2>
+<div class="tableau" tabindex="0"><table><thead><tr><th scope="col">Garantie</th><th scope="col">Durée</th><th scope="col">Ce qu’elle couvre</th></tr></thead><tbody>
+<tr><td>Parfait achèvement</td><td>1 an</td><td>Les désordres mentionnés dans le procès-verbal et ceux qui apparaissent dans l’année suivant la réception.</td></tr>
+<tr><td>Bon fonctionnement</td><td>2 ans</td><td>Les éléments d’équipement dissociables (par exemple un ballon d’eau chaude). Durée allongeable par le contrat.</td></tr>
+<tr><td>Décennale</td><td>10 ans</td><td>Le gros œuvre et les dommages non décelables à la réception qui compromettent la solidité ou rendent le bâtiment inhabitable ou impropre à son usage.</td></tr>
+</tbody></table></div>
+<p>Dans les trois cas, la démarche passe par une lettre en recommandé avec avis de réception adressée au constructeur, qui fixe le délai de réparation.
+Pour la décennale, il faut aussi signaler les désordres à l’assureur dommages-ouvrage, avec une mise en demeure en recommandé.
+À défaut de réparation, une médiation ou le tribunal judiciaire restent possibles.
+<br><small>Source : <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2958" rel="noopener">service-public.gouv.fr, fiche « Réception des travaux » (F2958), vérifiée le 25 septembre 2026, lue le 10 décembre 2026</a>.</small></p>
+
+<h2>Liste de contrôle avant de signer</h2>
+<p>Cette liste est un aide-mémoire, pas une obligation légale. Cochez ce qui s’applique à votre chantier.</p>
+<ul>
+<li>Murs, plafonds, sols : fissures, traces, planéité, joints, plinthes.</li>
+<li>Portes et fenêtres : ouverture, fermeture, serrures, joints, vitrages rayés.</li>
+<li>Électricité : chaque prise et chaque interrupteur testés, tableau électrique, éclairages.</li>
+<li>Plomberie : eau chaude et froide à chaque point, évacuations, fuites sous les éviers, robinetterie.</li>
+<li>Chauffage et ventilation : démarrage, thermostats, bouches de ventilation.</li>
+<li>Extérieur : toiture visible, gouttières, enduits, terrasse, évacuation des eaux.</li>
+<li>Propreté : gravats retirés, protections ôtées.</li>
+<li>Documents : plans, notices des équipements, attestations d’assurance des entreprises.</li>
+</ul>
+
+<h2>Comment noter une réserve</h2>
+<ol>
+<li>Une réserve par défaut : lieu précis, description, photo datée.</li>
+<li>Faites écrire chaque réserve dans le procès-verbal avant de signer.</li>
+<li>Gardez un exemplaire signé et les photos au même endroit.</li>
+<li>Si un défaut apparaît plus tard, écrivez en recommandé avec avis de réception en décrivant les désordres.</li>
+</ol>
+<p>À lire aussi : <a href="suivre-depenses-chantier.html">suivre les dépenses de son chantier</a> · <a href="appels-de-fonds-ccmi.html">appels de fonds CCMI</a></p>
+
+<h2>Questions fréquentes</h2>
+{questions}
+
+<p>Cette page informe, elle ne remplace pas un conseil de professionnel. Elle n’estime aucun coût de construction.</p>
+
+<div class="encadre"><p><strong>Vos photos et vos documents au même endroit.</strong> MaConstruction garde vos lots, vos dépenses, vos factures et vos documents de chantier,
+seul ou à deux, sans inscription. Version gratuite. <a href="{store}">Télécharger sur l’App Store</a> ·
+<a href="{m["google_play"]}">Google Play</a></p></div>
+<p><a href="aide.html">Aide et contact</a></p>
+</main>
+"""
+    return (tete(l, PAGE_RECEPTION, html.escape(titre, quote=True), html.escape(description, quote=True), donnees,
+                 monolingue=True)
+            + entete(l, PAGE_RECEPTION, monolingue=True) + corps + pied(l, PAGE_RECEPTION, monolingue=True))
 
 
 # ---------------------------------------------------------------- racine, sitemap, robots, rejoindre
@@ -882,7 +981,7 @@ def racine():
     """Accueil français servi à la racine (aucune redirection : Google et les visiteurs voient la même page)."""
     page = accueil("fr")
     page = page.replace('"../fr/"', '"./"').replace('"../', '"')
-    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI, PAGE_BUDGET, PAGE_DEPENSES):
+    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI, PAGE_BUDGET, PAGE_DEPENSES, PAGE_RECEPTION):
         page = page.replace(f'href="{p}"', f'href="fr/{p}"')
     return page.replace("</head>", donnees_racine() + "</head>", 1)
 
@@ -1028,6 +1127,7 @@ def main():
     (RACINE / "fr" / PAGE_BUDGET).write_text(page_budget(), encoding="utf-8")
     shutil.copyfile(TEXTES.parent / "budget.js", RACINE / "fr" / "budget.js")
     (RACINE / "fr" / PAGE_DEPENSES).write_text(page_depenses(), encoding="utf-8")
+    (RACINE / "fr" / PAGE_RECEPTION).write_text(page_reception(), encoding="utf-8")
     (RACINE / "index.html").write_text(racine(), encoding="utf-8")
     (RACINE / "aide.html").write_text(racine_page("aide.html", "pied_aide"), encoding="utf-8")
     (RACINE / "confidentialite.html").write_text(racine_page("confidentialite.html", "pied_confidentialite"), encoding="utf-8")
