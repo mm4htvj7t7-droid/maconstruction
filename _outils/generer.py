@@ -38,8 +38,10 @@ PAGE_DEPENSES = "suivre-depenses-chantier.html"  # guide pratique, page françai
 DATE_DEPENSES = "2026-12-09"
 PAGE_RECEPTION = "reception-travaux-reserves.html"  # guide : réception des travaux et réserves, page française
 DATE_RECEPTION = "2026-12-10"
+PAGE_AUTO = "autoconstruction-organiser-chantier.html"  # guide : organiser un chantier en autoconstruction, page française
+DATE_AUTO = "2026-12-15"
 PAGES_FR = [(PAGE_CCMI, DATE_CCMI), (PAGE_BUDGET, DATE_BUDGET), (PAGE_DEPENSES, DATE_DEPENSES),
-            (PAGE_RECEPTION, DATE_RECEPTION)]
+            (PAGE_RECEPTION, DATE_RECEPTION), (PAGE_AUTO, DATE_AUTO)]
 # Prix vérifiés sur la fiche App Store française (28/11/2026). À mettre à jour si Yamin change les prix.
 PRIX_FR = {"mensuel": "3.99", "annuel": "19.99", "vie": "39.99"}
 ORGANISATION = {"@type": "Organization", "@id": "https://maconstruction.app/#organisation",
@@ -160,7 +162,7 @@ def pied(l, page, monolingue=False):
     langues = " ".join(
         f'<a href="../{x}/{"" if page == "index.html" else page}" hreflang="{x}" lang="{LANG_HTML[x]}">'
         f'{html.escape(T[x]["meta"]["nom_langue"])}</a>' for x in LANGUES)
-    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a><a href="{PAGE_BUDGET}">Suivi du budget travaux</a><a href="{PAGE_DEPENSES}">Suivre les dépenses du chantier</a><a href="{PAGE_RECEPTION}">Réception des travaux et réserves</a>' if l == "fr" else ""
+    guides = f'<a href="{PAGE_CCMI}">Appels de fonds CCMI</a><a href="{PAGE_BUDGET}">Suivi du budget travaux</a><a href="{PAGE_DEPENSES}">Suivre les dépenses du chantier</a><a href="{PAGE_RECEPTION}">Réception des travaux et réserves</a><a href="{PAGE_AUTO}">Autoconstruction : organiser son chantier</a>' if l == "fr" else ""
     langues_pied = "" if monolingue else f'<nav class="langues-pied" aria-label="{brut(l, c["choisir_langue"])}">{langues}</nav>'
     return f"""<footer class="pied">
   <div class="conteneur">
@@ -858,7 +860,7 @@ Un lot qui dépasse se voit alors tout de suite, avant que l’enveloppe entièr
 </tbody></table></div>
 
 <h2>Autoconstruction : ce qui change</h2>
-<p>Quand vous réalisez une partie des travaux vous-même, vous achetez les matériaux au lieu de signer un devis. Les retours en magasin, les achats répartis entre plusieurs fournisseurs et les frais de livraison deviennent la règle. Suivez alors chaque achat dans son lot, y compris la livraison, et gardez les avoirs : c’est la seule façon de savoir ce que le lot coûte réellement.</p>
+<p>Notre guide <a href="{PAGE_AUTO}">autoconstruction : organiser son chantier</a> détaille la méthode. Quand vous réalisez une partie des travaux vous-même, vous achetez les matériaux au lieu de signer un devis. Les retours en magasin, les achats répartis entre plusieurs fournisseurs et les frais de livraison deviennent la règle. Suivez alors chaque achat dans son lot, y compris la livraison, et gardez les avoirs : c’est la seule façon de savoir ce que le lot coûte réellement.</p>
 
 <h2>Un outil gratuit pour commencer</h2>
 <p>Notre <a href="tableau-suivi-budget-travaux.html">tableau gratuit de suivi du budget travaux par lot</a> calcule le reste à payer et l’écart, et s’exporte en CSV. Si vous construisez avec un constructeur en contrat CCMI, vérifiez aussi <a href="appels-de-fonds-ccmi.html">le calendrier légal des appels de fonds</a>.</p>
@@ -871,7 +873,7 @@ Un lot qui dépasse se voit alors tout de suite, avant que l’enveloppe entièr
 <div class="encadre"><p><strong>Tout au même endroit, sur votre téléphone.</strong> MaConstruction garde vos lots, vos dépenses, vos factures,
 vos devis et vos échéances, seul ou à deux, sans inscription. Version gratuite. <a href="{store}">Télécharger sur l’App Store</a> ·
 <a href="{m["google_play"]}">Google Play</a></p></div>
-<p><a href="{PAGE_RECEPTION}">réception des travaux et réserves</a> · <a href="aide.html">Aide et contact</a></p>
+<p><a href="{PAGE_AUTO}">autoconstruction : organiser son chantier</a> · <a href="{PAGE_RECEPTION}">réception des travaux et réserves</a> · <a href="aide.html">Aide et contact</a></p>
 </main>
 """
     return (tete(l, PAGE_DEPENSES, html.escape(titre, quote=True), html.escape(description, quote=True), donnees,
@@ -977,11 +979,94 @@ seul ou à deux, sans inscription. Version gratuite. <a href="{store}">Télécha
 
 # ---------------------------------------------------------------- racine, sitemap, robots, rejoindre
 
+def auto_faq():
+    return [
+        ("Par où commencer quand on construit ou rénove soi-même ?",
+         "Par la liste des lots : tout ce que vous ferez vous-même et tout ce que vous confierez à un professionnel. Ensuite, "
+         "un budget par lot que vous fixez vous-même, puis l’ordre des étapes. Rien ne se commande avant que cette liste existe."),
+        ("Comment suivre les achats de matériaux ?",
+         "Une ligne par achat : date, magasin, montant TTC, lot et photo du ticket. Les livraisons et les retours en magasin "
+         "s’enregistrent dans le même lot : un retour est un avoir, noté en négatif."),
+        ("Quelles règles légales s’appliquent à mon projet ?",
+         "Cela dépend du projet et de la commune (déclaration ou permis, assurances, garanties). Cette page n’en donne aucune : "
+         "renseignez-vous auprès du service urbanisme de votre mairie et de l’ADIL de votre département, qui conseille gratuitement."),
+        ("Cette page donne-t-elle le coût de construction ?",
+         "Non. Elle n’indique aucun prix : les prix varient trop selon la région, la période et les fournisseurs. Les montants "
+         "viennent de vos devis et de vos tickets."),
+        ("Faut-il une application ou un tableur ?",
+         "Un tableur suffit pour démarrer. L’application devient utile quand les tickets et les factures s’accumulent, "
+         "ou quand vous suivez le chantier à deux : elle garde tout sur le téléphone, photos comprises."),
+    ]
+
+
+def page_auto():
+    l = "fr"
+    m = T[l]["meta"]
+    titre = "Autoconstruction : organiser son chantier, lot par lot — MaConstruction"
+    description = ("Construire ou rénover soi-même : lister les lots, fixer un budget par lot, suivre les achats de matériaux, "
+                   "garder les tickets et les avoirs. Méthode pas à pas et tableau de suivi gratuit.")
+    store = m["app_store"] + "?ct=autoconstruction"
+    faq = auto_faq()
+    questions = "\n".join(f"<details><summary>{q}</summary><p>{r}</p></details>" for q, r in faq)
+    donnees = json_ld({
+        "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "url": url_page(l, PAGE_AUTO),
+        "mainEntity": [{"@type": "Question", "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
+    donnees += json_ld({
+        "@context": "https://schema.org", "@type": "Article", "headline": "Autoconstruction : organiser son chantier, lot par lot",
+        "inLanguage": "fr", "dateModified": DATE_AUTO, "mainEntityOfPage": url_page(l, PAGE_AUTO),
+        "author": {"@id": ORGANISATION["@id"]}, "publisher": ORGANISATION})
+    corps = f"""<div class="bandeau-titre"><div class="conteneur" style="max-width:820px">
+  <h1>Autoconstruction : organiser son chantier, lot par lot</h1>
+  <p>Mis à jour le 15 décembre 2026 · par l’équipe MaConstruction</p>
+</div></div>
+<main class="page" id="contenu">
+<div class="encadre"><p><strong>Réponse courte :</strong> pour construire ou rénover soi-même, listez d’abord les lots (ce que vous faites, ce que vous confiez),
+fixez un budget par lot, mettez les lots dans l’ordre des étapes, puis notez chaque achat le jour même avec la photo du ticket.
+Comparez chaque semaine le budget et le payé de chaque lot : un dépassement se voit avant qu’il ne pèse sur tout le chantier.</p></div>
+
+<h2>Les 6 étapes d’un chantier bien tenu</h2>
+<ol>
+<li><strong>Lister les lots.</strong> Pour chacun : « je le fais » ou « je le confie à un professionnel ». Les lots dépendent de votre projet.</li>
+<li><strong>Fixer un budget par lot.</strong> C’est votre chiffre, tiré de vos devis et de vos recherches : ce site n’en donne aucun.</li>
+<li><strong>Ordonner les lots.</strong> Notez ce qui doit être fini avant que le suivant commence, et les délais de livraison des matériaux.</li>
+<li><strong>Enregistrer chaque achat.</strong> Date, magasin, montant TTC, lot, photo du ticket. Livraison comprise.</li>
+<li><strong>Garder les avoirs.</strong> Un retour de matériaux se note en négatif sur le même lot.</li>
+<li><strong>Faire le point chaque semaine.</strong> Budget, devis, payé, reste à payer pour chaque lot, et une ligne « Imprévus » de votre choix.</li>
+</ol>
+
+<h2>Ce qui change quand on fait soi-même</h2>
+<ul>
+<li>Vous achetez des matériaux au lieu de signer un devis : les achats sont nombreux, petits et répartis entre plusieurs magasins.</li>
+<li>Les retours et les remboursements sont fréquents : sans avoir, le lot paraît plus cher qu’il ne l’est.</li>
+<li>Pour les lots confiés à des artisans, vous gardez le devis signé et vous suivez ce qui est payé.</li>
+<li>Le planning compte autant que le budget : une commande en retard décale tous les lots suivants.</li>
+</ul>
+
+<h2>Un outil gratuit pour commencer</h2>
+<p>Le <a href="tableau-suivi-budget-travaux.html">tableau gratuit de suivi du budget travaux par lot</a> calcule le reste à payer et l’écart, et s’exporte en CSV. Pour la méthode détaillée : <a href="suivre-depenses-chantier.html">suivre les dépenses de son chantier</a>. En fin de chantier : <a href="reception-travaux-reserves.html">réception des travaux et réserves</a>.</p>
+
+<h2>Questions fréquentes</h2>
+{questions}
+
+<p>Cette page informe, elle ne remplace pas un conseil de professionnel. Elle n’estime aucun coût de construction et ne cite aucune règle légale : renseignez-vous auprès de votre mairie et de l’<a href="https://www.anil.org/" rel="noopener">ADIL de votre département</a>.</p>
+
+<div class="encadre"><p><strong>Vos lots, vos tickets et vos devis sur votre téléphone.</strong> MaConstruction garde tout au même endroit,
+seul ou à deux, sans inscription. Version gratuite. <a href="{store}">Télécharger sur l’App Store</a> ·
+<a href="{m["google_play"]}">Google Play</a></p></div>
+<p><a href="{PAGE_CCMI}">appels de fonds CCMI</a> · <a href="aide.html">Aide et contact</a></p>
+</main>
+"""
+    return (tete(l, PAGE_AUTO, html.escape(titre, quote=True), html.escape(description, quote=True), donnees,
+                 monolingue=True)
+            + entete(l, PAGE_AUTO, monolingue=True) + corps + pied(l, PAGE_AUTO, monolingue=True))
+
+
 def racine():
     """Accueil français servi à la racine (aucune redirection : Google et les visiteurs voient la même page)."""
     page = accueil("fr")
     page = page.replace('"../fr/"', '"./"').replace('"../', '"')
-    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI, PAGE_BUDGET, PAGE_DEPENSES, PAGE_RECEPTION):
+    for p in ("aide.html", "confidentialite.html", "cgu.html", PAGE_CCMI, PAGE_BUDGET, PAGE_DEPENSES, PAGE_RECEPTION, PAGE_AUTO):
         page = page.replace(f'href="{p}"', f'href="fr/{p}"')
     return page.replace("</head>", donnees_racine() + "</head>", 1)
 
@@ -1128,6 +1213,7 @@ def main():
     shutil.copyfile(TEXTES.parent / "budget.js", RACINE / "fr" / "budget.js")
     (RACINE / "fr" / PAGE_DEPENSES).write_text(page_depenses(), encoding="utf-8")
     (RACINE / "fr" / PAGE_RECEPTION).write_text(page_reception(), encoding="utf-8")
+    (RACINE / "fr" / PAGE_AUTO).write_text(page_auto(), encoding="utf-8")
     (RACINE / "index.html").write_text(racine(), encoding="utf-8")
     (RACINE / "aide.html").write_text(racine_page("aide.html", "pied_aide"), encoding="utf-8")
     (RACINE / "confidentialite.html").write_text(racine_page("confidentialite.html", "pied_confidentialite"), encoding="utf-8")
