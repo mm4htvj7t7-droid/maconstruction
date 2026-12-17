@@ -33,7 +33,7 @@ EMAIL = "discount421@outlook.fr"
 INDEXNOW_CLE = "cddb2522b34f5882e8b6786088e657b1"  # clé IndexNow publique (fichier <clé>.txt à la racine), sans compte
 DATES = RACINE / "_outils" / "dates.json"  # date de dernière modification réelle de chaque page (lastmod du plan du site)
 DATE_INITIALE = "2026-11-27"  # mise en ligne sur maconstruction.app
-DATE_CCMI = "2026-11-28"  # première publication de la page appels de fonds CCMI
+DATE_CCMI = "2026-12-17"  # dernière mise à jour de la page appels de fonds CCMI (publiée le 28/11/2026)
 PAGE_DEPENSES = "suivre-depenses-chantier.html"  # guide pratique, page française
 DATE_DEPENSES = "2026-12-09"
 PAGE_RECEPTION = "reception-travaux-reserves.html"  # guide : réception des travaux et réserves, page française
@@ -626,9 +626,9 @@ def ccmi_faq():
 def page_ccmi():
     l = "fr"
     m = T[l]["meta"]
-    titre = "Appels de fonds CCMI : calendrier légal et vérificateur gratuit — MaConstruction"
-    description = ("Vérifiez un appel de fonds de votre contrat de construction de maison individuelle : "
-                   "plafonds légaux 15, 25, 40, 60, 75, 95 %, solde et 5 % consignés (article R231-7).")
+    titre = "Appels de fonds CCMI : échéancier légal et vérificateur gratuit — MaConstruction"
+    description = ("Échéancier légal d’un contrat de construction de maison individuelle (CCMI) : 15, 25, 40, 60, 75, 95 % puis le solde. "
+                   "Exemple chiffré et vérificateur gratuit d’un appel de fonds (article R231-7).")
     store = m["app_store"] + "?ct=ccmi-appels-de-fonds"
     faq = ccmi_faq()
     legifrance = "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039344324"
@@ -637,19 +637,27 @@ def page_ccmi():
               ("Achèvement des travaux d’équipement, de plomberie, de menuiserie, de chauffage et de revêtements extérieurs", "95 %"),
               ("Réception sans réserve, ou levée des réserves", "100 % (solde)")]
     tableau = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in lignes)
+    prix_exemple, avant, noms = 200000, 0, ["Ouverture du chantier", "Fondations", "Murs", "Mise hors d’eau", "Cloisons et mise hors d’air",
+                                            "Équipements, plomberie, menuiserie, chauffage, revêtements extérieurs", "Solde (réception sans réserve ou levée des réserves)"]
+    exemple = ""
+    for nom, pct in zip(noms, (15, 25, 40, 60, 75, 95, 100)):
+        total = prix_exemple * pct // 100
+        fr = lambda v: f"{v:,}".replace(",", " ") + " €"
+        exemple += f"<tr><td>{nom}</td><td>{fr(total)} ({pct} %)</td><td>{fr(total - avant)}</td></tr>"
+        avant = total
     questions = "\n".join(f"<details><summary>{q}</summary><p>{r}</p></details>" for q, r in faq)
     donnees = json_ld({
         "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "url": url_page(l, PAGE_CCMI),
         "mainEntity": [{"@type": "Question", "name": q,
                         "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
     donnees += json_ld({
-        "@context": "https://schema.org", "@type": "Article", "headline": "Appels de fonds CCMI : calendrier légal et vérificateur",
+        "@context": "https://schema.org", "@type": "Article", "headline": "Appels de fonds CCMI : échéancier légal et vérificateur",
         "inLanguage": "fr", "dateModified": DATE_CCMI, "mainEntityOfPage": url_page(l, PAGE_CCMI),
         "author": {"@id": ORGANISATION["@id"]}, "publisher": ORGANISATION})
     csp = CSP.replace("script-src 'none'", "script-src 'self'")
     corps = f"""<div class="bandeau-titre"><div class="conteneur" style="max-width:820px">
-  <h1>Appels de fonds CCMI : le calendrier légal et un vérificateur gratuit</h1>
-  <p>Mis à jour le 28 novembre 2026 · par l’équipe MaConstruction</p>
+  <h1>Appels de fonds CCMI : l’échéancier légal et un vérificateur gratuit</h1>
+  <p>Mis à jour le 17 décembre 2026 · par l’équipe MaConstruction</p>
 </div></div>
 <main class="page" id="contenu">
 <div class="encadre"><p><strong>Réponse courte :</strong> dans un contrat de construction de maison individuelle (CCMI) avec fourniture du plan,
@@ -672,6 +680,10 @@ aux étapes suivantes. Le solde se paie après la réception sans réserve (dans
 <p>Ce sont des plafonds cumulés, calculés sur le prix convenu. Votre contrat peut prévoir des appels plus faibles, jamais plus forts.</p>
 <div class="tableau" tabindex="0"><table><thead><tr><th scope="col">Étape</th><th scope="col">Total maximum appelé</th></tr></thead><tbody>{tableau}</tbody></table></div>
 
+<h2>Exemple d’échéancier pour un contrat de 200 000 €</h2>
+<p>Le prix de 200 000 € est choisi pour l’exemple, ce n’est pas une estimation de coût. Pour votre contrat, remplacez-le dans le vérificateur ci-dessus. Le montant du paiement de l’étape est la différence entre deux plafonds cumulés.</p>
+<div class="tableau" tabindex="0"><table><thead><tr><th scope="col">Étape</th><th scope="col">Total maximum appelé</th><th scope="col">Paiement maximum de l’étape</th></tr></thead><tbody>{exemple}</tbody></table></div>
+
 <h2>Ce qu’il faut savoir</h2>
 <ul>
 <li>Chaque appel de fonds doit correspondre à une étape réellement atteinte, pas à une date.</li>
@@ -685,6 +697,7 @@ aux étapes suivantes. Le solde se paie après la réception sans réserve (dans
 <h2>Sources officielles</h2>
 <ul>
 <li><a href="{legifrance}" rel="noopener">Légifrance — article R231-7 du code de la construction et de l’habitation</a> (texte lu le 28 novembre 2026)</li>
+<li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34554" rel="noopener">Service-public.gouv.fr — fiche « Quel contrat passer avec un professionnel pour construire sa maison ? »</a> (fiche vérifiée le 10 juillet 2026, lue le 17 décembre 2026 : mêmes plafonds de 15, 25, 40, 60, 75 et 95 %)</li>
 <li><a href="https://www.anil.org/" rel="noopener">ANIL — réseau des ADIL, conseil juridique gratuit sur le logement</a></li>
 </ul>
 <p>Cette page informe, elle ne remplace pas un conseil juridique. Elle ne calcule aucun coût de construction.</p>
